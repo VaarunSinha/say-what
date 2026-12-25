@@ -1,12 +1,15 @@
+import { awsCall } from "./aws-sign.js";
+
 // Speech to text behind one function, so the model can be swapped.
 // Nothing here stores audio. No formatting or "smart" options, and no prompt:
 // either could change the learner's words and hide the mistake.
 
-export const STT_USD_PER_MINUTE = { whisper: 0.0005, nova3: 0.0052, local: 0 };
+export const STT_USD_PER_MINUTE = { whisper: 0.0005, nova3: 0.0052, transcribe: 0.007, local: 0 };
 
 export function sttProvider(env) {
   const name = env.STT_PROVIDER || "whisper";
   if (name === "local") return env.LOCAL_STT_URL ? "local" : null;
+  if (name === "transcribe") return env.AWS_ACCESS_KEY_ID ? "transcribe" : null;
   return env.AI ? name : null;
 }
 
@@ -32,6 +35,20 @@ export async function transcribe(env, bytes, contentType) {
     if (!res.ok) throw new Error(`local speech server: ${res.status}`);
     const out = await res.json();
     return { text: String(out.text || "").trim(), seconds: out.duration ?? null, provider };
+  }
+
+  if (provider === "transcribe") {
+    // Smart formatting (numbers, dates) is always on in this API and can't be turned off.
+    const out = await awsCall(env, {
+      service: "transcribe",
+      target: "Transcribe.TranscribeAudio",
+      path: "/synctranscriptions",
+      payload: { Language: "en", Media: { MediaBytes: toBase64(bytes) } },
+      timeoutMs: 15000,
+    });
+    const text = out?.TranscriptResponse?.Results?.Transcript;
+    // The response has no audio length, so the caller uses the length the page measured.
+    return { text: String(text || "").trim(), seconds: null, provider };
   }
 
   if (provider === "nova3") {

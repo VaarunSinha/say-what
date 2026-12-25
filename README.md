@@ -14,8 +14,7 @@ _Built for [Praktika.ai](https://praktika.ai) as a fun contribution. An independ
 
 https://github.com/user-attachments/assets/6cd2339f-fefe-4d67-96d8-ca1284ae4801
 
-
-
+The video shows every game, how a sentence is judged, the
 [Whisper surgery](https://github.com/VaarunSinha/verbatim-whisper) and the estimated cost per 1,000 learners.
 
 | You say "I will cook my family" | You say "I will cook **for** my family" |
