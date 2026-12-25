@@ -97,8 +97,8 @@
   "statUnits": { "en": "Tokens in / out · audio", "hi": "Tokens in / out · audio", "es": "Tokens entrada / salida · audio" },
   "stubNote": { "en": "Local preview: a keyword stand-in is judging, not the real model.", "hi": "Local preview: असली model नहीं, keyword वाला अस्थायी जज चल रहा है।", "es": "Vista local: juzga un sustituto por palabras clave, no el modelo real." },
   "footer": {
-    "en": "Independent project. Not affiliated with Praktika. Your voice is sent to a speech service to turn it into text. We don't save your recordings. If you tap \"That was right!\", we save the text of that sentence.",
-    "hi": "यह एक स्वतंत्र प्रोजेक्ट है। Praktika से इसका कोई संबंध नहीं है। आपकी आवाज़ को text में बदलने के लिए एक speech service को भेजा जाता है। हम आपकी रिकॉर्डिंग सेव नहीं करते। अगर आप \"मेरा वाक्य सही था!\" दबाते हैं, तो हम उस वाक्य का text सेव करते हैं।",
-    "es": "Proyecto independiente. Sin relación con Praktika. Tu voz se envía a un servicio de voz para convertirla en texto. No guardamos tus grabaciones. Si pulsas \"¡Estaba bien!\", guardamos el texto de esa frase."
+    "en": "Built for Praktika.ai as a fun contribution. An independent project, not affiliated with Praktika. Your voice is sent to a speech service to turn it into text. We don't save your recordings. If you tap \"That was right!\", we save the text of that sentence.",
+    "hi": "Praktika.ai के लिए एक मज़ेदार योगदान के रूप में बनाया गया। यह एक स्वतंत्र प्रोजेक्ट है, Praktika से इसका कोई संबंध नहीं है। आपकी आवाज़ को text में बदलने के लिए एक speech service को भेजा जाता है। हम आपकी रिकॉर्डिंग सेव नहीं करते। अगर आप \"मेरा वाक्य सही था!\" दबाते हैं, तो हम उस वाक्य का text सेव करते हैं।",
+    "es": "Creado para Praktika.ai como una contribución divertida. Proyecto independiente, sin relación con Praktika. Tu voz se envía a un servicio de voz para convertirla en texto. No guardamos tus grabaciones. Si pulsas \"¡Estaba bien!\", guardamos el texto de esa frase."
   }
 }

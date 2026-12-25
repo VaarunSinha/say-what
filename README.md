@@ -8,6 +8,8 @@
 
 Say "I will cook my family" and your family ends up in the pot. Add one small word and they get dinner.
 
+_Built for [Praktika.ai](https://praktika.ai) as a fun contribution. An independent project, not affiliated with Praktika._
+
 ## Demo (59 seconds)
 
 https://github.com/user-attachments/assets/6cd2339f-fefe-4d67-96d8-ca1284ae4801
