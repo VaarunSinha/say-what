@@ -10,9 +10,6 @@ Say "I will cook my family" and your family ends up in the pot. Add one small wo
 
 ## Demo (59 seconds)
 
-[![Watch the demo: all seven games, how a sentence is judged, the Whisper surgery and the estimated cost](docs/demo.jpg)](docs/demo.mp4)
-
-
 https://github.com/user-attachments/assets/6cd2339f-fefe-4d67-96d8-ca1284ae4801
 
 
