@@ -1,0 +1,192 @@
+{
+  "id": "throw",
+  "game": "literally",
+  "version": 1,
+  "title": "throw to / at",
+  "verb": "throw",
+  "verbForms": ["throw", "throws", "throwing", "threw", "thrown"],
+  "cardArt": "ball",
+  "rule": {
+    "en": "Throw TO someone so they can catch it. Throw AT someone to hit them.",
+    "hi": "\"Throw to\" = किसी की ओर फेंकना ताकि वह पकड़ सके। \"Throw at\" = किसी को मारने के लिए फेंकना।",
+    "es": "\"Throw to\" = lanzar para que lo atrape. \"Throw at\" = lanzar para darle."
+  },
+  "questions": {
+    "aim": {
+      "instructions": "What does the learner's sentence say about where the ball goes? Judge the exact words, not what would be kind or likely.",
+      "options": {
+        "to": "The ball is thrown TO a person, including 'throw grandma the ball' or 'throw you the ball'",
+        "at": "The ball is thrown AT a person",
+        "nobody_named": "No receiver is named: 'I will throw the ball', 'I am throwing it'",
+        "threw_a_person": "A person is the thing being thrown: 'I will throw grandma', 'I am throwing him'"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "id": "try",
+      "kind": "try",
+      "hint": "I will throw the ball…",
+      "say": ["I will throw the ball to you."],
+      "situation": {
+        "en": "Grandma wants to play catch. Tell her what you'll do with the ball.",
+        "hi": "दादी catch खेलना चाहती हैं। उन्हें बताइए कि आप गेंद का क्या करेंगे।",
+        "es": "La abuela quiere jugar a la pelota. Dile qué vas a hacer con la pelota."
+      },
+      "scene": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-neutral", "x": 24, "w": 45 },
+          { "img": "grandma-happy", "x": 76, "w": 44 },
+          { "img": "ball", "x": 41, "w": 14, "y": 6 }
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "kind": "test",
+      "say": ["I am throwing the ball to him."],
+      "situation": {
+        "en": "Your little brother wants to play. Tell Mum what you're doing. Use \"throw\".",
+        "hi": "आपका छोटा भाई खेलना चाहता है। माँ को बताइए कि आप क्या कर रहे हैं। \"throw\" का इस्तेमाल करें।",
+        "es": "Tu hermanito quiere jugar. Dile a mamá qué estás haciendo. Usa \"throw\"."
+      },
+      "scene": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-neutral", "x": 24, "w": 45 },
+          { "img": "kid-happy", "x": 76, "w": 40 },
+          { "img": "ball", "x": 41, "w": 14, "y": 6 }
+        ]
+      }
+    },
+    {
+      "id": "comeback",
+      "kind": "comeback",
+      "say": ["I will throw the ball to you."],
+      "situation": {
+        "en": "Dad is in the garden with his hands out. Tell him what's coming.",
+        "hi": "पापा बगीचे में हाथ फैलाए खड़े हैं। उन्हें बताइए कि क्या आ रहा है।",
+        "es": "Papá está en el jardín con las manos abiertas. Dile lo que le va a llegar."
+      },
+      "scene": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-neutral", "x": 24, "w": 45 },
+          { "img": "dad-happy", "x": 76, "w": 44 },
+          { "img": "ball", "x": 41, "w": 14, "y": 6 }
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "to-try",
+      "rounds": ["try"],
+      "when": { "aim": "to" },
+      "outcome": "right",
+      "banner": { "en": "NICE CATCH!", "hi": "क्या पकड़ा!", "es": "¡BUENA ATRAPADA!" },
+      "line": { "en": "They can catch it. That's a game.", "hi": "वे इसे पकड़ सकते हैं। यह हुआ खेल।", "es": "Puede atraparla. Eso es jugar." },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-throwing", "x": 24, "w": 47 },
+          { "img": "grandma-catching", "x": 76, "w": 46 },
+          { "img": "ball", "x": 62, "w": 15, "y": 26, "anim": "toss" }
+        ]
+      }
+    },
+    {
+      "id": "to-test",
+      "rounds": ["test"],
+      "when": { "aim": "to" },
+      "outcome": "right",
+      "banner": { "en": "NICE CATCH!", "hi": "क्या पकड़ा!", "es": "¡BUENA ATRAPADA!" },
+      "line": { "en": "They can catch it. That's a game.", "hi": "वे इसे पकड़ सकते हैं। यह हुआ खेल।", "es": "Puede atraparla. Eso es jugar." },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-throwing", "x": 24, "w": 47 },
+          { "img": "kid-happy", "x": 76, "w": 42, "anim": "pop" },
+          { "img": "ball", "x": 66, "w": 15, "y": 14, "anim": "toss" }
+        ]
+      }
+    },
+    {
+      "id": "to-comeback",
+      "rounds": ["comeback"],
+      "when": { "aim": "to" },
+      "outcome": "right",
+      "banner": { "en": "NICE CATCH!", "hi": "क्या पकड़ा!", "es": "¡BUENA ATRAPADA!" },
+      "line": { "en": "They can catch it. That's a game.", "hi": "वे इसे पकड़ सकते हैं। यह हुआ खेल।", "es": "Puede atraparla. Eso es jugar." },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-throwing", "x": 24, "w": 47 },
+          { "img": "dad-happy", "x": 76, "w": 46, "anim": "pop" },
+          { "img": "ball", "x": 66, "w": 15, "y": 16, "anim": "toss" }
+        ]
+      }
+    },
+    {
+      "id": "at-try",
+      "rounds": ["try"],
+      "when": { "aim": "at" },
+      "outcome": "wrong",
+      "banner": { "en": "INCOMING!", "hi": "बचो!", "es": "¡CUIDADO!" },
+      "line": { "en": "You're trying to hit them!", "hi": "आप तो उन्हें मारने की कोशिश कर रहे हैं!", "es": "¡Estás intentando darle!" },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-throwing", "x": 24, "w": 47 },
+          { "img": "grandma-ducking", "x": 75, "w": 46, "anim": "duck" },
+          { "img": "ball", "x": 66, "w": 20, "y": 44, "anim": "smash" }
+        ]
+      }
+    },
+    {
+      "id": "at-test",
+      "rounds": ["test"],
+      "when": { "aim": "at" },
+      "outcome": "wrong",
+      "banner": { "en": "INCOMING!", "hi": "बचो!", "es": "¡CUIDADO!" },
+      "line": { "en": "You're trying to hit them!", "hi": "आप तो उन्हें मारने की कोशिश कर रहे हैं!", "es": "¡Estás intentando darle!" },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-throwing", "x": 24, "w": 47 },
+          { "img": "kid-shocked", "x": 75, "w": 42, "anim": "duck" },
+          { "img": "ball", "x": 64, "w": 20, "y": 34, "anim": "smash" }
+        ]
+      }
+    },
+    {
+      "id": "at-comeback",
+      "rounds": ["comeback"],
+      "when": { "aim": "at" },
+      "outcome": "wrong",
+      "banner": { "en": "INCOMING!", "hi": "बचो!", "es": "¡CUIDADO!" },
+      "line": { "en": "You're trying to hit them!", "hi": "आप तो उन्हें मारने की कोशिश कर रहे हैं!", "es": "¡Estás intentando darle!" },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-throwing", "x": 24, "w": 47 },
+          { "img": "dad-shocked", "x": 75, "w": 46, "anim": "duck" },
+          { "img": "ball", "x": 66, "w": 20, "y": 36, "anim": "smash" }
+        ]
+      }
+    },
+    {
+      "id": "nobody",
+      "when": { "aim": "nobody_named" },
+      "outcome": "off",
+      "line": { "en": "Who gets it? Say \"the ball to…\" or \"at…\".", "hi": "गेंद किसे मिलेगी? \"the ball to…\" या \"at…\" कहिए।", "es": "¿Para quién es? Di \"the ball to…\" o \"at…\"." }
+    },
+    {
+      "id": "person",
+      "when": { "aim": "threw_a_person" },
+      "outcome": "off",
+      "line": { "en": "Throw the ball, not the person. What are you throwing?", "hi": "गेंद फेंकिए, इंसान नहीं। आप क्या फेंक रहे हैं?", "es": "Lanza la pelota, no a la persona. ¿Qué estás lanzando?" }
+    }
+  ]
+}

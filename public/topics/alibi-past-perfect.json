@@ -1,0 +1,192 @@
+{
+  "id": "alibi-past-perfect",
+  "game": "alibi",
+  "version": 1,
+  "title": "past perfect",
+  "cardArt": "empty-plate",
+  "intro": {
+    "en": "You say the plate was already empty. Let's be exact.",
+    "hi": "आप कहते हैं कि प्लेट पहले से खाली थी। चलिए ठीक-ठीक समझते हैं।",
+    "es": "Dice que el plato ya estaba vacío. Seamos exactos."
+  },
+  "rule": {
+    "en": "\"Had + past form\" = it happened before that moment. \"The thief had left\" = already gone.",
+    "hi": "\"Had + past form\" = वह काम उस पल से पहले हो चुका था। \"The thief had left\" = चोर पहले ही जा चुका था।",
+    "es": "\"Had + participio\" = pasó antes de ese momento. \"The thief had left\" = ya se había ido."
+  },
+  "questions": {
+    "shape": {
+      "instructions": "Is the learner's answer a sentence with a subject and a verb?",
+      "options": {
+        "full_sentence": "It has a subject and a verb: 'The thief had left', 'Somebody had eaten it'",
+        "fragment": "Only a word or phrase with no verb or no subject: 'The thief.', 'Left.'"
+      }
+    },
+    "order": {
+      "instructions": "Judge only the main action, not a 'When I arrived' or 'When the police came' clause. Which verb form is it, exactly as written?",
+      "options": {
+        "had_before": "had (or 'd) + past participle: 'had left', 'had taken', 'had washed', 'had eaten', 'I'd washed'",
+        "simple_past": "Simple past of an action with no had/has/have: 'left', 'took', 'washed', 'ate', 'ran away'",
+        "has_or_have": "has or have + past participle: 'has left', 'have washed'",
+        "other": "Anything else: only a state ('the cake was gone'), present or future, or broken forms"
+      }
+    },
+    "action": {
+      "instructions": "What is the main action?",
+      "options": {
+        "leave": "someone left, went, ran away, escaped",
+        "take_or_eat": "someone took, ate, stole or finished something",
+        "wash": "someone washed or cleaned something",
+        "other": "another action, or none"
+      }
+    },
+    "cake": {
+      "instructions": "Does the sentence say that the speaker ate, took or stole the cake (any tense)?",
+      "options": {
+        "speaker_had_the_cake": "The speaker says they ate, took or stole cake",
+        "no_such_claim": "Anything else, including washing the plate, or saying someone else did it"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "id": "t1",
+      "kind": "try",
+      "hint": "When I arrived, the thief…",
+      "say": ["When I arrived, the thief had left."],
+      "situation": {
+        "en": "You never saw the thief? Then start with \"When I arrived, the thief…\"",
+        "hi": "आपने चोर को देखा ही नहीं? तो \"When I arrived, the thief…\" से शुरू करें।",
+        "es": "¿No vio al ladrón? Entonces empiece con \"When I arrived, the thief…\""
+      }
+    },
+    {
+      "id": "t2",
+      "kind": "try",
+      "hint": "When I arrived, somebody…",
+      "say": ["When I arrived, somebody had taken it."],
+      "situation": {
+        "en": "And the cake? Start with \"When I arrived, somebody…\"",
+        "hi": "और केक? \"When I arrived, somebody…\" से शुरू करें।",
+        "es": "¿Y la tarta? Empiece con \"When I arrived, somebody…\""
+      }
+    },
+    {
+      "id": "test",
+      "kind": "test",
+      "say": ["When the police came, I had washed the plate."],
+      "situation": {
+        "en": "You washed the plate before the police came. Say it, starting \"When the police came, I…\"",
+        "hi": "पुलिस के आने से पहले आपने प्लेट धो दी थी। \"When the police came, I…\" से शुरू करके कहिए।",
+        "es": "Lavó el plato antes de que llegara la policía. Dígalo empezando por \"When the police came, I…\""
+      }
+    },
+    {
+      "id": "comeback",
+      "kind": "comeback",
+      "say": ["Somebody had eaten it."],
+      "situation": {
+        "en": "One last time. You got to the party and the cake was gone. What happened before you got there?",
+        "hi": "आख़िरी बार। आप पार्टी में पहुँचे और केक गायब था। आपके पहुँचने से पहले क्या हुआ था?",
+        "es": "Una última vez. Llegó a la fiesta y la tarta no estaba. ¿Qué había pasado antes de llegar?"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "fragment",
+      "when": { "shape": "fragment" },
+      "outcome": "off",
+      "line": { "en": "Full sentence, please.", "hi": "पूरा वाक्य बोलिए।", "es": "Una frase completa, por favor." }
+    },
+    {
+      "id": "had-cake",
+      "when": { "order": "had_before", "cake": "speaker_had_the_cake" },
+      "outcome": "right",
+      "points": 20,
+      "line": { "en": "You had already eaten it? Perfect grammar. Full confession.", "hi": "आप पहले ही खा चुके थे? Grammar बढ़िया। पूरा इक़रार।", "es": "¿Ya se la había comido? Gramática perfecta. Confesión completa." },
+      "art": {
+        "bg": "cake-room",
+        "layers": [{ "img": "you-eating-cake", "x": 50, "w": 56, "anim": "pop" }]
+      }
+    },
+    {
+      "id": "had",
+      "when": { "order": "had_before" },
+      "outcome": "right",
+      "banner": { "en": "TOO LATE", "hi": "बहुत देर हो गई", "es": "DEMASIADO TARDE" },
+      "line": { "en": "So you never saw their face. Pity.", "hi": "तो आपने उसका चेहरा नहीं देखा। अफ़सोस।", "es": "Así que no le vio la cara. Lástima." },
+      "art": {
+        "bg": "cake-room",
+        "layers": [
+          { "img": "you-shocked", "x": 36, "w": 52, "anim": "jolt" },
+          { "img": "empty-plate", "x": 74, "w": 30, "y": -5, "anim": "drop" }
+        ]
+      }
+    },
+    {
+      "id": "saw-thief",
+      "when": { "order": "simple_past", "action": "leave" },
+      "outcome": "wrong",
+      "banner": { "en": "YOU SAW THEM!", "hi": "आपने देखा था!", "es": "¡LO VIO!" },
+      "line": { "en": "The thief left when you arrived? Why didn't you stop them?", "hi": "आपके पहुँचते ही चोर गया? आपने रोका क्यों नहीं?", "es": "¿El ladrón se fue cuando usted llegó? ¿Por qué no lo detuvo?" },
+      "extra": {
+        "en": "Good English, but it means this happened after you got there.",
+        "hi": "अंग्रेज़ी सही है, पर इसका मतलब है कि यह आपके पहुँचने के बाद हुआ।",
+        "es": "Buen inglés, pero significa que pasó después de que usted llegara."
+      },
+      "art": {
+        "bg": "cake-room",
+        "layers": [
+          { "img": "thief-running-with-cake", "x": 68, "w": 50, "anim": "sneak" },
+          { "img": "you-neutral", "x": 26, "w": 46 }
+        ]
+      }
+    },
+    {
+      "id": "watched",
+      "when": { "order": "simple_past", "action": "take_or_eat" },
+      "outcome": "wrong",
+      "banner": { "en": "YOU WATCHED?!", "hi": "आप देखते रहे?!", "es": "¡¿SE QUEDÓ MIRANDO?!" },
+      "line": { "en": "Somebody took it while you stood there?", "hi": "आपके खड़े-खड़े कोई ले गया?", "es": "¿Alguien se la llevó con usted allí delante?" },
+      "extra": {
+        "en": "Good English, but it means this happened after you got there.",
+        "hi": "अंग्रेज़ी सही है, पर इसका मतलब है कि यह आपके पहुँचने के बाद हुआ।",
+        "es": "Buen inglés, pero significa que pasó después de que usted llegara."
+      },
+      "art": {
+        "bg": "cake-room",
+        "layers": [{ "img": "thief-running-with-cake", "x": 55, "w": 60, "anim": "sneak" }]
+      }
+    },
+    {
+      "id": "washed",
+      "when": { "order": "simple_past", "action": "wash" },
+      "outcome": "wrong",
+      "banner": { "en": "IN FRONT OF THE POLICE?!", "hi": "पुलिस के सामने?!", "es": "¡¿DELANTE DE LA POLICÍA?!" },
+      "line": { "en": "You washed it while we watched?", "hi": "आपने हमारे देखते-देखते धो दी?", "es": "¿La lavó mientras mirábamos?" },
+      "extra": {
+        "en": "Good English, but it means this happened after you got there.",
+        "hi": "अंग्रेज़ी सही है, पर इसका मतलब है कि यह आपके पहुँचने के बाद हुआ।",
+        "es": "Buen inglés, pero significa que pasó después de que usted llegara."
+      },
+      "art": {
+        "bg": "interrogation-room",
+        "layers": [
+          { "img": "detective-pointing", "x": 34, "w": 56, "anim": "loom" },
+          { "img": "empty-plate", "x": 75, "w": 32, "y": -5, "anim": "drop" }
+        ]
+      }
+    },
+    {
+      "id": "has",
+      "when": { "order": "has_or_have" },
+      "outcome": "wrong",
+      "line": { "en": "Has? This was last night.", "hi": "Has? यह कल रात की बात है।", "es": "¿Has? Esto fue anoche." },
+      "art": {
+        "bg": "interrogation-room",
+        "layers": [{ "img": "detective-suspicious", "x": 50, "w": 60, "anim": "loom" }]
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+voice-test/audio/
+voice-test/real/
+*.aiff
+__pycache__/
+.DS_Store
+.impeccable/
+
+# Private working notes, not part of the published project
+BRIEF.md
+art-prompts.md
+say-what.html
+
+# The Whisper research has its own repository, verbatim-whisper. Some files here hold learner sentences
+# under a non-commercial licence, so none of this folder is ever committed.
+voice-test/surgery/
+
+# An early sketch, not used by the game
+family-in-pot.svg

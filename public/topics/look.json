@@ -1,0 +1,230 @@
+{
+  "id": "look",
+  "game": "literally",
+  "version": 1,
+  "title": "look at / for / after",
+  "verb": "look",
+  "verbForms": ["look", "looks", "looking", "looked"],
+  "cardArt": "you-searching",
+  "rule": {
+    "en": "\"Look at\" = use your eyes. \"Look for\" = try to find. \"Look after\" = take care of.",
+    "hi": "\"Look at\" = देखना। \"Look for\" = ढूँढना। \"Look after\" = देखभाल करना।",
+    "es": "\"Look at\" = mirar. \"Look for\" = buscar. \"Look after\" = cuidar."
+  },
+  "questions": {
+    "phrase": {
+      "instructions": "Which form of the verb 'look' does the learner's sentence use? Judge the exact words, not what would make sense in the scene.",
+      "options": {
+        "at": "'look at', 'looking at', 'looks at', 'looked at'",
+        "for": "'look for', 'looking for', 'looked for'",
+        "after": "'look after', 'looking after', 'looked after'",
+        "no_small_word": "'look' followed directly by a person or thing, or by nothing: 'I am looking my ball', 'I look the baby'",
+        "other_words": "The verb 'look' is used in some other way ('I look tired', 'look up', 'look into') or is not used"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "id": "try",
+      "kind": "try",
+      "hint": "I am looking…",
+      "say": ["I am looking after the baby."],
+      "situation": {
+        "en": "Mum went out and left you with the baby. She phones: \"What are you doing?\" Use \"look\".",
+        "hi": "माँ बच्चे को आपके पास छोड़कर बाहर गई हैं। वे फ़ोन करती हैं: \"What are you doing?\" \"look\" का इस्तेमाल करें।",
+        "es": "Mamá ha salido y te ha dejado con el bebé. Llama: \"What are you doing?\" Usa \"look\"."
+      },
+      "scene": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "you-neutral", "x": 33, "w": 48 },
+          { "img": "baby-sitting", "x": 72, "w": 32, "y": -1 }
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "kind": "test",
+      "say": ["I am looking for my ball."],
+      "situation": {
+        "en": "Your ball is lost in the garden. Grandma asks what you're doing. Use \"look\".",
+        "hi": "आपकी गेंद बगीचे में खो गई है। दादी पूछती हैं कि आप क्या कर रहे हैं। \"look\" का इस्तेमाल करें।",
+        "es": "Tu pelota se ha perdido en el jardín. La abuela pregunta qué haces. Usa \"look\"."
+      },
+      "scene": {
+        "bg": "garden",
+        "layers": [
+          { "img": "grandma-happy", "x": 72, "w": 44 },
+          { "img": "you-neutral", "x": 30, "w": 46 }
+        ]
+      }
+    },
+    {
+      "id": "comeback",
+      "kind": "comeback",
+      "say": ["I am looking after my grandma."],
+      "situation": {
+        "en": "Grandma is ill. Your friend asks why you can't come out. Use \"look\".",
+        "hi": "दादी बीमार हैं। दोस्त पूछता है कि आप बाहर क्यों नहीं आ सकते। \"look\" का इस्तेमाल करें।",
+        "es": "La abuela está enferma. Tu amigo pregunta por qué no puedes salir. Usa \"look\"."
+      },
+      "scene": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "grandma-happy", "x": 70, "w": 46 },
+          { "img": "you-neutral", "x": 30, "w": 45 }
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "try-after",
+      "rounds": ["try"],
+      "when": { "phrase": "after" },
+      "outcome": "right",
+      "banner": { "en": "BEST BABYSITTER", "hi": "सबसे अच्छी देखभाल", "es": "NIÑERO DEL AÑO" },
+      "line": { "en": "You're taking care of the baby.", "hi": "आप बच्चे की देखभाल कर रहे हैं।", "es": "Estás cuidando del bebé." },
+      "art": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "you-holding-baby", "x": 50, "w": 58 },
+          { "img": "baby-sitting", "x": 51.5, "w": 27, "y": 3, "anim": "drop" }
+        ]
+      }
+    },
+    {
+      "id": "try-at",
+      "rounds": ["try"],
+      "when": { "phrase": "at" },
+      "outcome": "wrong",
+      "banner": { "en": "JUST… STARING", "hi": "बस… घूर रहे हैं", "es": "SOLO… MIRANDO" },
+      "line": { "en": "Your eyes are on the baby. Who's stopping it crawling away?", "hi": "आप बस बच्चे को देख रहे हैं। उसे भागने से कौन रोकेगा?", "es": "Solo lo estás mirando. ¿Quién evita que se vaya gateando?" },
+      "art": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "you-neutral", "x": 25, "w": 48 },
+          { "img": "baby-crawling", "x": 68, "w": 30, "y": -2, "anim": "crawl" }
+        ]
+      }
+    },
+    {
+      "id": "try-for",
+      "rounds": ["try"],
+      "when": { "phrase": "for" },
+      "outcome": "wrong",
+      "banner": { "en": "YOU LOST THE BABY?!", "hi": "बच्चा खो दिया?!", "es": "¡¿HAS PERDIDO AL BEBÉ?!" },
+      "line": { "en": "Mum heard that the baby is missing!", "hi": "माँ ने समझा कि बच्चा गायब है!", "es": "¡Mamá ha entendido que el bebé ha desaparecido!" },
+      "art": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "you-searching", "x": 30, "w": 48, "anim": "search" },
+          { "img": "mum-shocked", "x": 74, "w": 46, "anim": "jolt" }
+        ]
+      }
+    },
+    {
+      "id": "test-for",
+      "rounds": ["test"],
+      "when": { "phrase": "for" },
+      "outcome": "right",
+      "banner": { "en": "THERE IT IS!", "hi": "मिल गई!", "es": "¡AHÍ ESTÁ!" },
+      "line": { "en": "You're trying to find it.", "hi": "आप उसे ढूँढ रहे हैं।", "es": "Estás intentando encontrarla." },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-searching", "x": 36, "w": 52, "anim": "search" },
+          { "img": "ball", "x": 80, "w": 19, "y": 2, "anim": "bounce" }
+        ]
+      }
+    },
+    {
+      "id": "test-at",
+      "rounds": ["test"],
+      "when": { "phrase": "at" },
+      "outcome": "wrong",
+      "banner": { "en": "SO YOU FOUND IT?", "hi": "तो मिल गई?", "es": "¿YA LA HAS ENCONTRADO?" },
+      "line": { "en": "If you're looking at it, it isn't lost.", "hi": "अगर आप उसे देख रहे हैं, तो वह खोई नहीं है।", "es": "Si la estás mirando, no está perdida." },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-neutral", "x": 32, "w": 50 },
+          { "img": "ball", "x": 70, "w": 24, "y": 2, "anim": "drop" }
+        ]
+      }
+    },
+    {
+      "id": "test-after",
+      "rounds": ["test"],
+      "when": { "phrase": "after" },
+      "outcome": "wrong",
+      "banner": { "en": "SWEET DREAMS, BALL", "hi": "सो जा, गेंद", "es": "DULCES SUEÑOS, PELOTA" },
+      "line": { "en": "You're babysitting a ball.", "hi": "आप एक गेंद की देखभाल कर रहे हैं।", "es": "Estás haciendo de niñera de una pelota." },
+      "art": {
+        "bg": "garden",
+        "layers": [
+          { "img": "you-holding-baby", "x": 50, "w": 58 },
+          { "img": "ball", "x": 51, "w": 22, "y": 9, "anim": "drop" },
+          { "zzz": true, "x": 68, "y": 48 }
+        ]
+      }
+    },
+    {
+      "id": "back-after",
+      "rounds": ["comeback"],
+      "when": { "phrase": "after" },
+      "outcome": "right",
+      "banner": { "en": "GOOD GRANDCHILD", "hi": "अच्छे बच्चे", "es": "BUEN NIETO" },
+      "line": { "en": "You're taking care of her.", "hi": "आप उनकी देखभाल कर रहे हैं।", "es": "La estás cuidando." },
+      "art": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "you-happy", "x": 30, "w": 45 },
+          { "img": "grandma-happy", "x": 70, "w": 47, "anim": "pop" }
+        ]
+      }
+    },
+    {
+      "id": "back-at",
+      "rounds": ["comeback"],
+      "when": { "phrase": "at" },
+      "outcome": "wrong",
+      "banner": { "en": "STILL STARING", "hi": "अब भी घूर रहे हैं", "es": "SIGUES MIRANDO" },
+      "line": { "en": "You're only watching her. All day?", "hi": "आप उन्हें बस देख रहे हैं। पूरा दिन?", "es": "Solo la estás mirando. ¿Todo el día?" },
+      "art": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "you-neutral", "x": 35, "w": 58, "anim": "loom" },
+          { "img": "grandma-happy", "x": 76, "w": 42 }
+        ]
+      }
+    },
+    {
+      "id": "back-for",
+      "rounds": ["comeback"],
+      "when": { "phrase": "for" },
+      "outcome": "wrong",
+      "banner": { "en": "GRANDMA IS MISSING!", "hi": "दादी गायब!", "es": "¡LA ABUELA HA DESAPARECIDO!" },
+      "line": { "en": "You said you can't find her.", "hi": "आपने कहा कि वे मिल नहीं रहीं।", "es": "Has dicho que no la encuentras." },
+      "art": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "sofa", "x": 68, "w": 52, "y": -12 },
+          { "img": "you-searching", "x": 34, "w": 52, "anim": "search" }
+        ]
+      }
+    },
+    {
+      "id": "no-word",
+      "when": { "phrase": "no_small_word" },
+      "outcome": "off",
+      "line": { "en": "\"Look\" needs a little word after it.", "hi": "\"Look\" के बाद एक छोटा शब्द चाहिए।", "es": "\"Look\" necesita una palabrita después." }
+    },
+    {
+      "id": "other-words",
+      "when": { "phrase": "other_words" },
+      "outcome": "off",
+      "line": { "en": "Good English! Now try it with \"look\".", "hi": "अंग्रेज़ी अच्छी है! अब \"look\" के साथ कहिए।", "es": "¡Buen inglés! Ahora dilo con \"look\"." }
+    }
+  ]
+}

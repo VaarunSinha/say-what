@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "speech",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-I", "dev/local_stt.py"],
+      "port": 8788
+    },
+    {
+      "name": "game",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["wrangler", "dev", "--env", "local", "--port", "8787"],
+      "port": 8787
+    }
+  ]
+}

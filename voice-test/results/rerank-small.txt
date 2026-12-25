@@ -1,0 +1,28 @@
+
+Indian voices, mistake spoken (n=64); spoken sentence among the guesses: 94%
+  alpha 0   : kept 81%  swapped 6%  garbled 12%
+  alpha 0.1 : kept 80%  swapped 6%  garbled 14%
+  alpha 0.2 : kept 81%  swapped 3%  garbled 16%
+  alpha 0.3 : kept 80%  swapped 3%  garbled 17%
+  alpha 0.5 : kept 75%  swapped 6%  garbled 19%
+
+Indian voices, correct spoken (n=64); spoken sentence among the guesses: 97%
+  alpha 0   : kept 94%  swapped 2%  garbled 5%
+  alpha 0.1 : kept 94%  swapped 2%  garbled 5%
+  alpha 0.2 : kept 89%  swapped 2%  garbled 9%
+  alpha 0.3 : kept 88%  swapped 3%  garbled 9%
+  alpha 0.5 : kept 88%  swapped 3%  garbled 9%
+
+all voices, mistake spoken (n=128); spoken sentence among the guesses: 77%
+  alpha 0   : kept 60%  swapped 5%  garbled 35%
+  alpha 0.1 : kept 59%  swapped 5%  garbled 37%
+  alpha 0.2 : kept 59%  swapped 3%  garbled 38%
+  alpha 0.3 : kept 55%  swapped 3%  garbled 41%
+  alpha 0.5 : kept 52%  swapped 4%  garbled 45%
+
+all voices, correct spoken (n=128); spoken sentence among the guesses: 85%
+  alpha 0   : kept 75%  swapped 1%  garbled 24%
+  alpha 0.1 : kept 71%  swapped 1%  garbled 28%
+  alpha 0.2 : kept 64%  swapped 1%  garbled 35%
+  alpha 0.3 : kept 60%  swapped 2%  garbled 38%
+  alpha 0.5 : kept 60%  swapped 2%  garbled 38%

@@ -1,0 +1,175 @@
+{
+  "id": "alibi-past-continuous",
+  "game": "alibi",
+  "version": 1,
+  "title": "past continuous",
+  "cardArt": "detective-pointing",
+  "intro": {
+    "en": "At eight the lights went out. That is when the cake vanished.",
+    "hi": "आठ बजे बत्ती चली गई। केक तभी गायब हुआ।",
+    "es": "A las ocho se fue la luz. Fue entonces cuando desapareció la tarta."
+  },
+  "rule": {
+    "en": "\"Was / were + -ing\" = already happening at that moment. The simple past = it happened then.",
+    "hi": "\"Was / were + -ing\" = वह काम उस समय पहले से चल रहा था। Simple past = वह काम उसी समय हुआ।",
+    "es": "\"Was / were + -ing\" = ya estaba pasando en ese momento. El pasado simple = pasó entonces."
+  },
+  "questions": {
+    "shape": {
+      "instructions": "Is the learner's answer a sentence with a subject and a verb?",
+      "options": {
+        "full_sentence": "It has a subject and a verb: 'I was reading', 'They were sleeping'",
+        "fragment": "Only a word or phrase with no verb or no subject: 'Watching TV.', 'My family.'"
+      }
+    },
+    "form": {
+      "instructions": "Which verb form does the learner use for the action? Judge the exact words written. Ignore whether subject and verb agree.",
+      "options": {
+        "was_were_ing": "was or were followed by an -ing verb: 'I was watching', 'they were sleeping'",
+        "simple_past": "A simple past action with no was/were + -ing: 'I watched', 'I ate', 'he cooked'",
+        "present": "A present form: 'I watch', 'I am watching', 'they sleep'",
+        "future": "A future form: 'I will watch', 'I am going to watch'",
+        "state_only": "was or were with no -ing action, only a place or feeling: 'I was at home', 'I was tired'"
+      }
+    },
+    "agreement": {
+      "instructions": "Do 'was' and 'were' match the subject?",
+      "options": {
+        "matches": "I/he/she/it/one person + was; you/we/they/several people + were; or no was/were at all",
+        "mismatched": "'I were', 'he were', 'they was', 'we was', 'my parents was'"
+      }
+    },
+    "activity": {
+      "instructions": "What activity does the sentence mention?",
+      "options": {
+        "watch": "watching a film, TV, a match",
+        "eat": "eating or having food",
+        "sleep": "sleeping",
+        "cook": "cooking",
+        "other": "another activity, or none"
+      }
+    },
+    "cake": {
+      "instructions": "Does the sentence say that the speaker ate, took or stole the cake (any tense)?",
+      "options": {
+        "speaker_had_the_cake": "The speaker says they ate, were eating, took or stole cake",
+        "no_such_claim": "Anything else, including denying it or saying someone else did"
+      }
+    }
+  },
+  "flashback": {
+    "place": { "other": "living-room" },
+    "activity": {
+      "watch": [{ "img": "sofa", "x": 50, "w": 66, "y": -16 }, { "img": "you-neutral", "x": 50, "w": 45 }],
+      "eat": [{ "img": "you-happy", "x": 50, "w": 44, "y": 19 }, { "img": "dinner-table", "x": 50, "w": 46, "y": -14 }],
+      "sleep": [{ "img": "sofa", "x": 50, "w": 66, "y": -16 }, { "img": "you-bored", "x": 50, "w": 45, "anim": "slump" }, { "zzz": true, "x": 68, "y": 58 }],
+      "cook": [{ "img": "you-neutral", "x": 42, "w": 46 }, { "img": "pot-back", "x": 70, "w": 34, "y": -8 }],
+      "other": [{ "img": "you-neutral", "x": 50, "w": 50 }]
+    }
+  },
+  "rounds": [
+    {
+      "id": "t1",
+      "kind": "try",
+      "hint": "I was…",
+      "say": ["I was watching TV."],
+      "situation": { "en": "What were you doing when the lights went out?", "hi": "बत्ती जाने पर आप क्या कर रहे थे?", "es": "¿Qué estaba haciendo cuando se fue la luz?" }
+    },
+    {
+      "id": "t2",
+      "kind": "try",
+      "hint": "My friend was…",
+      "say": ["My friend was cooking."],
+      "situation": { "en": "And your friend?", "hi": "और आपका दोस्त?", "es": "¿Y su amigo?" }
+    },
+    {
+      "id": "test",
+      "kind": "test",
+      "say": ["I was reading."],
+      "situation": {
+        "en": "At nine the phone rang. What were you doing?",
+        "hi": "नौ बजे फ़ोन बजा। आप क्या कर रहे थे?",
+        "es": "A las nueve sonó el teléfono. ¿Qué estaba haciendo?"
+      }
+    },
+    {
+      "id": "comeback",
+      "kind": "comeback",
+      "say": ["They were sleeping."],
+      "situation": {
+        "en": "Back to the lights. What was your family doing?",
+        "hi": "बत्ती वाली बात पर लौटते हैं। आपका परिवार क्या कर रहा था?",
+        "es": "Volvamos a la luz. ¿Qué estaba haciendo su familia?"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "fragment",
+      "when": { "shape": "fragment" },
+      "outcome": "off",
+      "line": { "en": "Full sentence, please.", "hi": "पूरा वाक्य बोलिए।", "es": "Una frase completa, por favor." }
+    },
+    {
+      "id": "mismatch",
+      "when": { "agreement": "mismatched" },
+      "outcome": "off",
+      "line": { "en": "Almost. I was, they were.", "hi": "लगभग सही। I was, they were.", "es": "Casi. I was, they were." }
+    },
+    {
+      "id": "ing-cake",
+      "when": { "form": "was_were_ing", "cake": "speaker_had_the_cake" },
+      "outcome": "right",
+      "points": 20,
+      "line": { "en": "Grammar perfect. Alibi terrible.", "hi": "Grammar बढ़िया। Alibi बेकार।", "es": "Gramática perfecta. Coartada pésima." },
+      "art": {
+        "bg": "cake-room",
+        "dim": true,
+        "layers": [{ "img": "you-eating-cake", "x": 50, "w": 56, "anim": "pop" }]
+      }
+    },
+    {
+      "id": "ing",
+      "when": { "form": "was_were_ing" },
+      "outcome": "right",
+      "banner": { "en": "ALREADY BUSY", "hi": "पहले से व्यस्त", "es": "YA OCUPADO" },
+      "line": { "en": "Busy before it went dark. Go on.", "hi": "अंधेरा होने से पहले से व्यस्त थे। आगे बताइए।", "es": "Ocupado antes del apagón. Continúe." },
+      "art": "$flashback",
+      "dim": true
+    },
+    {
+      "id": "simple",
+      "when": { "form": "simple_past" },
+      "outcome": "wrong",
+      "banner": { "en": "YOU STARTED IN THE DARK?!", "hi": "अंधेरे में शुरू किया?!", "es": "¡¿EMPEZÓ A OSCURAS?!" },
+      "line": { "en": "The lights went out, and THEN you ate? How convenient.", "hi": "बत्ती गई, और फिर आपने खाया? क्या संयोग है।", "es": "¿Se fue la luz y ENTONCES comió? Qué oportuno." },
+      "extra": {
+        "en": "Good English, but it means you started at that moment.",
+        "hi": "अंग्रेज़ी सही है, पर इसका मतलब है कि आपने उसी समय शुरू किया।",
+        "es": "Buen inglés, pero significa que empezó en ese momento."
+      },
+      "art": {
+        "bg": "cake-room",
+        "dim": true,
+        "layers": [{ "img": "you-eating-cake", "x": 50, "w": 56, "anim": "pop" }]
+      }
+    },
+    {
+      "id": "now",
+      "when": { "form": ["present", "future"] },
+      "outcome": "wrong",
+      "banner": { "en": "RIGHT NOW?!", "hi": "अभी?!", "es": "¡¿AHORA MISMO?!" },
+      "line": { "en": "The lights are on now. I mean last night.", "hi": "अभी तो बत्ती जल रही है। मैं कल रात की बात कर रहा हूँ।", "es": "Ahora hay luz. Me refiero a anoche." },
+      "art": {
+        "bg": "interrogation-room",
+        "layers": [{ "img": "detective-pointing", "x": 50, "w": 60, "anim": "loom" }]
+      }
+    },
+    {
+      "id": "state",
+      "when": { "form": "state_only" },
+      "outcome": "off",
+      "line": { "en": "Yes, but what were you doing?", "hi": "हाँ, पर आप कर क्या रहे थे?", "es": "Sí, pero ¿qué estaba haciendo?" }
+    }
+  ]
+}

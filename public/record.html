@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Voice test recorder</title>
+  <style>
+    body { margin: 0 auto; max-width: 520px; padding: 24px 18px 60px; font: 16px/1.5 system-ui, sans-serif; color: #0d0d0d; }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    .card { background: #f7f6fa; border-radius: 24px; padding: 22px; margin: 16px 0; }
+    .sentence { font-size: 30px; font-weight: 600; line-height: 1.25; margin: 6px 0 18px; }
+    input { font: inherit; width: 100%; box-sizing: border-box; padding: 12px 16px; border: 2px solid #e5e1ec; border-radius: 30px; }
+    button { font: inherit; font-weight: 600; border: 0; border-radius: 40px; padding: 14px 24px; background: #eeecf3; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    button.main { background: #7429ff; color: #fff; width: 100%; padding: 20px; }
+    button.main.live { background: #ff2d55; }
+    button:disabled { opacity: 0.45; }
+    .row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+    small { color: #4b4458; }
+  </style>
+</head>
+<body>
+  <h1>Voice test</h1>
+  <p>Read each sentence <b>exactly as written</b>, including the ones that sound wrong. Speak the way you normally speak.</p>
+  <p><small>Recordings stay on this device until you press Download and send the file yourself. Nothing is uploaded.</small></p>
+
+  <div class="card" id="setup">
+    <label for="who">Your first name</label>
+    <input id="who" maxlength="20" autocomplete="off">
+    <div class="row"><button id="begin">Start</button></div>
+  </div>
+
+  <div class="card" id="rec" hidden>
+    <small id="count"></small>
+    <p class="sentence" id="text"></p>
+    <button class="main" id="hold">Hold to record</button>
+    <audio id="play" controls hidden style="width:100%;margin-top:12px"></audio>
+    <div class="row">
+      <button id="prev">Back</button>
+      <button id="next">Next</button>
+      <button id="save" disabled>Download recordings</button>
+    </div>
+    <p><small id="status" role="status"></small></p>
+  </div>
+
+  <script type="module">
+    const $ = (id) => document.getElementById(id);
+    const sentences = await (await fetch("/record-sentences.json")).json();
+    const clips = new Map();
+    let at = 0, stream, recorder, speaker, limit;
+    const device = /iPhone|iPad/.test(navigator.userAgent) ? "iphone" : /Android/.test(navigator.userAgent) ? "android" : "computer";
+    const types = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"];
+
+    function show() {
+      const s = sentences[at];
+      $("count").textContent = `${at + 1} of ${sentences.length} · ${clips.size} recorded`;
+      $("text").textContent = s.text;
+      const clip = clips.get(s.id);
+      $("play").hidden = !clip;
+      if (clip) $("play").src = URL.createObjectURL(clip.blob);
+      $("save").disabled = !clips.size;
+    }
+
+    $("begin").onclick = async () => {
+      speaker = $("who").value.toLowerCase().replace(/[^a-z]/g, "") || "someone";
+      try {
+        stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      } catch {
+        alert("Please allow the microphone.");
+        return;
+      }
+      $("setup").hidden = true;
+      $("rec").hidden = false;
+      show();
+    };
+
+    const stop = () => recorder?.state === "recording" && recorder.stop();
+    $("hold").addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      if (recorder?.state === "recording") return;
+      const id = sentences[at].id;
+      const mimeType = types.find((t) => MediaRecorder.isTypeSupported(t));
+      const chunks = [];
+      recorder = new MediaRecorder(stream, { mimeType, audioBitsPerSecond: 32000 });
+      recorder.ondataavailable = (ev) => chunks.push(ev.data);
+      recorder.onstop = () => {
+        clearTimeout(limit);
+        const type = recorder.mimeType || mimeType;
+        clips.set(id, { blob: new Blob(chunks, { type }), ext: type.includes("mp4") ? "mp4" : "webm" });
+        $("hold").classList.remove("live");
+        $("hold").textContent = "Hold to record";
+        show();
+      };
+      recorder.start();
+      $("hold").classList.add("live");
+      $("hold").textContent = "Recording… let go when done";
+      limit = setTimeout(stop, 10000);
+    });
+    for (const type of ["pointerup", "pointercancel", "pointerleave"]) $("hold").addEventListener(type, stop);
+    $("hold").addEventListener("contextmenu", (e) => e.preventDefault());
+    $("prev").onclick = () => { at = Math.max(0, at - 1); show(); };
+    $("next").onclick = () => { at = Math.min(sentences.length - 1, at + 1); show(); };
+
+    // A plain zip with no compression (audio is already compressed).
+    const table = Array.from({ length: 256 }, (_, n) => {
+      let c = n;
+      for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+      return c >>> 0;
+    });
+    const crc32 = (bytes) => {
+      let c = 0xffffffff;
+      for (const b of bytes) c = table[(c ^ b) & 255] ^ (c >>> 8);
+      return (c ^ 0xffffffff) >>> 0;
+    };
+    const record = (size, fields) => {
+      const view = new DataView(new ArrayBuffer(size));
+      for (const [offset, value, bytes] of fields) bytes === 4 ? view.setUint32(offset, value, true) : view.setUint16(offset, value, true);
+      return new Uint8Array(view.buffer);
+    };
+    async function zip(files) {
+      const parts = [], central = [];
+      let offset = 0;
+      for (const { name, blob } of files) {
+        const data = new Uint8Array(await blob.arrayBuffer());
+        const nameBytes = new TextEncoder().encode(name);
+        const crc = crc32(data);
+        const local = record(30, [[0, 0x04034b50, 4], [4, 20, 2], [14, crc, 4], [18, data.length, 4], [22, data.length, 4], [26, nameBytes.length, 2]]);
+        central.push(record(46, [[0, 0x02014b50, 4], [4, 20, 2], [6, 20, 2], [16, crc, 4], [20, data.length, 4], [24, data.length, 4], [28, nameBytes.length, 2], [42, offset, 4]]), nameBytes);
+        parts.push(local, nameBytes, data);
+        offset += local.length + nameBytes.length + data.length;
+      }
+      const size = central.reduce((n, p) => n + p.length, 0);
+      const end = record(22, [[0, 0x06054b50, 4], [8, files.length, 2], [10, files.length, 2], [12, size, 4], [16, offset, 4]]);
+      return new Blob([...parts, ...central, end], { type: "application/zip" });
+    }
+
+    $("save").onclick = async () => {
+      const files = [...clips].map(([id, c]) => ({ name: `${id}_${speaker}_${device}.${c.ext}`, blob: c.blob }));
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(await zip(files));
+      a.download = `voice-test-${speaker}-${device}.zip`;
+      a.click();
+      $("status").textContent = `${files.length} recordings downloaded. Please send that file back.`;
+    };
+  </script>
+</body>
+</html>

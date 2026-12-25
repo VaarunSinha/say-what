@@ -1,0 +1,38 @@
+{
+  "name": "say-what",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "ai": { "binding": "AI" },
+  "durable_objects": { "bindings": [{ "name": "LEDGER", "class_name": "Ledger" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Ledger"] }],
+  "vars": {
+    // Spending cap and limits. The cap counts speech and model calls together.
+    "DAILY_BUDGET_USD": "0.50",
+    "VISITOR_PER_MINUTE": "30",
+    "VISITOR_PER_DAY": "250",
+    // "whisper" or "nova3"
+    "STT_PROVIDER": "whisper"
+  },
+  "observability": { "enabled": true },
+
+  // `npm run dev`: no Cloudflare login, no keys, no paid calls. Speech comes
+  // from a local Whisper server and a keyword stand-in replaces the model.
+  "env": {
+    "local": {
+      "main": "dev/worker-local.js",
+      "vars": {
+        "DAILY_BUDGET_USD": "0.50",
+        "VISITOR_PER_MINUTE": "120",
+        "VISITOR_PER_DAY": "5000",
+        "STT_PROVIDER": "local",
+        "LOCAL_STT_URL": "http://127.0.0.1:8788/transcribe"
+      },
+      "durable_objects": { "bindings": [{ "name": "LEDGER", "class_name": "Ledger" }] }
+    }
+  }
+}

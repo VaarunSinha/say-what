@@ -1,0 +1,168 @@
+{
+  "id": "alibi-past-simple",
+  "game": "alibi",
+  "version": 1,
+  "title": "past simple",
+  "cardArt": "detective-suspicious",
+  "rule": {
+    "en": "Last night is finished, so use the past: go → went, eat → ate, am → was.",
+    "hi": "कल रात बीत चुकी है, इसलिए past इस्तेमाल करें: go → went, eat → ate, am → was.",
+    "es": "Anoche ya pasó, así que usa el pasado: go → went, eat → ate, am → was."
+  },
+  "questions": {
+    "shape": {
+      "instructions": "Is the learner's answer a sentence with a subject and a verb?",
+      "options": {
+        "full_sentence": "It has a subject and a verb, even a short one: 'I was at home', 'Yes, my friend was'",
+        "fragment": "Only a word or phrase with no verb or no subject: 'At home.', 'Pizza.', 'No.'"
+      }
+    },
+    "tense": {
+      "instructions": "Which time do the learner's verb forms show? Judge the exact forms written, not what the learner meant.",
+      "options": {
+        "past": "Correct past forms: was, were, went, ate, watched, did not see, was watching",
+        "present": "Present forms: am, is, are, go, eat, watch, is watching",
+        "future": "Future: will, going to",
+        "unclear": "Broken or mixed forms ('I am went', 'I did ate', 'I goed'), no verb, or not an answer"
+      }
+    },
+    "place": {
+      "instructions": "Which place does the sentence mention?",
+      "options": {
+        "home": "home, house, bedroom, kitchen",
+        "park": "park, garden, outside",
+        "cinema": "cinema, movie theatre",
+        "restaurant": "restaurant, café",
+        "office": "office, work, school",
+        "party": "party, club",
+        "other": "another place, or no place mentioned"
+      }
+    },
+    "activity": {
+      "instructions": "What activity does the sentence mention?",
+      "options": {
+        "watch": "watching a film, TV, a match, videos",
+        "eat": "eating or having food",
+        "sleep": "sleeping, going to bed, napping",
+        "other": "another activity, or none"
+      }
+    },
+    "cake": {
+      "instructions": "Does the sentence say that the speaker ate, took or stole the cake (any tense)?",
+      "options": {
+        "speaker_had_the_cake": "The speaker says they ate, were eating, took or stole cake",
+        "no_such_claim": "Anything else, including denying it or saying someone else did"
+      }
+    }
+  },
+  "flashback": {
+    "place": { "home": "living-room", "park": "garden", "cinema": "living-room", "restaurant": "kitchen", "office": "interrogation-room", "party": "party", "other": "living-room" },
+    "activity": {
+      "watch": [{ "img": "sofa", "x": 50, "w": 66, "y": -16 }, { "img": "you-happy", "x": 50, "w": 45, "anim": "pop" }],
+      "eat": [{ "img": "you-happy", "x": 50, "w": 44, "y": 19 }, { "img": "dinner-table", "x": 50, "w": 46, "y": -14, "anim": "rise" }],
+      "sleep": [{ "img": "sofa", "x": 50, "w": 66, "y": -16 }, { "img": "you-bored", "x": 50, "w": 45, "anim": "slump" }, { "zzz": true, "x": 68, "y": 58 }],
+      "other": [{ "img": "you-neutral", "x": 50, "w": 50, "anim": "pop" }]
+    }
+  },
+  "rounds": [
+    {
+      "id": "t1",
+      "kind": "try",
+      "hint": "I was…",
+      "say": ["I was at home."],
+      "situation": { "en": "Where were you at eight o'clock?", "hi": "आप आठ बजे कहाँ थे?", "es": "¿Dónde estaba usted a las ocho?" }
+    },
+    {
+      "id": "t2",
+      "kind": "try",
+      "hint": "I…",
+      "say": ["I watched a film."],
+      "situation": { "en": "And what did you do there?", "hi": "और वहाँ आपने क्या किया?", "es": "¿Y qué hizo allí?" }
+    },
+    {
+      "id": "t3",
+      "kind": "try",
+      "hint": "My friend…",
+      "say": ["My friend was with me."],
+      "situation": { "en": "Was anyone with you?", "hi": "क्या आपके साथ कोई था?", "es": "¿Había alguien con usted?" }
+    },
+    {
+      "id": "test",
+      "kind": "test",
+      "say": ["I ate pizza."],
+      "situation": { "en": "What did you eat?", "hi": "आपने क्या खाया?", "es": "¿Qué comió?" }
+    },
+    {
+      "id": "comeback",
+      "kind": "comeback",
+      "say": ["I watched a film."],
+      "situation": {
+        "en": "I forgot to write it down. What did you do last night?",
+        "hi": "मैं लिखना भूल गया। आपने कल रात क्या किया?",
+        "es": "Se me olvidó apuntarlo. ¿Qué hizo anoche?"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "fragment",
+      "when": { "shape": "fragment" },
+      "outcome": "off",
+      "line": { "en": "Full sentence, please.", "hi": "पूरा वाक्य बोलिए।", "es": "Una frase completa, por favor." }
+    },
+    {
+      "id": "past-cake",
+      "when": { "tense": "past", "cake": "speaker_had_the_cake" },
+      "outcome": "right",
+      "points": 20,
+      "line": {
+        "en": "Cake, you say? Your grammar is perfect. Your alibi is not.",
+        "hi": "केक, आपने कहा? आपकी grammar सही है। आपका alibi नहीं।",
+        "es": "¿Tarta, dice? Su gramática es perfecta. Su coartada, no."
+      },
+      "art": {
+        "bg": "interrogation-room",
+        "layers": [
+          { "img": "detective-suspicious", "x": 36, "w": 56, "anim": "loom" },
+          { "img": "cake", "x": 76, "w": 27, "y": 1, "anim": "drop" }
+        ]
+      }
+    },
+    {
+      "id": "past",
+      "when": { "tense": "past" },
+      "outcome": "right",
+      "banner": { "en": "LAST NIGHT", "hi": "कल रात", "es": "ANOCHE" },
+      "line": { "en": "That happened in the past. It checks out.", "hi": "यह past में हुआ था। ठीक है।", "es": "Eso pasó en el pasado. Cuadra." },
+      "art": "$flashback"
+    },
+    {
+      "id": "present",
+      "when": { "tense": "present" },
+      "outcome": "wrong",
+      "banner": { "en": "RIGHT NOW?!", "hi": "अभी?!", "es": "¡¿AHORA MISMO?!" },
+      "line": { "en": "Right now? In my office?", "hi": "अभी? मेरे office में?", "es": "¿Ahora mismo? ¿En mi despacho?" },
+      "art": {
+        "bg": "interrogation-room",
+        "layers": [
+          { "img": "detective-pointing", "x": 32, "w": 56, "anim": "loom" },
+          { "img": "you-shocked", "x": 76, "w": 45, "anim": "jolt" }
+        ]
+      }
+    },
+    {
+      "id": "future",
+      "when": { "tense": "future" },
+      "outcome": "wrong",
+      "banner": { "en": "SO YOU'RE PLANNING IT?!", "hi": "तो plan बना रहे हैं?!", "es": "¡¿LO ESTÁ PLANEANDO?!" },
+      "line": { "en": "So you haven't done it yet. You're planning something!", "hi": "तो आपने अभी किया ही नहीं है। आप कुछ plan कर रहे हैं!", "es": "Así que aún no lo ha hecho. ¡Está tramando algo!" },
+      "art": {
+        "bg": "interrogation-room",
+        "layers": [
+          { "img": "detective-pointing", "x": 36, "w": 58, "anim": "loom" },
+          { "img": "cake", "x": 77, "w": 28, "y": 1, "anim": "drop" }
+        ]
+      }
+    }
+  ]
+}

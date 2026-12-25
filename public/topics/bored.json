@@ -1,0 +1,198 @@
+{
+  "id": "bored",
+  "game": "literally",
+  "version": 1,
+  "title": "bored / boring",
+  "cardArt": "friend-asleep",
+  "rule": {
+    "en": "\"-ed\" is how you feel. \"-ing\" is what you do to other people.",
+    "hi": "\"-ed\" बताता है कि आपको कैसा लग रहा है। \"-ing\" बताता है कि आप दूसरों को कैसा महसूस कराते हैं।",
+    "es": "\"-ed\" es cómo te sientes. \"-ing\" es lo que provocas en los demás."
+  },
+  "questions": {
+    "subject": {
+      "instructions": "Who or what does the learner's sentence describe?",
+      "options": {
+        "I": "The speaker describes themself: 'I am…', 'I'm…', 'I feel…', 'I got…'",
+        "something_else": "A thing, an event or another person is described: 'the party is boring', 'it is boring', 'you are boring', 'he is bored'",
+        "none": "There is no subject at all, only a word or phrase: 'Bored.', 'So boring.'"
+      }
+    },
+    "ending": {
+      "instructions": "Look only at the feeling word (not at 'am' or 'feeling'). Which ending does it have, exactly as written?",
+      "options": {
+        "ed": "It ends in -ed: bored, tired, surprised, excited",
+        "ing": "It ends in -ing: boring, tiring, surprising, exciting",
+        "none": "It has neither ending ('I am bore', 'I am surprise'), or there is no feeling word"
+      }
+    },
+    "feeling": {
+      "instructions": "Which feeling is the word about, whatever its ending?",
+      "options": {
+        "bored": "bore, bored, boring",
+        "tired": "tire, tired, tiring, sleepy, exhausted",
+        "surprised": "surprise, surprised, surprising, shocked, amazed",
+        "other": "Any other feeling, or none"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "id": "try",
+      "kind": "try",
+      "hint": "I am…",
+      "say": ["I am bored."],
+      "situation": {
+        "en": "A party, and nothing is happening. Your friend asks, \"Having fun?\" Tell them how you feel.",
+        "hi": "पार्टी है, पर कुछ हो ही नहीं रहा। दोस्त पूछता है, \"Having fun?\" बताइए आपको कैसा लग रहा है।",
+        "es": "Una fiesta donde no pasa nada. Tu amigo pregunta: \"Having fun?\" Dile cómo te sientes."
+      },
+      "scene": {
+        "bg": "party",
+        "layers": [
+          { "img": "friend-happy", "x": 70, "w": 45 },
+          { "img": "you-neutral", "x": 30, "w": 45 }
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "kind": "test",
+      "say": ["I am bored.", "I am tired."],
+      "situation": {
+        "en": "Your friend has shown you holiday photos for two hours. Tell them how you feel.",
+        "hi": "दोस्त दो घंटे से अपनी छुट्टियों की फ़ोटो दिखा रहा है। उसे बताइए आपको कैसा लग रहा है।",
+        "es": "Tu amigo lleva dos horas enseñándote fotos de sus vacaciones. Dile cómo te sientes."
+      },
+      "scene": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "friend-happy", "x": 68, "w": 46 },
+          { "img": "you-neutral", "x": 30, "w": 45 }
+        ]
+      }
+    },
+    {
+      "id": "comeback",
+      "kind": "comeback",
+      "say": ["I am surprised!"],
+      "situation": {
+        "en": "Your family jumps out with a surprise cake. Tell them how you feel.",
+        "hi": "आपका परिवार अचानक surprise cake लेकर सामने आ जाता है। बताइए आपको कैसा लग रहा है।",
+        "es": "Tu familia aparece de golpe con una tarta sorpresa. Diles cómo te sientes."
+      },
+      "scene": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "mum-happy", "x": 24, "w": 40, "anim": "pop" },
+          { "img": "dad-happy", "x": 76, "w": 41, "anim": "pop" },
+          { "img": "kid-happy", "x": 50, "w": 36, "anim": "pop" },
+          { "img": "cake", "x": 50, "w": 24, "y": -3, "anim": "drop" }
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "surprising",
+      "rounds": ["comeback"],
+      "when": { "subject": "I", "ending": "ing", "feeling": "surprised" },
+      "outcome": "wrong",
+      "banner": { "en": "YOU STARTLED EVERYONE", "hi": "आपने सबको चौंका दिया", "es": "HAS SOBRESALTADO A TODOS" },
+      "line": { "en": "You said you're the one doing the surprising.", "hi": "आपने कहा कि चौंकाने वाले आप हैं।", "es": "Has dicho que el que sorprende eres tú." },
+      "art": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "mum-shocked", "x": 22, "w": 40, "anim": "jolt" },
+          { "img": "dad-shocked", "x": 78, "w": 41, "anim": "jolt" },
+          { "img": "kid-shocked", "x": 50, "w": 37, "anim": "jolt" },
+          { "img": "cake", "x": 36, "w": 19, "y": 46, "anim": "fly" }
+        ]
+      }
+    },
+    {
+      "id": "ing",
+      "when": { "subject": "I", "ending": "ing" },
+      "outcome": "wrong",
+      "banner": { "en": "YOU SENT THEM TO SLEEP", "hi": "आपने उन्हें सुला दिया", "es": "LOS HAS DORMIDO" },
+      "line": { "en": "You said you make other people feel that way.", "hi": "आपने कहा कि आप दूसरों को ऐसा महसूस कराते हैं।", "es": "Has dicho que tú haces sentir eso a los demás." },
+      "art": {
+        "bg": "$round",
+        "dim": true,
+        "layers": [
+          { "img": "friend-asleep", "x": 68, "w": 50, "anim": "slump" },
+          { "img": "you-neutral", "x": 28, "w": 45 },
+          { "zzz": true, "x": 84, "y": 62 }
+        ]
+      }
+    },
+    {
+      "id": "right-surprised",
+      "rounds": ["comeback"],
+      "when": { "subject": "I", "ending": "ed", "feeling": "surprised" },
+      "outcome": "right",
+      "banner": { "en": "SURPRISE!", "hi": "Surprise!", "es": "¡SORPRESA!" },
+      "line": { "en": "You described your own feeling.", "hi": "आपने अपनी भावना बताई।", "es": "Has descrito cómo te sientes." },
+      "art": {
+        "bg": "living-room",
+        "layers": [
+          { "img": "you-shocked", "x": 50, "w": 54, "anim": "jolt" },
+          { "img": "cake", "x": 82, "w": 26, "y": -3, "anim": "drop" },
+          { "confetti": true }
+        ]
+      }
+    },
+    {
+      "id": "right",
+      "rounds": ["try"],
+      "when": { "subject": "I", "ending": "ed", "feeling": "bored" },
+      "outcome": "right",
+      "banner": { "en": "THAT'S HOW YOU FEEL", "hi": "आपको ऐसा ही लग रहा है", "es": "ASÍ TE SIENTES" },
+      "line": { "en": "You described your own feeling.", "hi": "आपने अपनी भावना बताई।", "es": "Has descrito cómo te sientes." },
+      "art": {
+        "bg": "party",
+        "layers": [{ "img": "you-bored", "x": 50, "w": 55 }]
+      }
+    },
+    {
+      "id": "right-test",
+      "rounds": ["test"],
+      "when": { "subject": "I", "ending": "ed", "feeling": ["bored", "tired"] },
+      "outcome": "right",
+      "banner": { "en": "THAT'S HOW YOU FEEL", "hi": "आपको ऐसा ही लग रहा है", "es": "ASÍ TE SIENTES" },
+      "line": { "en": "You described your own feeling.", "hi": "आपने अपनी भावना बताई।", "es": "Has descrito cómo te sientes." },
+      "art": {
+        "bg": "living-room",
+        "layers": [{ "img": "you-bored", "x": 50, "w": 55 }]
+      }
+    },
+    {
+      "id": "something-else",
+      "when": { "subject": "something_else" },
+      "outcome": "off",
+      "line": {
+        "en": "That describes something else. How do YOU feel? Start with \"I\".",
+        "hi": "यह किसी और चीज़ के बारे में है। आपको कैसा लग रहा है? \"I\" से शुरू करें।",
+        "es": "Eso describe otra cosa. ¿Cómo te sientes TÚ? Empieza con \"I\"."
+      }
+    },
+    {
+      "id": "no-subject",
+      "when": { "subject": "none" },
+      "outcome": "off",
+      "line": { "en": "Say how you feel. Start with \"I am …\".", "hi": "बताइए आपको कैसा लग रहा है। \"I am …\" से शुरू करें।", "es": "Di cómo te sientes. Empieza con \"I am …\"." }
+    },
+    {
+      "id": "no-ending",
+      "when": { "ending": "none" },
+      "outcome": "off",
+      "line": { "en": "Almost. It needs an ending: -ed or -ing?", "hi": "लगभग सही। अंत में कुछ लगेगा: -ed या -ing?", "es": "Casi. Le falta una terminación: ¿-ed o -ing?" }
+    },
+    {
+      "id": "wrong-feeling",
+      "when": { "subject": "I", "ending": "ed" },
+      "outcome": "off",
+      "line": { "en": "Good form! But it doesn't fit this scene.", "hi": "रूप सही है! पर यह इस scene पर ठीक नहीं बैठता।", "es": "¡Buena forma! Pero no encaja en esta escena." }
+    }
+  ]
+}

@@ -1,0 +1,8194 @@
+[
+ {
+  "id": "01",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook for my family.",
+    "audio": -0.38055453792774174,
+    "silence": -30.169359884262793
+   },
+   {
+    "text": "I will cook for my family",
+    "audio": -0.2634130894229172,
+    "silence": -29.056508727972595
+   },
+   {
+    "text": "I will cook for my family!",
+    "audio": -3.1921027187736395,
+    "silence": -34.61585016392102
+   },
+   {
+    "text": "I'll cook for my family.",
+    "audio": -3.6225547333305155,
+    "silence": -29.61185568703754
+   },
+   {
+    "text": "i will cook for my family",
+    "audio": -3.2491479976494952,
+    "silence": -32.67929274835342
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook for my family.",
+    "audio": -0.40737061881997183,
+    "silence": -30.169359884262793
+   },
+   {
+    "text": "I will cook for my family",
+    "audio": -0.280995757011506,
+    "silence": -29.056508727972595
+   },
+   {
+    "text": "I will cook for my family!",
+    "audio": -3.3555307852013736,
+    "silence": -34.61585016392102
+   },
+   {
+    "text": "i will cook for my family",
+    "audio": -3.134266829512322,
+    "silence": -32.67929274835342
+   },
+   {
+    "text": "I'll cook for my family.",
+    "audio": -3.633779479520787,
+    "silence": -29.61185568703754
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook for my family.",
+    "audio": -0.3224849196224718,
+    "silence": -30.169359884262793
+   },
+   {
+    "text": "I will cook for my family",
+    "audio": -0.2339373811796868,
+    "silence": -29.056508727972595
+   },
+   {
+    "text": "I will cook for my family!",
+    "audio": -3.3067894207338067,
+    "silence": -34.61585016392102
+   },
+   {
+    "text": "will cook for my family.",
+    "audio": -3.3952794826900474,
+    "silence": -32.79230908426822
+   },
+   {
+    "text": "I'll cook for my family.",
+    "audio": -4.101698715486345,
+    "silence": -29.61185568703754
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook for my family.",
+    "audio": -0.2754468685556936,
+    "silence": -30.169359884262793
+   },
+   {
+    "text": "I will cook for my family",
+    "audio": -0.18461258597419078,
+    "silence": -29.056508727972595
+   },
+   {
+    "text": "I will cook for my family!",
+    "audio": -3.4506654421659304,
+    "silence": -34.61585016392102
+   },
+   {
+    "text": "I'll cook for my family.",
+    "audio": -4.0109890907079055,
+    "silence": -29.61185568703754
+   },
+   {
+    "text": "i will cook for my family",
+    "audio": -4.177725770975215,
+    "silence": -32.67929274835342
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook for my family.",
+    "audio": -0.25938405213956306,
+    "silence": -30.169359884262793
+   },
+   {
+    "text": "I will cook for my family",
+    "audio": -0.20006602658922662,
+    "silence": -29.056508727972595
+   },
+   {
+    "text": "I will cook for my family!",
+    "audio": -3.713956680484849,
+    "silence": -34.61585016392102
+   },
+   {
+    "text": "i will cook for my family",
+    "audio": -3.3258362222208695,
+    "silence": -32.67929274835342
+   },
+   {
+    "text": "I'll cook for my family.",
+    "audio": -4.167309231331221,
+    "silence": -29.61185568703754
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook for my family.",
+    "audio": -0.33224727014616723,
+    "silence": -30.169359884262793
+   },
+   {
+    "text": "I will cook for my family",
+    "audio": -0.23689305942140004,
+    "silence": -29.056508727972595
+   },
+   {
+    "text": "i will cook for my family",
+    "audio": -3.2567602767907067,
+    "silence": -32.67929274835342
+   },
+   {
+    "text": "I'll cook for my family.",
+    "audio": -3.994191666233082,
+    "silence": -29.61185568703754
+   },
+   {
+    "text": "I will cook for my family!",
+    "audio": -3.890608312231422,
+    "silence": -34.61585016392102
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook for my family.",
+    "audio": -0.23492321242202832,
+    "silence": -30.169359884262793
+   },
+   {
+    "text": "I will cook for my family",
+    "audio": -0.11573862000189286,
+    "silence": -29.056508727972595
+   },
+   {
+    "text": "I will cook for my family!",
+    "audio": -3.3682564127043433,
+    "silence": -34.61585016392102
+   },
+   {
+    "text": "I will cook for my family...",
+    "audio": -3.952566887395479,
+    "silence": -35.65855092153403
+   },
+   {
+    "text": "i will cook for my family",
+    "audio": -3.4364033077035088,
+    "silence": -32.67929274835342
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook for my family.",
+    "audio": -0.2527005932331201,
+    "silence": -30.169359884262793
+   },
+   {
+    "text": "I will cook for my family",
+    "audio": -0.10824191465846504,
+    "silence": -29.056508727972595
+   },
+   {
+    "text": "I will cook for my family!",
+    "audio": -2.814836237382111,
+    "silence": -34.61585016392102
+   },
+   {
+    "text": "I will cook for my family...",
+    "audio": -3.999269232280121,
+    "silence": -35.65855092153403
+   },
+   {
+    "text": "i will cook for my family",
+    "audio": -3.574412204353339,
+    "silence": -32.67929274835342
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook my family.",
+    "audio": -0.31657164585451464,
+    "silence": -30.8929153983842
+   },
+   {
+    "text": "I will cook my family",
+    "audio": -0.16874067344113036,
+    "silence": -28.83058666833034
+   },
+   {
+    "text": "I will cook my family!",
+    "audio": -2.830703167632745,
+    "silence": -34.6166018645797
+   },
+   {
+    "text": "i will cook my family",
+    "audio": -3.328642921908424,
+    "silence": -32.30793651174588
+   },
+   {
+    "text": "I'll cook my family.",
+    "audio": -3.9827408354143854,
+    "silence": -30.033450763127217
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook my family.",
+    "audio": -0.5693831370832999,
+    "silence": -30.8929153983842
+   },
+   {
+    "text": "I will cook my family",
+    "audio": -0.21372476991371336,
+    "silence": -28.83058666833034
+   },
+   {
+    "text": "I will cook my family!",
+    "audio": -2.675235300981573,
+    "silence": -34.6166018645797
+   },
+   {
+    "text": "i will cook my family",
+    "audio": -3.0411792446261394,
+    "silence": -32.30793651174588
+   },
+   {
+    "text": "I will cook my family...",
+    "audio": -4.0933356764734645,
+    "silence": -35.66722739179985
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook my family.",
+    "audio": -0.4086633150139651,
+    "silence": -30.8929153983842
+   },
+   {
+    "text": "I will cook my family",
+    "audio": -0.213777051664125,
+    "silence": -28.83058666833034
+   },
+   {
+    "text": "I will cook my family!",
+    "audio": -2.412104214747858,
+    "silence": -34.6166018645797
+   },
+   {
+    "text": "i will cook my family",
+    "audio": -3.2831025628001047,
+    "silence": -32.30793651174588
+   },
+   {
+    "text": "I'll cook my family.",
+    "audio": -4.201622487802544,
+    "silence": -30.033450763127217
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook my family.",
+    "audio": -0.3123903824418764,
+    "silence": -30.8929153983842
+   },
+   {
+    "text": "I will cook my family",
+    "audio": -0.17315229918171748,
+    "silence": -28.83058666833034
+   },
+   {
+    "text": "I will cook my family!",
+    "audio": -2.7807913135285487,
+    "silence": -34.6166018645797
+   },
+   {
+    "text": "i will cook my family",
+    "audio": -3.430246480242827,
+    "silence": -32.30793651174588
+   },
+   {
+    "text": "I'll cook my family.",
+    "audio": -3.793177478703856,
+    "silence": -30.033450763127217
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook my family.",
+    "audio": -0.2569793771745543,
+    "silence": -30.8929153983842
+   },
+   {
+    "text": "I will cook my family",
+    "audio": -0.13051082760870047,
+    "silence": -28.83058666833034
+   },
+   {
+    "text": "I will cook my family!",
+    "audio": -2.978851705320347,
+    "silence": -34.6166018645797
+   },
+   {
+    "text": "I'll cook my family.",
+    "audio": -4.189838751534916,
+    "silence": -30.033450763127217
+   },
+   {
+    "text": "I will cook my family...",
+    "audio": -4.525993695840907,
+    "silence": -35.66722739179985
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook my family.",
+    "audio": -0.261401401121393,
+    "silence": -30.8929153983842
+   },
+   {
+    "text": "I will cook my family",
+    "audio": -0.14920640179169264,
+    "silence": -28.83058666833034
+   },
+   {
+    "text": "I will cook my family!",
+    "audio": -3.2644302877930187,
+    "silence": -34.6166018645797
+   },
+   {
+    "text": "I'll cook my family.",
+    "audio": -4.191742906643715,
+    "silence": -30.033450763127217
+   },
+   {
+    "text": "i will cook my family",
+    "audio": -3.603925119519776,
+    "silence": -32.30793651174588
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook my family.",
+    "audio": -0.3595819291619484,
+    "silence": -30.8929153983842
+   },
+   {
+    "text": "I will cook my family",
+    "audio": -0.1439201470942802,
+    "silence": -28.83058666833034
+   },
+   {
+    "text": "I will cook my family!",
+    "audio": -2.519545566275113,
+    "silence": -34.6166018645797
+   },
+   {
+    "text": "I will cook my family...",
+    "audio": -3.8693761748605353,
+    "silence": -35.66722739179985
+   },
+   {
+    "text": "i will cook my family",
+    "audio": -3.2886404708486805,
+    "silence": -32.30793651174588
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook my family.",
+    "audio": -0.3201200711546788,
+    "silence": -30.8929153983842
+   },
+   {
+    "text": "I will cook my family",
+    "audio": -0.11780240216102422,
+    "silence": -28.83058666833034
+   },
+   {
+    "text": "I will cook my family!",
+    "audio": -2.302034629287515,
+    "silence": -34.6166018645797
+   },
+   {
+    "text": "I will cook my family...",
+    "audio": -4.152021680658289,
+    "silence": -35.66722739179985
+   },
+   {
+    "text": "i will cook my family",
+    "audio": -3.4929854050816243,
+    "silence": -32.30793651174588
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook for my grandma.",
+    "audio": -1.385446053126816,
+    "silence": -32.105159849115864
+   },
+   {
+    "text": "I will cut for my grandma.",
+    "audio": -2.808998343457524,
+    "silence": -34.430956395726355
+   },
+   {
+    "text": "I will cook for my grandma",
+    "audio": -1.2678974225139057,
+    "silence": -31.206634689311336
+   },
+   {
+    "text": "I will cook for my grandmother.",
+    "audio": -3.468857251378243,
+    "silence": -32.32115777634494
+   },
+   {
+    "text": "I will cook for my Grandma.",
+    "audio": -3.7472198887832344,
+    "silence": -34.59928676072777
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cut for my grandma.",
+    "audio": -2.8588735676960897,
+    "silence": -34.430956395726355
+   },
+   {
+    "text": "I will cook for my grandma.",
+    "audio": -3.0123375217623973,
+    "silence": -32.105159849115864
+   },
+   {
+    "text": "I will cut for my grandmas",
+    "audio": -2.8426492802386747,
+    "silence": -36.757590691783335
+   },
+   {
+    "text": "I will code for my grandma.",
+    "audio": -3.1220762144076835,
+    "silence": -36.84979477245032
+   },
+   {
+    "text": "I will cut for my grandma",
+    "audio": -2.6434761367797304,
+    "silence": -33.394394072775675
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook for my grandma.",
+    "audio": -1.6461360737667938,
+    "silence": -32.105159849115864
+   },
+   {
+    "text": "I will cook for my grandma",
+    "audio": -1.4548398671764862,
+    "silence": -31.206634689311336
+   },
+   {
+    "text": "I will cook for my grandma",
+    "audio": -1.992453747879446,
+    "silence": -36.23557438816545
+   },
+   {
+    "text": "I will cook for my grandmother.",
+    "audio": -1.889927341776957,
+    "silence": -32.32115777634494
+   },
+   {
+    "text": "I will cook for my grandmother",
+    "audio": -1.7678767442710894,
+    "silence": -31.543913104340493
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook for my grandma.",
+    "audio": -1.4810852449792677,
+    "silence": -32.105159849115864
+   },
+   {
+    "text": "I will cook for my grandma",
+    "audio": -1.3327644361432731,
+    "silence": -31.206634689311336
+   },
+   {
+    "text": "I will cook for my grandmother.",
+    "audio": -1.9022747164341849,
+    "silence": -32.32115777634494
+   },
+   {
+    "text": "I will cook for my grandmas",
+    "audio": -2.3521759152316197,
+    "silence": -36.16165643066415
+   },
+   {
+    "text": "I will cook for my grandmother",
+    "audio": -1.8130776886970954,
+    "silence": -31.543913104340493
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook for my grand amman.",
+    "audio": -2.8770287713456364,
+    "silence": -49.621624002082555
+   },
+   {
+    "text": "I will cook for my grand amman",
+    "audio": -2.7663265909518797,
+    "silence": -48.6507815801194
+   },
+   {
+    "text": "I will cook for my Grand Amman.",
+    "audio": -3.5898040408186214,
+    "silence": -51.81765213057851
+   },
+   {
+    "text": "I will cook for my grandamon.",
+    "audio": -3.8864779908266676,
+    "silence": -46.851015606910906
+   },
+   {
+    "text": "I will cook for my Grand Amman",
+    "audio": -3.498125692333675,
+    "silence": -50.61196366550067
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook for my grand amman",
+    "audio": -2.4127328034565685,
+    "silence": -48.6507815801194
+   },
+   {
+    "text": "I will cook for my grand amman.",
+    "audio": -2.5351473833595133,
+    "silence": -49.621624002082555
+   },
+   {
+    "text": "I will cook for my Grand Amman.",
+    "audio": -3.3698559852503855,
+    "silence": -51.81765213057851
+   },
+   {
+    "text": "I will cook for my Grand Amman",
+    "audio": -3.2757673536212164,
+    "silence": -50.61196366550067
+   },
+   {
+    "text": "I will cook for my grandamon.",
+    "audio": -4.1767056778380445,
+    "silence": -46.851015606910906
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook for my grandma.",
+    "audio": -0.3848997239746022,
+    "silence": -32.105159849115864
+   },
+   {
+    "text": "I will cook for my grandma",
+    "audio": -0.23268154506912686,
+    "silence": -31.206634689311336
+   },
+   {
+    "text": "I will cook for my grandma!",
+    "audio": -2.8331858354685786,
+    "silence": -36.15241154670034
+   },
+   {
+    "text": "I will cook for my grandmother.",
+    "audio": -3.221634632020176,
+    "silence": -32.32115777634494
+   },
+   {
+    "text": "I will cook for my Grandma.",
+    "audio": -3.320982633333327,
+    "silence": -34.59928676072777
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook for my grandma.",
+    "audio": -0.35746484547935575,
+    "silence": -32.105159849115864
+   },
+   {
+    "text": "I will cook for my grandma",
+    "audio": -0.23216396015553994,
+    "silence": -31.206634689311336
+   },
+   {
+    "text": "I will cook for my grandma!",
+    "audio": -2.8682050998446433,
+    "silence": -36.15241154670034
+   },
+   {
+    "text": "I will cook for my grandmother.",
+    "audio": -2.910690832294097,
+    "silence": -32.32115777634494
+   },
+   {
+    "text": "I will cook for my Grandma.",
+    "audio": -3.3202500687212755,
+    "silence": -34.59928676072777
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cut my grandma.",
+    "audio": -1.9332318751501798,
+    "silence": -34.11689813352676
+   },
+   {
+    "text": "I will cut my grandma",
+    "audio": -1.731082461287737,
+    "silence": -30.74592760574543
+   },
+   {
+    "text": "I will cook my grandma.",
+    "audio": -3.346541815957438,
+    "silence": -33.05166008579464
+   },
+   {
+    "text": "I will put my grandma.",
+    "audio": -3.6726905463394894,
+    "silence": -30.80896355582521
+   },
+   {
+    "text": "I will cut my grandma",
+    "audio": -3.133566580965355,
+    "silence": -34.334534655786484
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will put my grandma.",
+    "audio": -2.5644863947577554,
+    "silence": -30.80896355582521
+   },
+   {
+    "text": "I will put my grandma.",
+    "audio": -3.2639904074474386,
+    "silence": -34.78677267182207
+   },
+   {
+    "text": "I will cut my grandma.",
+    "audio": -3.52978187220024,
+    "silence": -37.757511913221315
+   },
+   {
+    "text": "I will put my Grandma.",
+    "audio": -3.3561719169741537,
+    "silence": -37.46280342991096
+   },
+   {
+    "text": "I will put my grandma",
+    "audio": -2.3503711990445226,
+    "silence": -27.039079399273707
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook my grandma.",
+    "audio": -2.238699160229236,
+    "silence": -37.17163266014814
+   },
+   {
+    "text": "I will cook my grandma",
+    "audio": -1.8177924543668271,
+    "silence": -34.39862766914725
+   },
+   {
+    "text": "I will cook my Grandma.",
+    "audio": -2.962052415021377,
+    "silence": -40.527122647230364
+   },
+   {
+    "text": "I will cook my grandma.",
+    "audio": -2.7611174506799747,
+    "silence": -33.05166008579464
+   },
+   {
+    "text": "I will cook my Grandma",
+    "audio": -2.3859858012560142,
+    "silence": -38.25861780950387
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook my grandma.",
+    "audio": -1.7472127187772615,
+    "silence": -33.05166008579464
+   },
+   {
+    "text": "I will cook my grandma.",
+    "audio": -2.3894788705609433,
+    "silence": -37.17163266014814
+   },
+   {
+    "text": "I will cook my grandma",
+    "audio": -1.4379453918552099,
+    "silence": -30.368871732594084
+   },
+   {
+    "text": "I will cook my grandma",
+    "audio": -2.062682972590281,
+    "silence": -34.39862766914725
+   },
+   {
+    "text": "I will cook my grandma!",
+    "audio": -3.8077356215555467,
+    "silence": -40.802608828958526
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cook my grand amman.",
+    "audio": -2.4739767048315175,
+    "silence": -48.73470573774984
+   },
+   {
+    "text": "I will cook my Grand Amman.",
+    "audio": -2.7689360228805895,
+    "silence": -49.42155885244263
+   },
+   {
+    "text": "I will cook my grand amman",
+    "audio": -2.2967489830006698,
+    "silence": -46.958513014136045
+   },
+   {
+    "text": "I will cook my grandamon.",
+    "audio": -3.2852451648334466,
+    "silence": -45.218243650921934
+   },
+   {
+    "text": "I will cook my Grand Amman",
+    "audio": -2.63289372583772,
+    "silence": -47.415581106897534
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will cook my Grand Amman.",
+    "audio": -2.4266433814833985,
+    "silence": -49.42155885244263
+   },
+   {
+    "text": "I will cook my grand amman.",
+    "audio": -2.2944732850680976,
+    "silence": -48.73470573774984
+   },
+   {
+    "text": "I will cook my grand amman",
+    "audio": -2.1561316569875073,
+    "silence": -46.958513014136045
+   },
+   {
+    "text": "I will cook my Grand Amman",
+    "audio": -2.2984117933431114,
+    "silence": -47.415581106897534
+   },
+   {
+    "text": "I will cook my Grand Aman.",
+    "audio": -2.7212660134567095,
+    "silence": -50.58714399215639
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will cup my grandma.",
+    "audio": -1.162481279639722,
+    "silence": -39.84356416213256
+   },
+   {
+    "text": "I will cup my grandma",
+    "audio": -0.8757842647924992,
+    "silence": -37.42904157751882
+   },
+   {
+    "text": "I will cut my grandma.",
+    "audio": -2.257358495059061,
+    "silence": -34.11689813352676
+   },
+   {
+    "text": "I will cook my grandma.",
+    "audio": -2.5518494083895096,
+    "silence": -33.05166008579464
+   },
+   {
+    "text": "I will cup my grandma!",
+    "audio": -2.9602851297511177,
+    "silence": -42.836663349332305
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I woke up my grandma.",
+    "audio": -0.6028137873310087,
+    "silence": -28.9189734379094
+   },
+   {
+    "text": "I woke up my grandma",
+    "audio": -0.32421540669619064,
+    "silence": -27.17543839289078
+   },
+   {
+    "text": "I woke up my grandmother.",
+    "audio": -2.355610660602877,
+    "silence": -28.0803203514805
+   },
+   {
+    "text": "I woke up my grandma!",
+    "audio": -2.3635216443466778,
+    "silence": -32.51899191122334
+   },
+   {
+    "text": "I woke up my grandma...",
+    "audio": -3.3194294627547762,
+    "silence": -32.491609152032936
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am bored.",
+    "audio": -0.7033614227246883,
+    "silence": -17.5957834022155
+   },
+   {
+    "text": "I am bored",
+    "audio": -0.5979150462014936,
+    "silence": -16.653293817252543
+   },
+   {
+    "text": "I am bored!",
+    "audio": -3.466855897279061,
+    "silence": -21.154619389308245
+   },
+   {
+    "text": "I'm bored.",
+    "audio": -4.129899888433328,
+    "silence": -15.146774450028996
+   },
+   {
+    "text": "I am bored...",
+    "audio": -4.969524324511306,
+    "silence": -21.200201274759763
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am bored.",
+    "audio": -0.8754873453927235,
+    "silence": -17.5957834022155
+   },
+   {
+    "text": "I am bored",
+    "audio": -0.7614895195588537,
+    "silence": -16.653293817252543
+   },
+   {
+    "text": "I am bored!",
+    "audio": -3.678061499600607,
+    "silence": -21.154619389308245
+   },
+   {
+    "text": "I am born.",
+    "audio": -4.166497347752043,
+    "silence": -19.977877519572658
+   },
+   {
+    "text": "I'm bored.",
+    "audio": -4.502137501785273,
+    "silence": -15.146774450028996
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "IAM board.",
+    "audio": -3.84847132850983,
+    "silence": -27.614857380361833
+   },
+   {
+    "text": "I am bored.",
+    "audio": -3.5786327425187485,
+    "silence": -17.5957834022155
+   },
+   {
+    "text": "IIM board.",
+    "audio": -4.1319256234024415,
+    "silence": -28.693081921110146
+   },
+   {
+    "text": "I am a board",
+    "audio": -4.165577437589542,
+    "silence": -19.475480753493667
+   },
+   {
+    "text": "I am bored",
+    "audio": -3.49847509558366,
+    "silence": -16.653293817252543
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am a board.",
+    "audio": -4.96159730249047,
+    "silence": -25.476489751256377
+   },
+   {
+    "text": "I am a boy.",
+    "audio": -6.02548531876923,
+    "silence": -19.128427221237317
+   },
+   {
+    "text": "I am a board",
+    "audio": -4.9016021757701465,
+    "silence": -19.475480753493667
+   },
+   {
+    "text": "I am a boy",
+    "audio": -5.899114031039281,
+    "silence": -17.499985399962625
+   },
+   {
+    "text": "I am a war",
+    "audio": -6.124413881205433,
+    "silence": -19.647417793916333
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am bored.",
+    "audio": -0.5165702941041425,
+    "silence": -17.5957834022155
+   },
+   {
+    "text": "I am bored",
+    "audio": -0.3063163540224975,
+    "silence": -16.653293817252543
+   },
+   {
+    "text": "I am bored!",
+    "audio": -2.91519276947142,
+    "silence": -21.154619389308245
+   },
+   {
+    "text": "i am bored",
+    "audio": -2.5253150517544416,
+    "silence": -18.44989603375791
+   },
+   {
+    "text": "I am bored...",
+    "audio": -3.7357514231749662,
+    "silence": -21.200201274759763
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am bored.",
+    "audio": -0.503951479900184,
+    "silence": -17.5957834022155
+   },
+   {
+    "text": "I am bored",
+    "audio": -0.29825235270863776,
+    "silence": -16.653293817252543
+   },
+   {
+    "text": "I am bored!",
+    "audio": -2.8804887928642926,
+    "silence": -21.154619389308245
+   },
+   {
+    "text": "i am bored",
+    "audio": -2.384611378953481,
+    "silence": -18.44989603375791
+   },
+   {
+    "text": "I am bored...",
+    "audio": -3.722039690911525,
+    "silence": -21.200201274759763
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am bored.",
+    "audio": -0.3509658490188182,
+    "silence": -17.5957834022155
+   },
+   {
+    "text": "I'm bored.",
+    "audio": -2.571413456245861,
+    "silence": -15.146774450028996
+   },
+   {
+    "text": "I am bored",
+    "audio": -0.2125810977339946,
+    "silence": -16.653293817252543
+   },
+   {
+    "text": "I am bored.\"",
+    "audio": -3.239868461695868,
+    "silence": -25.28810993857781
+   },
+   {
+    "text": "I am bored!",
+    "audio": -3.6248592247940263,
+    "silence": -21.154619389308245
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am bored.",
+    "audio": -0.29983008288525803,
+    "silence": -17.5957834022155
+   },
+   {
+    "text": "I am bored",
+    "audio": -0.18604900568317187,
+    "silence": -16.653293817252543
+   },
+   {
+    "text": "I'm bored.",
+    "audio": -2.8406051560942873,
+    "silence": -15.146774450028996
+   },
+   {
+    "text": "I am bored!",
+    "audio": -3.6185652478279304,
+    "silence": -21.154619389308245
+   },
+   {
+    "text": "I am bored.\"",
+    "audio": -3.7030283369857018,
+    "silence": -25.28810993857781
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am Burin.",
+    "audio": -2.338342704248319,
+    "silence": -26.439734798604032
+   },
+   {
+    "text": "I am Boring.",
+    "audio": -2.9906309670147646,
+    "silence": -24.446038291239972
+   },
+   {
+    "text": "I am Boreen",
+    "audio": -3.122362005541269,
+    "silence": -27.44005194735043
+   },
+   {
+    "text": "I am Burin",
+    "audio": -2.230657530122667,
+    "silence": -24.892337930887667
+   },
+   {
+    "text": "I am Burin!",
+    "audio": -4.781717334708945,
+    "silence": -28.79001268400945
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am Burin.",
+    "audio": -2.275753585131927,
+    "silence": -26.439734798604032
+   },
+   {
+    "text": "I am Boring.",
+    "audio": -2.6748027550487325,
+    "silence": -24.446038291239972
+   },
+   {
+    "text": "I am butting.",
+    "audio": -4.020132173476632,
+    "silence": -24.37420948877589
+   },
+   {
+    "text": "I am Burin",
+    "audio": -2.124865214085817,
+    "silence": -24.892337930887667
+   },
+   {
+    "text": "I am Butting.",
+    "audio": -4.025637209388416,
+    "silence": -27.319081090587048
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am Eveline.",
+    "audio": -5.647715087906127,
+    "silence": -25.120747391601647
+   },
+   {
+    "text": "IIM Evolink.",
+    "audio": -7.275540482304704,
+    "silence": -48.77259894991847
+   },
+   {
+    "text": "IIM Evoline.",
+    "audio": -7.774147875417551,
+    "silence": -46.932188369929726
+   },
+   {
+    "text": "EIM Evolink.",
+    "audio": -7.815223035611812,
+    "silence": -49.4657519822375
+   },
+   {
+    "text": "I am Eveline",
+    "audio": -5.598384485463204,
+    "silence": -23.042896862071014
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am Evelyn.",
+    "audio": -5.694002932820006,
+    "silence": -20.792514754079313
+   },
+   {
+    "text": "Here I am evolving.",
+    "audio": -5.812305064373814,
+    "silence": -29.03919675217433
+   },
+   {
+    "text": "Here I am, everyone.",
+    "audio": -7.623306575298949,
+    "silence": -22.156715774366212
+   },
+   {
+    "text": "Yeah, I'm a bullying",
+    "audio": -8.595508160704073,
+    "silence": -25.60423072410889
+   },
+   {
+    "text": "Here I am evolving",
+    "audio": -5.7144800209812345,
+    "silence": -26.699262591233005
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am boring.",
+    "audio": -0.678553993194366,
+    "silence": -21.245142237055582
+   },
+   {
+    "text": "I am boring",
+    "audio": -0.38045844198322254,
+    "silence": -20.268546272272726
+   },
+   {
+    "text": "I am boring!",
+    "audio": -2.5433935337986733,
+    "silence": -24.775840060447603
+   },
+   {
+    "text": "i am boring",
+    "audio": -2.0326420587092406,
+    "silence": -21.6869323013454
+   },
+   {
+    "text": "I am boring...",
+    "audio": -3.5773595997649483,
+    "silence": -24.763413692306585
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am boring.",
+    "audio": -0.7007567261028338,
+    "silence": -21.245142237055582
+   },
+   {
+    "text": "I am boring",
+    "audio": -0.4241671579930452,
+    "silence": -20.268546272272726
+   },
+   {
+    "text": "i am boring",
+    "audio": -1.9025724465250595,
+    "silence": -21.6869323013454
+   },
+   {
+    "text": "I am boring!",
+    "audio": -2.5708644304046966,
+    "silence": -24.775840060447603
+   },
+   {
+    "text": "i am boring.",
+    "audio": -2.622900644218802,
+    "silence": -23.600453411641816
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am boring.",
+    "audio": -0.36910838907592697,
+    "silence": -21.245142237055582
+   },
+   {
+    "text": "I am boring.\"",
+    "audio": -3.1708643154657308,
+    "silence": -29.40200449478291
+   },
+   {
+    "text": "I am boring",
+    "audio": -0.18808615583282787,
+    "silence": -20.268546272272726
+   },
+   {
+    "text": "I am boring!",
+    "audio": -3.3717443717606184,
+    "silence": -24.775840060447603
+   },
+   {
+    "text": "I'm boring.",
+    "audio": -3.518648173103504,
+    "silence": -19.040109611867635
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am boring.",
+    "audio": -0.34655188518364777,
+    "silence": -21.245142237055582
+   },
+   {
+    "text": "I am boring.\"",
+    "audio": -3.1317462763227004,
+    "silence": -29.40200449478291
+   },
+   {
+    "text": "I am boring",
+    "audio": -0.18799102293601558,
+    "silence": -20.268546272272726
+   },
+   {
+    "text": "I'm boring.",
+    "audio": -3.438272832597075,
+    "silence": -19.040109611867635
+   },
+   {
+    "text": "I am boring!",
+    "audio": -3.476301099672753,
+    "silence": -24.775840060447603
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am surprised.",
+    "audio": -0.4346272089652765,
+    "silence": -17.529671947559432
+   },
+   {
+    "text": "I am surprised!",
+    "audio": -2.084735584893323,
+    "silence": -20.682208306452136
+   },
+   {
+    "text": "I am surprised",
+    "audio": -0.17948578857179043,
+    "silence": -15.674927429800771
+   },
+   {
+    "text": "I am surprised...",
+    "audio": -3.748941075585626,
+    "silence": -21.58764763838643
+   },
+   {
+    "text": "I'm surprised.",
+    "audio": -3.8341454812786986,
+    "silence": -15.885231319284276
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am surprised.",
+    "audio": -0.7618850137516114,
+    "silence": -17.529671947559432
+   },
+   {
+    "text": "I am surprised!",
+    "audio": -2.273519834406168,
+    "silence": -20.682208306452136
+   },
+   {
+    "text": "I am surprised",
+    "audio": -0.48710576231571406,
+    "silence": -15.674927429800771
+   },
+   {
+    "text": "I'm surprised.",
+    "audio": -3.6751606849054754,
+    "silence": -15.885231319284276
+   },
+   {
+    "text": "I am surprised...",
+    "audio": -3.8859466442056396,
+    "silence": -21.58764763838643
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "and I am a surprise.",
+    "audio": -4.142189532860938,
+    "silence": -27.731815120785882
+   },
+   {
+    "text": "and I am surprised.",
+    "audio": -3.7350084124344693,
+    "silence": -22.70320062344742
+   },
+   {
+    "text": "I am a surprise.",
+    "audio": -3.6308273841245193,
+    "silence": -22.290013105930328
+   },
+   {
+    "text": "I AM SURPRISED",
+    "audio": -3.8796504234533833,
+    "silence": -26.783786914916437
+   },
+   {
+    "text": "I am surprised.",
+    "audio": -3.3397039188620847,
+    "silence": -17.529671947559432
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "and I am a surprise.",
+    "audio": -3.168936776449436,
+    "silence": -27.731815120785882
+   },
+   {
+    "text": "And I am a surprise.",
+    "audio": -4.145564354243825,
+    "silence": -26.633885186618084
+   },
+   {
+    "text": "I am a surprise.",
+    "audio": -3.361005283791922,
+    "silence": -22.290013105930328
+   },
+   {
+    "text": "and I'm a surprise.",
+    "audio": -4.583574833213943,
+    "silence": -25.91135789121778
+   },
+   {
+    "text": "and I am a surprise",
+    "audio": -3.0072522722905335,
+    "silence": -26.164593384548276
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am surprised.",
+    "audio": -0.7213129744960864,
+    "silence": -17.529671947559432
+   },
+   {
+    "text": "I am surprised",
+    "audio": -0.427981221058233,
+    "silence": -15.674927429800771
+   },
+   {
+    "text": "I am surprised!",
+    "audio": -2.3937850282762945,
+    "silence": -20.682208306452136
+   },
+   {
+    "text": "i am surprised",
+    "audio": -2.001012504800921,
+    "silence": -19.207230735743234
+   },
+   {
+    "text": "i am surprised.",
+    "audio": -2.7075051292296224,
+    "silence": -21.717589945771177
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am surprised.",
+    "audio": -0.9010731924109132,
+    "silence": -17.529671947559432
+   },
+   {
+    "text": "I am surprised",
+    "audio": -0.49843777117947763,
+    "silence": -15.674927429800771
+   },
+   {
+    "text": "I am surprised!",
+    "audio": -2.2643010129828425,
+    "silence": -20.682208306452136
+   },
+   {
+    "text": "i am surprised",
+    "audio": -2.1282653752491467,
+    "silence": -19.207230735743234
+   },
+   {
+    "text": "I am surprised...",
+    "audio": -3.448568089631901,
+    "silence": -21.58764763838643
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am surprised.",
+    "audio": -0.3493687356380928,
+    "silence": -17.529671947559432
+   },
+   {
+    "text": "I am surprised!",
+    "audio": -2.503650369459187,
+    "silence": -20.682208306452136
+   },
+   {
+    "text": "I'm surprised.",
+    "audio": -3.0439820891928697,
+    "silence": -15.885231319284276
+   },
+   {
+    "text": "I am surprised",
+    "audio": -0.16621661284352313,
+    "silence": -15.674927429800771
+   },
+   {
+    "text": "I am surprised.\"",
+    "audio": -4.248658856327005,
+    "silence": -25.6829970967151
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am surprised.",
+    "audio": -0.3677657426282103,
+    "silence": -17.529671947559432
+   },
+   {
+    "text": "I'm surprised.",
+    "audio": -2.660403240207947,
+    "silence": -15.885231319284276
+   },
+   {
+    "text": "I am surprised!",
+    "audio": -3.0035670049065017,
+    "silence": -20.682208306452136
+   },
+   {
+    "text": "I am surprised",
+    "audio": -0.23381798449648752,
+    "silence": -15.674927429800771
+   },
+   {
+    "text": "I am surprised.\"",
+    "audio": -4.3946536541221555,
+    "silence": -25.6829970967151
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am surprising.",
+    "audio": -0.9662462832651649,
+    "silence": -21.941765707324393
+   },
+   {
+    "text": "I am surprising!",
+    "audio": -3.138338695892309,
+    "silence": -24.50586973979524
+   },
+   {
+    "text": "I am suprising.",
+    "audio": -4.208771949319218,
+    "silence": -27.926116215252804
+   },
+   {
+    "text": "I am surprising",
+    "audio": -0.7988939846144405,
+    "silence": -20.133747217110805
+   },
+   {
+    "text": "I am surprised.",
+    "audio": -3.9358290017502315,
+    "silence": -17.529671947559432
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am surprising.",
+    "audio": -2.1526825454618517,
+    "silence": -21.941765707324393
+   },
+   {
+    "text": "I am surprising!",
+    "audio": -3.4932854516121115,
+    "silence": -24.50586973979524
+   },
+   {
+    "text": "I am surprised.",
+    "audio": -4.266155409300979,
+    "silence": -17.529671947559432
+   },
+   {
+    "text": "I am surprising",
+    "audio": -1.8259637384964602,
+    "silence": -20.133747217110805
+   },
+   {
+    "text": "I am surprisin",
+    "audio": -6.809737510732821,
+    "silence": -35.45212761041687
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "and I am a surprise.",
+    "audio": -5.716962891597579,
+    "silence": -27.731815120785882
+   },
+   {
+    "text": "and I am surprising.",
+    "audio": -5.081244278691192,
+    "silence": -26.25426041895898
+   },
+   {
+    "text": "I AM SURPRISING",
+    "audio": -5.508593647712209,
+    "silence": -30.4590858003689
+   },
+   {
+    "text": "and I am a surprise",
+    "audio": -4.962188457586727,
+    "silence": -26.164593384548276
+   },
+   {
+    "text": "I am a surprise.",
+    "audio": -5.339342621472423,
+    "silence": -22.290013105930328
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am a surprise.",
+    "audio": -4.953793512201023,
+    "silence": -22.290013105930328
+   },
+   {
+    "text": "and I am surprising.",
+    "audio": -5.612877552550261,
+    "silence": -26.25426041895898
+   },
+   {
+    "text": "and I am a surprise",
+    "audio": -5.4841958821533225,
+    "silence": -26.164593384548276
+   },
+   {
+    "text": "I am a surprise",
+    "audio": -4.3863851878812685,
+    "silence": -20.848581087190254
+   },
+   {
+    "text": "I am surprising.",
+    "audio": -4.938496428964041,
+    "silence": -21.941765707324393
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am surprising.",
+    "audio": -0.895080292365968,
+    "silence": -21.941765707324393
+   },
+   {
+    "text": "I am surprising!",
+    "audio": -2.13547677860042,
+    "silence": -24.50586973979524
+   },
+   {
+    "text": "I am surprising",
+    "audio": -0.4973252864265671,
+    "silence": -20.133747217110805
+   },
+   {
+    "text": "I am suprising",
+    "audio": -2.7146610345499904,
+    "silence": -26.649334748892212
+   },
+   {
+    "text": "i am suprising",
+    "audio": -3.6992261879990966,
+    "silence": -30.24940369693703
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am surprising.",
+    "audio": -1.146380127944578,
+    "silence": -21.941765707324393
+   },
+   {
+    "text": "I am surprising",
+    "audio": -0.669039160307219,
+    "silence": -20.133747217110805
+   },
+   {
+    "text": "I am surprising!",
+    "audio": -2.2201087231481584,
+    "silence": -24.50586973979524
+   },
+   {
+    "text": "I am suprising",
+    "audio": -2.216868531626061,
+    "silence": -26.649334748892212
+   },
+   {
+    "text": "i am suprising",
+    "audio": -3.645136702214728,
+    "silence": -30.24940369693703
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am surprising.",
+    "audio": -0.7045450938295043,
+    "silence": -21.941765707324393
+   },
+   {
+    "text": "I am surprising!",
+    "audio": -2.1571074037547024,
+    "silence": -24.50586973979524
+   },
+   {
+    "text": "I'm surprising.",
+    "audio": -2.992691454167375,
+    "silence": -20.532036060394113
+   },
+   {
+    "text": "I am surprising",
+    "audio": -0.40659560633202974,
+    "silence": -20.133747217110805
+   },
+   {
+    "text": "I am surprised.",
+    "audio": -3.4248060675704,
+    "silence": -17.529671947559432
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am surprising.",
+    "audio": -1.091607292848421,
+    "silence": -21.941765707324393
+   },
+   {
+    "text": "I'm surprising.",
+    "audio": -2.476007347478722,
+    "silence": -20.532036060394113
+   },
+   {
+    "text": "I am surprising!",
+    "audio": -2.4958583609730343,
+    "silence": -24.50586973979524
+   },
+   {
+    "text": "I am surprising",
+    "audio": -0.7687906465460355,
+    "silence": -20.133747217110805
+   },
+   {
+    "text": "I am suprising",
+    "audio": -2.6478308290688317,
+    "silence": -26.649334748892212
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am Dyer.",
+    "audio": -3.0451362505214177,
+    "silence": -25.18423962466388
+   },
+   {
+    "text": "I am tired.",
+    "audio": -2.6981239528706977,
+    "silence": -15.665596122812383
+   },
+   {
+    "text": "I am Tyer.",
+    "audio": -3.7609937150009944,
+    "silence": -28.677418148284325
+   },
+   {
+    "text": "I am dire.",
+    "audio": -3.1824256378339366,
+    "silence": -23.015064093967048
+   },
+   {
+    "text": "I am Dyer",
+    "audio": -2.932075483193868,
+    "silence": -23.742566350411316
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am tired.",
+    "audio": -0.5571734167456855,
+    "silence": -15.665596122812383
+   },
+   {
+    "text": "I am tired",
+    "audio": -0.42710127774647033,
+    "silence": -14.71632358547867
+   },
+   {
+    "text": "I am tired!",
+    "audio": -3.386847152562099,
+    "silence": -19.394706778721535
+   },
+   {
+    "text": "I am tired...",
+    "audio": -3.934996228329378,
+    "silence": -19.195827594776855
+   },
+   {
+    "text": "I'm tired.",
+    "audio": -4.182365065021346,
+    "silence": -13.33271054563235
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "and I am tired.",
+    "audio": -4.032515024304042,
+    "silence": -20.917398257451286
+   },
+   {
+    "text": "I am tired.",
+    "audio": -3.454945194600078,
+    "silence": -15.665596122812383
+   },
+   {
+    "text": "and I'm tired.",
+    "audio": -5.0355602166793005,
+    "silence": -18.72702606285447
+   },
+   {
+    "text": "and I am tired",
+    "audio": -3.8410245161759033,
+    "silence": -19.660492721009717
+   },
+   {
+    "text": "and I am tired!",
+    "audio": -6.307896052190625,
+    "silence": -25.322986397130766
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "and I am tired.",
+    "audio": -5.014300508312272,
+    "silence": -20.917398257451286
+   },
+   {
+    "text": "and I'm tired.",
+    "audio": -5.167465951476157,
+    "silence": -18.72702606285447
+   },
+   {
+    "text": "and I met a year",
+    "audio": -5.863629672130028,
+    "silence": -25.804587754274884
+   },
+   {
+    "text": "I am tired.",
+    "audio": -4.89367934615334,
+    "silence": -15.665596122812383
+   },
+   {
+    "text": "and I am tired",
+    "audio": -4.858905920812899,
+    "silence": -19.660492721009717
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am tired.",
+    "audio": -0.46944624726619444,
+    "silence": -15.665596122812383
+   },
+   {
+    "text": "I am tired",
+    "audio": -0.3001570228472189,
+    "silence": -14.71632358547867
+   },
+   {
+    "text": "I am tired!",
+    "audio": -3.079202715673562,
+    "silence": -19.394706778721535
+   },
+   {
+    "text": "i am tired",
+    "audio": -2.3460633016672015,
+    "silence": -17.02314301936166
+   },
+   {
+    "text": "I am tired...",
+    "audio": -3.6366788244335666,
+    "silence": -19.195827594776855
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am tired.",
+    "audio": -0.45553406656278417,
+    "silence": -15.665596122812383
+   },
+   {
+    "text": "I am tired",
+    "audio": -0.3170962643407999,
+    "silence": -14.71632358547867
+   },
+   {
+    "text": "i am tired",
+    "audio": -2.1956531165992708,
+    "silence": -17.02314301936166
+   },
+   {
+    "text": "I am tired!",
+    "audio": -3.1487942547749173,
+    "silence": -19.394706778721535
+   },
+   {
+    "text": "i am tired.",
+    "audio": -2.7104344277007937,
+    "silence": -18.898699130447895
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am tired.",
+    "audio": -0.27339037760838814,
+    "silence": -15.665596122812383
+   },
+   {
+    "text": "I am tired",
+    "audio": -0.15861347197145828,
+    "silence": -14.71632358547867
+   },
+   {
+    "text": "I'm tired.",
+    "audio": -3.135148510147883,
+    "silence": -13.33271054563235
+   },
+   {
+    "text": "I am tired...",
+    "audio": -3.587834049710865,
+    "silence": -19.195827594776855
+   },
+   {
+    "text": "I am tired!",
+    "audio": -3.8701921328236866,
+    "silence": -19.394706778721535
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am tired.",
+    "audio": -0.3665327107210455,
+    "silence": -15.665596122812383
+   },
+   {
+    "text": "I'm tired.",
+    "audio": -2.540692693274354,
+    "silence": -13.33271054563235
+   },
+   {
+    "text": "I am tired",
+    "audio": -0.21860685858215384,
+    "silence": -14.71632358547867
+   },
+   {
+    "text": "I am tired...",
+    "audio": -3.1775602243944174,
+    "silence": -19.195827594776855
+   },
+   {
+    "text": "I am tired!",
+    "audio": -3.39611944643975,
+    "silence": -19.394706778721535
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am Tyring.",
+    "audio": -2.5620415532422216,
+    "silence": -27.291280853708372
+   },
+   {
+    "text": "I am Tyreen.",
+    "audio": -3.156503886287359,
+    "silence": -26.69439567876594
+   },
+   {
+    "text": "I am Titan.",
+    "audio": -2.6412350266232485,
+    "silence": -21.708587859602112
+   },
+   {
+    "text": "I am dining.",
+    "audio": -3.5846897221098684,
+    "silence": -24.228179647783865
+   },
+   {
+    "text": "I am Tyring",
+    "audio": -2.476669390249724,
+    "silence": -25.009459324540217
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am dining.",
+    "audio": -2.313275994753171,
+    "silence": -24.228179647783865
+   },
+   {
+    "text": "I am guiding.",
+    "audio": -2.6527230233329275,
+    "silence": -23.296077306361436
+   },
+   {
+    "text": "I am Titan.",
+    "audio": -3.3093739706446303,
+    "silence": -21.708587859602112
+   },
+   {
+    "text": "I am dining",
+    "audio": -2.207909094755235,
+    "silence": -21.461530971153536
+   },
+   {
+    "text": "I am guiding",
+    "audio": -2.5130954565610732,
+    "silence": -19.904247499952884
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am Edirin.",
+    "audio": -6.469801140662928,
+    "silence": -30.74190118101316
+   },
+   {
+    "text": "IIM T-Ring.",
+    "audio": -8.535672348787385,
+    "silence": -37.49223616771249
+   },
+   {
+    "text": "I am Edirind.",
+    "audio": -7.415606619055036,
+    "silence": -34.08720881723394
+   },
+   {
+    "text": "I.I. Metirink",
+    "audio": -8.241269885524908,
+    "silence": -45.45941170499566
+   },
+   {
+    "text": "I am Edirin",
+    "audio": -6.327630668565103,
+    "silence": -28.79909806921141
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "E.I. Metering.",
+    "audio": -5.96679610783859,
+    "silence": -34.477470878477085
+   },
+   {
+    "text": "IAE Metering.",
+    "audio": -5.797879106938008,
+    "silence": -37.5439956750388
+   },
+   {
+    "text": "E.I. Metering",
+    "audio": -5.89281729052697,
+    "silence": -31.951017819303615
+   },
+   {
+    "text": "E.I. Metirin",
+    "audio": -7.600458062303398,
+    "silence": -40.653356569901135
+   },
+   {
+    "text": "IAE Metering",
+    "audio": -5.736114787425864,
+    "silence": -33.747104296780336
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am tiring.",
+    "audio": -0.7570770171550416,
+    "silence": -22.53521764685658
+   },
+   {
+    "text": "I am tiring",
+    "audio": -0.4104361411269393,
+    "silence": -21.655162032749015
+   },
+   {
+    "text": "I am tiring!",
+    "audio": -2.3854588034530817,
+    "silence": -25.300381050548985
+   },
+   {
+    "text": "i am tiring",
+    "audio": -2.308606460861017,
+    "silence": -23.54053144675627
+   },
+   {
+    "text": "I am tiring...",
+    "audio": -3.509205603140208,
+    "silence": -25.927898793860145
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am tiring.",
+    "audio": -0.5552451799846356,
+    "silence": -22.53521764685658
+   },
+   {
+    "text": "I am tiring",
+    "audio": -0.2938659155606068,
+    "silence": -21.655162032749015
+   },
+   {
+    "text": "I am tiring!",
+    "audio": -2.395346436649098,
+    "silence": -25.300381050548985
+   },
+   {
+    "text": "i am tiring",
+    "audio": -2.603474539986472,
+    "silence": -23.54053144675627
+   },
+   {
+    "text": "I am tiring...",
+    "audio": -3.5769260343037192,
+    "silence": -25.927898793860145
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am tiring.",
+    "audio": -0.27937178543913016,
+    "silence": -22.53521764685658
+   },
+   {
+    "text": "I am tiring",
+    "audio": -0.11929858979741763,
+    "silence": -21.655162032749015
+   },
+   {
+    "text": "I am tiring!",
+    "audio": -2.8335062275160676,
+    "silence": -25.300381050548985
+   },
+   {
+    "text": "I am tiring...",
+    "audio": -3.8012624516634297,
+    "silence": -25.927898793860145
+   },
+   {
+    "text": "I'm tiring.",
+    "audio": -4.204003656044477,
+    "silence": -20.86068225282511
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am tiring.",
+    "audio": -0.27424897872604675,
+    "silence": -22.53521764685658
+   },
+   {
+    "text": "I am tiring",
+    "audio": -0.12097508616330802,
+    "silence": -21.655162032749015
+   },
+   {
+    "text": "I am tiring!",
+    "audio": -2.703780005472187,
+    "silence": -25.300381050548985
+   },
+   {
+    "text": "I am tiring...",
+    "audio": -3.9645070407740373,
+    "silence": -25.927898793860145
+   },
+   {
+    "text": "I'm tiring.",
+    "audio": -3.983947624505923,
+    "silence": -20.86068225282511
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking after the baby.",
+    "audio": -0.35391425658120024,
+    "silence": -28.465170979082835
+   },
+   {
+    "text": "I am looking after the baby",
+    "audio": -0.20294132099631962,
+    "silence": -27.500102070951574
+   },
+   {
+    "text": "I am looking after the baby!",
+    "audio": -2.8964615113948438,
+    "silence": -32.77862946575206
+   },
+   {
+    "text": "I'm looking after the baby.",
+    "audio": -3.6464447747878803,
+    "silence": -26.82602670644239
+   },
+   {
+    "text": "i am looking after the baby",
+    "audio": -2.97751590546284,
+    "silence": -30.81016872648021
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking after the babies.",
+    "audio": -0.6554759260459427,
+    "silence": -30.603978825447683
+   },
+   {
+    "text": "I am looking after the babies",
+    "audio": -0.4529696586554694,
+    "silence": -29.586157323811978
+   },
+   {
+    "text": "I am looking after the baby.",
+    "audio": -1.8250478279777211,
+    "silence": -28.465170979082835
+   },
+   {
+    "text": "I am looking after the baby",
+    "audio": -1.6498538145672885,
+    "silence": -27.500102070951574
+   },
+   {
+    "text": "I am looking after the babies!",
+    "audio": -3.1583426464904325,
+    "silence": -34.4045693651455
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "and I am looking after the baby.",
+    "audio": -2.7942186051240583,
+    "silence": -33.25594587239237
+   },
+   {
+    "text": "I am looking after the baby.",
+    "audio": -2.983739480570469,
+    "silence": -28.465170979082835
+   },
+   {
+    "text": "and am looking after the baby.",
+    "audio": -3.8344247356991654,
+    "silence": -33.261281461337035
+   },
+   {
+    "text": "and I'm looking after the baby.",
+    "audio": -4.688357647253293,
+    "silence": -31.2818251530368
+   },
+   {
+    "text": "and I am looking after the baby",
+    "audio": -2.686278493474644,
+    "silence": -32.134589911367456
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am Luki Nasser de Baby.",
+    "audio": -8.393484776926792,
+    "silence": -60.46193829716465
+   },
+   {
+    "text": "I am Luki Naster de Baby.",
+    "audio": -8.917900522994886,
+    "silence": -61.68813088526352
+   },
+   {
+    "text": "I am Luki Nasterde Baby.",
+    "audio": -9.725810536707874,
+    "silence": -59.0091520112814
+   },
+   {
+    "text": "I am Luki Nasser de baby.",
+    "audio": -9.556985308094589,
+    "silence": -59.33630064402226
+   },
+   {
+    "text": "I am Luki Nasser de Baby",
+    "audio": -8.29098810687912,
+    "silence": -58.8047532978175
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking after the baby.",
+    "audio": -0.44135107508077226,
+    "silence": -28.465170979082835
+   },
+   {
+    "text": "I am looking after the baby",
+    "audio": -0.2606311707474726,
+    "silence": -27.500102070951574
+   },
+   {
+    "text": "I am looking after the baby!",
+    "audio": -2.6479074385228643,
+    "silence": -32.77862946575206
+   },
+   {
+    "text": "i am looking after the baby",
+    "audio": -2.3443730239095957,
+    "silence": -30.81016872648021
+   },
+   {
+    "text": "i am looking after the baby.",
+    "audio": -2.8214239635856653,
+    "silence": -32.79534883645165
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking after the baby.",
+    "audio": -0.46899629353741146,
+    "silence": -28.465170979082835
+   },
+   {
+    "text": "I am looking after the baby",
+    "audio": -0.24336780933176133,
+    "silence": -27.500102070951574
+   },
+   {
+    "text": "i am looking after the baby",
+    "audio": -2.5088986363509567,
+    "silence": -30.81016872648021
+   },
+   {
+    "text": "I am looking after the baby!",
+    "audio": -2.5810759418904814,
+    "silence": -32.77862946575206
+   },
+   {
+    "text": "I'm looking after the baby.",
+    "audio": -3.5367636133039193,
+    "silence": -26.82602670644239
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking after the baby.",
+    "audio": -0.6045241897112862,
+    "silence": -28.465170979082835
+   },
+   {
+    "text": "I am looking after the baby",
+    "audio": -0.3882204596267576,
+    "silence": -27.500102070951574
+   },
+   {
+    "text": "I'm looking after the baby.",
+    "audio": -3.144758355615782,
+    "silence": -26.82602670644239
+   },
+   {
+    "text": "I am looking after the baby!",
+    "audio": -3.2716003198946133,
+    "silence": -32.77862946575206
+   },
+   {
+    "text": "I am looking after the baby...",
+    "audio": -3.3652968564548216,
+    "silence": -32.96265989163718
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking after the baby.",
+    "audio": -0.6997145424060865,
+    "silence": -28.465170979082835
+   },
+   {
+    "text": "I am looking after the baby",
+    "audio": -0.45796528332911096,
+    "silence": -27.500102070951574
+   },
+   {
+    "text": "I'm looking after the baby.",
+    "audio": -2.8229241750172367,
+    "silence": -26.82602670644239
+   },
+   {
+    "text": "I am looking after the baby!",
+    "audio": -2.891162698235316,
+    "silence": -32.77862946575206
+   },
+   {
+    "text": "I am looking off to the baby",
+    "audio": -1.8939661159018955,
+    "silence": -35.60623306950305
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking at the baby.",
+    "audio": -0.43705632402899525,
+    "silence": -26.4126361539063
+   },
+   {
+    "text": "I am looking at the baby",
+    "audio": -0.21800008183582148,
+    "silence": -24.94978202019897
+   },
+   {
+    "text": "I am looking at the baby!",
+    "audio": -2.417900849644506,
+    "silence": -30.85199765419852
+   },
+   {
+    "text": "i am looking at the baby",
+    "audio": -2.7862040997500728,
+    "silence": -28.644293191914137
+   },
+   {
+    "text": "i am looking at the baby.",
+    "audio": -3.2206008476554273,
+    "silence": -31.114387835870964
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking at the baby.",
+    "audio": -0.9353137300409505,
+    "silence": -26.4126361539063
+   },
+   {
+    "text": "I am looking at the babies.",
+    "audio": -1.3397022909023708,
+    "silence": -29.289951333365735
+   },
+   {
+    "text": "I am looking at the baby",
+    "audio": -0.71644876204987,
+    "silence": -24.94978202019897
+   },
+   {
+    "text": "I am looking at the babies",
+    "audio": -1.1350869985546275,
+    "silence": -27.880351188898683
+   },
+   {
+    "text": "I am looking at the baby!",
+    "audio": -3.0846439263436785,
+    "silence": -30.85199765419852
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking at the baby.",
+    "audio": -2.2604986279646146,
+    "silence": -26.4126361539063
+   },
+   {
+    "text": "and I am looking at the baby.",
+    "audio": -3.435671650713106,
+    "silence": -31.473747337951572
+   },
+   {
+    "text": "I am looking at the baby",
+    "audio": -2.0621160054602576,
+    "silence": -24.94978202019897
+   },
+   {
+    "text": "And I am looking at the baby.",
+    "audio": -4.933755875045031,
+    "silence": -30.27897606911646
+   },
+   {
+    "text": "I am looking at the baby!",
+    "audio": -4.371403311323094,
+    "silence": -30.85199765419852
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking at the baby.",
+    "audio": -4.105971345026571,
+    "silence": -26.4126361539063
+   },
+   {
+    "text": "I am looking at the baby",
+    "audio": -3.9871678863883675,
+    "silence": -24.94978202019897
+   },
+   {
+    "text": "and I am looking at the baby",
+    "audio": -5.740888526057979,
+    "silence": -29.784792859859753
+   },
+   {
+    "text": "I am looking at the baby!",
+    "audio": -7.317927372826548,
+    "silence": -30.85199765419852
+   },
+   {
+    "text": "I am looking at the baby you",
+    "audio": -7.842827767566876,
+    "silence": -30.746613884554137
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking at the baby.",
+    "audio": -0.44910071539313295,
+    "silence": -26.4126361539063
+   },
+   {
+    "text": "I am looking at the baby",
+    "audio": -0.3010951886784929,
+    "silence": -24.94978202019897
+   },
+   {
+    "text": "i am looking at the baby",
+    "audio": -2.2825259616245277,
+    "silence": -28.644293191914137
+   },
+   {
+    "text": "i am looking at the baby.",
+    "audio": -2.593600638552691,
+    "silence": -31.114387835870964
+   },
+   {
+    "text": "I am looking at the baby!",
+    "audio": -3.2254736264568646,
+    "silence": -30.85199765419852
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking at the baby.",
+    "audio": -0.45286939481092564,
+    "silence": -26.4126361539063
+   },
+   {
+    "text": "I am looking at the baby",
+    "audio": -0.29389467859334456,
+    "silence": -24.94978202019897
+   },
+   {
+    "text": "i am looking at the baby",
+    "audio": -2.4357410841407208,
+    "silence": -28.644293191914137
+   },
+   {
+    "text": "I am looking at the baby!",
+    "audio": -3.0178756321564872,
+    "silence": -30.85199765419852
+   },
+   {
+    "text": "i am looking at the baby.",
+    "audio": -2.820783858186484,
+    "silence": -31.114387835870964
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking at the baby.",
+    "audio": -0.5426453803955045,
+    "silence": -26.4126361539063
+   },
+   {
+    "text": "I am looking at the baby",
+    "audio": -0.27806420479086624,
+    "silence": -24.94978202019897
+   },
+   {
+    "text": "I'm looking at the baby.",
+    "audio": -2.319036441829874,
+    "silence": -24.1083174577976
+   },
+   {
+    "text": "I am looking at the baby!",
+    "audio": -2.9787224165239365,
+    "silence": -30.85199765419852
+   },
+   {
+    "text": "I am looking at the baby...",
+    "audio": -3.2342633704558312,
+    "silence": -30.373256045233394
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking at the baby.",
+    "audio": -0.7378755235891317,
+    "silence": -26.4126361539063
+   },
+   {
+    "text": "I am looking at the baby",
+    "audio": -0.3569966121269489,
+    "silence": -24.94978202019897
+   },
+   {
+    "text": "I'm looking at the baby.",
+    "audio": -2.1824528949975437,
+    "silence": -24.1083174577976
+   },
+   {
+    "text": "I am looking at the baby!",
+    "audio": -2.7364202364144243,
+    "silence": -30.85199765419852
+   },
+   {
+    "text": "I am looking at the baby...",
+    "audio": -2.78612577778964,
+    "silence": -30.373256045233394
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking for my bowl.",
+    "audio": -1.2600032316807848,
+    "silence": -30.407464737285064
+   },
+   {
+    "text": "I am looking for my ball.",
+    "audio": -1.2834852265115588,
+    "silence": -28.3996106355565
+   },
+   {
+    "text": "I am looking for my ball",
+    "audio": -1.1731894472101145,
+    "silence": -27.075333634642
+   },
+   {
+    "text": "I am looking for my bowl",
+    "audio": -1.1564982476990464,
+    "silence": -29.30771261850405
+   },
+   {
+    "text": "I am looking for my wall.",
+    "audio": -3.2362783656826672,
+    "silence": -29.11550085175634
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking for my wall.",
+    "audio": -1.875799926692913,
+    "silence": -29.11550085175634
+   },
+   {
+    "text": "I am looking for my wall",
+    "audio": -1.6895997267348093,
+    "silence": -27.451938733284607
+   },
+   {
+    "text": "I am looking for my ball.",
+    "audio": -2.68534150609502,
+    "silence": -28.3996106355565
+   },
+   {
+    "text": "I am looking for my bowl.",
+    "audio": -2.742719166179351,
+    "silence": -30.407464737285064
+   },
+   {
+    "text": "I am looking for my ball",
+    "audio": -2.4931427625928673,
+    "silence": -27.075333634642
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking for my ball.",
+    "audio": -1.8136740914494893,
+    "silence": -28.3996106355565
+   },
+   {
+    "text": "I am looking for my bowl.",
+    "audio": -2.447898660121903,
+    "silence": -30.407464737285064
+   },
+   {
+    "text": "I am looking for my ball",
+    "audio": -1.5930984583634922,
+    "silence": -27.075333634642
+   },
+   {
+    "text": "I am looking for my bowl",
+    "audio": -2.3864792168252054,
+    "silence": -29.30771261850405
+   },
+   {
+    "text": "EIM looking for my ball.",
+    "audio": -3.8692187552041384,
+    "silence": -42.57857274910033
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking for my goal.",
+    "audio": -2.443320997820876,
+    "silence": -26.942991801979698
+   },
+   {
+    "text": "I am looking for my ball.",
+    "audio": -2.4050093858085493,
+    "silence": -28.3996106355565
+   },
+   {
+    "text": "I am looking for my ball",
+    "audio": -2.2824756274392133,
+    "silence": -27.075333634642
+   },
+   {
+    "text": "I am looking for my bowl.",
+    "audio": -3.4588507698143083,
+    "silence": -30.407464737285064
+   },
+   {
+    "text": "I am looking for my goal",
+    "audio": -2.354148081036396,
+    "silence": -25.857717098959938
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking for my ball.",
+    "audio": -0.5467417356428277,
+    "silence": -28.3996106355565
+   },
+   {
+    "text": "I am looking for my ball",
+    "audio": -0.3810453022242669,
+    "silence": -27.075333634642
+   },
+   {
+    "text": "i am looking for my ball",
+    "audio": -2.0356644676659554,
+    "silence": -29.888004832127873
+   },
+   {
+    "text": "I am looking for my ball!",
+    "audio": -3.2477286090051445,
+    "silence": -31.828978710118275
+   },
+   {
+    "text": "i am looking for my ball.",
+    "audio": -2.3965947899711444,
+    "silence": -32.25381062181068
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking for my ball.",
+    "audio": -0.4549458833000537,
+    "silence": -28.3996106355565
+   },
+   {
+    "text": "I am looking for my ball",
+    "audio": -0.30362518753058343,
+    "silence": -27.075333634642
+   },
+   {
+    "text": "i am looking for my ball",
+    "audio": -2.667323536543743,
+    "silence": -29.888004832127873
+   },
+   {
+    "text": "I am looking for my ball!",
+    "audio": -3.0103161571645276,
+    "silence": -31.828978710118275
+   },
+   {
+    "text": "I'm looking for my ball.",
+    "audio": -3.7438721692716195,
+    "silence": -25.4032442436292
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking for my ball.",
+    "audio": -0.3557903854744542,
+    "silence": -28.3996106355565
+   },
+   {
+    "text": "I am looking for my ball",
+    "audio": -0.2138653176470427,
+    "silence": -27.075333634642
+   },
+   {
+    "text": "I am looking for my ball!",
+    "audio": -3.247002810397828,
+    "silence": -31.828978710118275
+   },
+   {
+    "text": "I'm looking for my ball.",
+    "audio": -3.234801893769971,
+    "silence": -25.4032442436292
+   },
+   {
+    "text": "I am looking for my ball.\"",
+    "audio": -4.092704014070313,
+    "silence": -36.786835776224564
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking for my ball.",
+    "audio": -0.31995090611166704,
+    "silence": -28.3996106355565
+   },
+   {
+    "text": "I am looking for my ball",
+    "audio": -0.2163562206177604,
+    "silence": -27.075333634642
+   },
+   {
+    "text": "I'm looking for my ball.",
+    "audio": -3.347527846839494,
+    "silence": -25.4032442436292
+   },
+   {
+    "text": "I am looking for my ball!",
+    "audio": -3.4505813589459553,
+    "silence": -31.828978710118275
+   },
+   {
+    "text": "I am looking for my balls.",
+    "audio": -3.8790345339161214,
+    "silence": -29.332752914068365
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking my bowl.",
+    "audio": -2.1180697045734207,
+    "silence": -34.95265198456479
+   },
+   {
+    "text": "I am looking my ball.",
+    "audio": -2.6206471643657943,
+    "silence": -33.33900630171972
+   },
+   {
+    "text": "I am looking my wall.",
+    "audio": -3.033799249863269,
+    "silence": -34.75889698496464
+   },
+   {
+    "text": "I am looking my bowl",
+    "audio": -1.913082289719709,
+    "silence": -33.045047448670154
+   },
+   {
+    "text": "I am looking my ball",
+    "audio": -2.3361379343625677,
+    "silence": -31.135153533022365
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking my wall.",
+    "audio": -1.7672606957107255,
+    "silence": -34.75889698496464
+   },
+   {
+    "text": "I am looking my wall",
+    "audio": -1.4990242414979402,
+    "silence": -32.617502865060246
+   },
+   {
+    "text": "I am looking my bowl.",
+    "audio": -3.0237787847430826,
+    "silence": -34.95265198456479
+   },
+   {
+    "text": "I am looking my wall!",
+    "audio": -3.417357581584289,
+    "silence": -38.68442455626817
+   },
+   {
+    "text": "I am looking my ball.",
+    "audio": -3.568707537887082,
+    "silence": -33.33900630171972
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking my bowl.",
+    "audio": -2.6174361390933134,
+    "silence": -34.95265198456479
+   },
+   {
+    "text": "I am looking my ball.",
+    "audio": -2.812037687158165,
+    "silence": -33.33900630171972
+   },
+   {
+    "text": "and I am looking my bowl.",
+    "audio": -3.6208592640321386,
+    "silence": -39.723067189496845
+   },
+   {
+    "text": "and I am looking my ball.",
+    "audio": -3.594516515015103,
+    "silence": -38.37764117855393
+   },
+   {
+    "text": "I am looking my wall.",
+    "audio": -3.4768940815709546,
+    "silence": -34.75889698496464
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking my goal.",
+    "audio": -3.913594564272743,
+    "silence": -31.960979676179853
+   },
+   {
+    "text": "I am looking my bowl.",
+    "audio": -3.926922281690628,
+    "silence": -34.95265198456479
+   },
+   {
+    "text": "I am looking my ball.",
+    "audio": -4.198876960853017,
+    "silence": -33.33900630171972
+   },
+   {
+    "text": "I am looking my goal",
+    "audio": -3.682443955290883,
+    "silence": -30.415663921239545
+   },
+   {
+    "text": "I am looking my bowl",
+    "audio": -3.738442739529065,
+    "silence": -33.045047448670154
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking my ball",
+    "audio": -0.5461633355898432,
+    "silence": -31.135153533022365
+   },
+   {
+    "text": "I am looking my ball.",
+    "audio": -0.8768934229585289,
+    "silence": -33.33900630171972
+   },
+   {
+    "text": "i am looking my ball",
+    "audio": -1.8523346377942662,
+    "silence": -33.36805393945496
+   },
+   {
+    "text": "I am looking my ball!",
+    "audio": -2.7723516952200318,
+    "silence": -36.31452744890989
+   },
+   {
+    "text": "i am looking my ball.",
+    "audio": -2.4649045357380714,
+    "silence": -36.4132557916795
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking my ball",
+    "audio": -0.4489477772224392,
+    "silence": -31.135153533022365
+   },
+   {
+    "text": "I am looking my ball.",
+    "audio": -0.6814832251992992,
+    "silence": -33.33900630171972
+   },
+   {
+    "text": "i am looking my ball",
+    "audio": -2.0349551400090315,
+    "silence": -33.36805393945496
+   },
+   {
+    "text": "I am looking my ball!",
+    "audio": -2.8840627423318743,
+    "silence": -36.31452744890989
+   },
+   {
+    "text": "i am looking my ball.",
+    "audio": -2.573836116583418,
+    "silence": -36.4132557916795
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am looking my ball.",
+    "audio": -0.5273210956901511,
+    "silence": -33.33900630171972
+   },
+   {
+    "text": "I am looking my ball",
+    "audio": -0.2723487495929902,
+    "silence": -31.135153533022365
+   },
+   {
+    "text": "I am looking my ball!",
+    "audio": -2.6394560719210807,
+    "silence": -36.31452744890989
+   },
+   {
+    "text": "I am looking my ball...",
+    "audio": -3.5582258703528535,
+    "silence": -37.1952732735524
+   },
+   {
+    "text": "i am looking my ball",
+    "audio": -3.129927355532534,
+    "silence": -33.36805393945496
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am looking my ball.",
+    "audio": -0.6693882358920731,
+    "silence": -33.33900630171972
+   },
+   {
+    "text": "I am looking my ball",
+    "audio": -0.39905871019173844,
+    "silence": -31.135153533022365
+   },
+   {
+    "text": "I am looking my ball!",
+    "audio": -2.550791218858062,
+    "silence": -36.31452744890989
+   },
+   {
+    "text": "I am looking my balls.",
+    "audio": -2.5644380843304115,
+    "silence": -31.685798774505496
+   },
+   {
+    "text": "I am looking my ball...",
+    "audio": -3.636497831794655,
+    "silence": -37.1952732735524
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will throw the ball to you.",
+    "audio": -1.8116965081128569,
+    "silence": -28.456024502393028
+   },
+   {
+    "text": "I will throw the ball to you",
+    "audio": -1.546665358442295,
+    "silence": -27.71285134738182
+   },
+   {
+    "text": "I will throw the ball to you!",
+    "audio": -3.405181382999974,
+    "silence": -32.1309551333093
+   },
+   {
+    "text": "I will show them all to you.",
+    "audio": -3.6141626104791085,
+    "silence": -25.26431250477037
+   },
+   {
+    "text": "I will show the ball to you.",
+    "audio": -3.8328807618144065,
+    "silence": -27.514058163826043
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will feel valuable to you.",
+    "audio": -3.6255603426867067,
+    "silence": -31.382569449578014
+   },
+   {
+    "text": "I will show the world to you.",
+    "audio": -4.969026516129261,
+    "silence": -25.931913430062203
+   },
+   {
+    "text": "I will feel valuable to you",
+    "audio": -3.423657569153484,
+    "silence": -30.64027477288507
+   },
+   {
+    "text": "I will see you next time.",
+    "audio": -5.193964899343695,
+    "silence": -13.395332647526269
+   },
+   {
+    "text": "I will show the world to you",
+    "audio": -4.724630821594343,
+    "silence": -25.022106155854296
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will throw the ball to you.",
+    "audio": -0.992581648336393,
+    "silence": -28.456024502393028
+   },
+   {
+    "text": "I will throw the ball to you",
+    "audio": -0.8860769698866093,
+    "silence": -27.71285134738182
+   },
+   {
+    "text": "I will draw the ball to you.",
+    "audio": -3.0148492857814326,
+    "silence": -33.87279722545021
+   },
+   {
+    "text": "i will throw the ball to you",
+    "audio": -3.068603855676885,
+    "silence": -31.070281825772835
+   },
+   {
+    "text": "I will draw the wall to view.",
+    "audio": -2.9334630449076124,
+    "silence": -40.42019153506607
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will throw the ball to you.",
+    "audio": -1.4012783116574494,
+    "silence": -28.456024502393028
+   },
+   {
+    "text": "I will throw the ball to you",
+    "audio": -1.2531086886087857,
+    "silence": -27.71285134738182
+   },
+   {
+    "text": "I will draw the world to you.",
+    "audio": -2.9479847341904124,
+    "silence": -33.361617817687
+   },
+   {
+    "text": "I will draw the world to view.",
+    "audio": -3.1786690272976816,
+    "silence": -38.85048818740782
+   },
+   {
+    "text": "I will throw the wall to you.",
+    "audio": -3.047081455279555,
+    "silence": -33.777961890143175
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will throw the ball to you.",
+    "audio": -0.37243808039755,
+    "silence": -28.456024502393028
+   },
+   {
+    "text": "I will throw the ball to you",
+    "audio": -0.21511712556457033,
+    "silence": -27.71285134738182
+   },
+   {
+    "text": "I will throw the ball to you!",
+    "audio": -2.849483117295995,
+    "silence": -32.1309551333093
+   },
+   {
+    "text": "i will throw the ball to you",
+    "audio": -2.5451166053550556,
+    "silence": -31.070281825772835
+   },
+   {
+    "text": "i will throw the ball to you.",
+    "audio": -2.8504585504860986,
+    "silence": -32.712291118965865
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will throw the ball to you.",
+    "audio": -0.374742884822015,
+    "silence": -28.456024502393028
+   },
+   {
+    "text": "I will throw the ball to you",
+    "audio": -0.234640524108047,
+    "silence": -27.71285134738182
+   },
+   {
+    "text": "i will throw the ball to you",
+    "audio": -2.34649708316711,
+    "silence": -31.070281825772835
+   },
+   {
+    "text": "I will throw the ball to you!",
+    "audio": -3.0295832982352056,
+    "silence": -32.1309551333093
+   },
+   {
+    "text": "i will throw the ball to you.",
+    "audio": -2.6036385632903993,
+    "silence": -32.712291118965865
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will throw the ball to you.",
+    "audio": -0.431228565462238,
+    "silence": -28.456024502393028
+   },
+   {
+    "text": "I will throw the ball to you",
+    "audio": -0.19103089095720713,
+    "silence": -27.71285134738182
+   },
+   {
+    "text": "I will throw the ball to you!",
+    "audio": -2.8849849327432096,
+    "silence": -32.1309551333093
+   },
+   {
+    "text": "i will throw the ball to you",
+    "audio": -2.5993062768676394,
+    "silence": -31.070281825772835
+   },
+   {
+    "text": "I will throw the ball to you...",
+    "audio": -3.8193949529785307,
+    "silence": -33.662615117701385
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will throw the ball to you.",
+    "audio": -0.47129075477574184,
+    "silence": -28.456024502393028
+   },
+   {
+    "text": "I will throw the ball to you",
+    "audio": -0.25140533369454643,
+    "silence": -27.71285134738182
+   },
+   {
+    "text": "i will throw the ball to you",
+    "audio": -2.1534403564729727,
+    "silence": -31.070281825772835
+   },
+   {
+    "text": "I will throw the ball to you!",
+    "audio": -3.018308824839065,
+    "silence": -32.1309551333093
+   },
+   {
+    "text": "I will throw the ball to you...",
+    "audio": -3.570442334400895,
+    "silence": -33.662615117701385
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will throw the ball at you.",
+    "audio": -1.7400195957675864,
+    "silence": -27.68070112025543
+   },
+   {
+    "text": "I will throw the ball at you",
+    "audio": -1.4843520006719635,
+    "silence": -27.013018009761467
+   },
+   {
+    "text": "i will throw the ball at you",
+    "audio": -2.866083372919288,
+    "silence": -30.59744423580652
+   },
+   {
+    "text": "I will throw the ball at you!",
+    "audio": -3.414490471316832,
+    "silence": -31.444297633999902
+   },
+   {
+    "text": "i will throw the ball at you.",
+    "audio": -3.389647489841858,
+    "silence": -32.306900860211236
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will throw the ball at you.",
+    "audio": -3.7473599457801248,
+    "silence": -27.68070112025543
+   },
+   {
+    "text": "I will throw the ball at you",
+    "audio": -3.4620672290928654,
+    "silence": -27.013018009761467
+   },
+   {
+    "text": "I will throw the ball at you!",
+    "audio": -5.201537840491846,
+    "silence": -31.444297633999902
+   },
+   {
+    "text": "I will show the ball at you.",
+    "audio": -5.378046574152994,
+    "silence": -32.974826289717576
+   },
+   {
+    "text": "I will show the ball at you",
+    "audio": -5.073827059046938,
+    "silence": -32.078413545945274
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will throw the ball at you.",
+    "audio": -0.5935664045330964,
+    "silence": -27.68070112025543
+   },
+   {
+    "text": "I will throw the ball at you",
+    "audio": -0.46014583634680406,
+    "silence": -27.013018009761467
+   },
+   {
+    "text": "I will draw the ball at you.",
+    "audio": -2.5439910922392097,
+    "silence": -35.5178322426107
+   },
+   {
+    "text": "I will throw the ball at you!",
+    "audio": -2.994275578033121,
+    "silence": -31.444297633999902
+   },
+   {
+    "text": "i will throw the ball at you",
+    "audio": -2.8704566066442676,
+    "silence": -30.59744423580652
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will throw the ball at you.",
+    "audio": -0.9473948367074584,
+    "silence": -27.68070112025543
+   },
+   {
+    "text": "I will throw the ball at you",
+    "audio": -0.8223627438589443,
+    "silence": -27.013018009761467
+   },
+   {
+    "text": "I will draw the ball at you.",
+    "audio": -2.9679254392012115,
+    "silence": -35.5178322426107
+   },
+   {
+    "text": "I will throw the ball at you!",
+    "audio": -3.302806396687811,
+    "silence": -31.444297633999902
+   },
+   {
+    "text": "i will throw the ball at you",
+    "audio": -3.567753960516112,
+    "silence": -30.59744423580652
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will throw the ball at you.",
+    "audio": -0.4442416983128303,
+    "silence": -27.68070112025543
+   },
+   {
+    "text": "I will throw the ball at you",
+    "audio": -0.2736101833734297,
+    "silence": -27.013018009761467
+   },
+   {
+    "text": "i will throw the ball at you",
+    "audio": -2.092693026697017,
+    "silence": -30.59744423580652
+   },
+   {
+    "text": "i will throw the ball at you.",
+    "audio": -2.407893930007024,
+    "silence": -32.306900860211236
+   },
+   {
+    "text": "I will throw the ball at you!",
+    "audio": -3.0314704010757323,
+    "silence": -31.444297633999902
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will throw the ball at you.",
+    "audio": -0.4914797885716771,
+    "silence": -27.68070112025543
+   },
+   {
+    "text": "I will throw the ball at you",
+    "audio": -0.3086972624342749,
+    "silence": -27.013018009761467
+   },
+   {
+    "text": "i will throw the ball at you",
+    "audio": -1.9049516231653651,
+    "silence": -30.59744423580652
+   },
+   {
+    "text": "I will throw the ball at you!",
+    "audio": -2.8007430603513246,
+    "silence": -31.444297633999902
+   },
+   {
+    "text": "i will throw the ball at you.",
+    "audio": -2.2264130529050807,
+    "silence": -32.306900860211236
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I will throw the ball at you.",
+    "audio": -0.47387828009872024,
+    "silence": -27.68070112025543
+   },
+   {
+    "text": "I will throw the ball at you",
+    "audio": -0.16857427109820206,
+    "silence": -27.013018009761467
+   },
+   {
+    "text": "I will throw the ball at you!",
+    "audio": -1.9571565902394268,
+    "silence": -31.444297633999902
+   },
+   {
+    "text": "i will throw the ball at you",
+    "audio": -2.7315592886952333,
+    "silence": -30.59744423580652
+   },
+   {
+    "text": "i will throw the ball at you.",
+    "audio": -3.33177754278176,
+    "silence": -32.306900860211236
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I will throw the ball at you.",
+    "audio": -0.6003544529342966,
+    "silence": -27.68070112025543
+   },
+   {
+    "text": "I will throw the ball at you",
+    "audio": -0.2164321504337373,
+    "silence": -27.013018009761467
+   },
+   {
+    "text": "I will throw the ball at you!",
+    "audio": -1.74955105557333,
+    "silence": -31.444297633999902
+   },
+   {
+    "text": "i will throw the ball at you",
+    "audio": -2.4021446691533495,
+    "silence": -30.59744423580652
+   },
+   {
+    "text": "i will throw the ball at you.",
+    "audio": -3.05823865934246,
+    "silence": -32.306900860211236
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was at home.",
+    "audio": -1.455539009953906,
+    "silence": -18.094199565375042
+   },
+   {
+    "text": "I was at fun.",
+    "audio": -2.251109654782361,
+    "silence": -25.620181266029004
+   },
+   {
+    "text": "I was at home",
+    "audio": -1.2857909248768848,
+    "silence": -16.31697482111379
+   },
+   {
+    "text": "I was at fun!",
+    "audio": -3.516971178187796,
+    "silence": -28.518783256304502
+   },
+   {
+    "text": "I was at phone.",
+    "audio": -3.3853475787521377,
+    "silence": -27.489156883486004
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I was at home.",
+    "audio": -1.326273970372791,
+    "silence": -18.094199565375042
+   },
+   {
+    "text": "I was at home",
+    "audio": -1.1328840036177192,
+    "silence": -16.31697482111379
+   },
+   {
+    "text": "I was at fun.",
+    "audio": -2.984294996300231,
+    "silence": -25.620181266029004
+   },
+   {
+    "text": "I was at home!",
+    "audio": -3.575758958815112,
+    "silence": -22.558080050434214
+   },
+   {
+    "text": "I was at fun!",
+    "audio": -4.063436655369382,
+    "silence": -28.518783256304502
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was at home.",
+    "audio": -0.47632491155029244,
+    "silence": -18.094199565375042
+   },
+   {
+    "text": "I was at home",
+    "audio": -0.3078899288246895,
+    "silence": -16.31697482111379
+   },
+   {
+    "text": "I was at home!",
+    "audio": -2.9512508264598702,
+    "silence": -22.558080050434214
+   },
+   {
+    "text": "I was at home...",
+    "audio": -3.6041419789280966,
+    "silence": -22.041278259584107
+   },
+   {
+    "text": "i was at home",
+    "audio": -3.105993681297693,
+    "silence": -20.173343104800374
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I was at home.",
+    "audio": -0.9277960562252835,
+    "silence": -18.094199565375042
+   },
+   {
+    "text": "I will set home.",
+    "audio": -2.3337476876281906,
+    "silence": -28.24850016877277
+   },
+   {
+    "text": "I was at home",
+    "audio": -0.810656819121188,
+    "silence": -16.31697482111379
+   },
+   {
+    "text": "I was at home!",
+    "audio": -3.7924334043425403,
+    "silence": -22.558080050434214
+   },
+   {
+    "text": "I will set home",
+    "audio": -2.2346675932344695,
+    "silence": -25.606060821474237
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was at home.",
+    "audio": -0.4212728283838448,
+    "silence": -18.094199565375042
+   },
+   {
+    "text": "I was at home",
+    "audio": -0.2516102748545441,
+    "silence": -16.31697482111379
+   },
+   {
+    "text": "i was at home",
+    "audio": -2.1681935394360865,
+    "silence": -20.173343104800374
+   },
+   {
+    "text": "I was at home!",
+    "audio": -2.9306150263331294,
+    "silence": -22.558080050434214
+   },
+   {
+    "text": "i was at home.",
+    "audio": -2.5277962195720622,
+    "silence": -22.460075980702626
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I was at home.",
+    "audio": -0.3812761012655203,
+    "silence": -18.094199565375042
+   },
+   {
+    "text": "I was at home",
+    "audio": -0.23703137279627212,
+    "silence": -16.31697482111379
+   },
+   {
+    "text": "I was at home!",
+    "audio": -3.0824003797647657,
+    "silence": -22.558080050434214
+   },
+   {
+    "text": "i was at home",
+    "audio": -2.4893215772141635,
+    "silence": -20.173343104800374
+   },
+   {
+    "text": "I was at home...",
+    "audio": -3.6973237634782925,
+    "silence": -22.041278259584107
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was at home.",
+    "audio": -0.28500387399879445,
+    "silence": -18.094199565375042
+   },
+   {
+    "text": "I was at home",
+    "audio": -0.11543164683694129,
+    "silence": -16.31697482111379
+   },
+   {
+    "text": "I was at home.\"",
+    "audio": -3.3232423351724187,
+    "silence": -26.26297317386592
+   },
+   {
+    "text": "I was at home...",
+    "audio": -3.646568436930525,
+    "silence": -22.041278259584107
+   },
+   {
+    "text": "I was at home!",
+    "audio": -3.933597804010815,
+    "silence": -22.558080050434214
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I was at home.",
+    "audio": -0.24116170863232658,
+    "silence": -18.094199565375042
+   },
+   {
+    "text": "I was at home",
+    "audio": -0.1070497685816258,
+    "silence": -16.31697482111379
+   },
+   {
+    "text": "I was at home...",
+    "audio": -3.6596339616878164,
+    "silence": -22.041278259584107
+   },
+   {
+    "text": "I was at home!",
+    "audio": -3.544094491839663,
+    "silence": -22.558080050434214
+   },
+   {
+    "text": "I was at home.\"",
+    "audio": -4.021421740855246,
+    "silence": -26.26297317386592
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am at home.",
+    "audio": -2.9523685787149954,
+    "silence": -17.198554335462507
+   },
+   {
+    "text": "I am at work.",
+    "audio": -3.496472614478343,
+    "silence": -18.670719382902895
+   },
+   {
+    "text": "I am at one.",
+    "audio": -3.444192153986825,
+    "silence": -23.453036715338555
+   },
+   {
+    "text": "I am at BOOM!",
+    "audio": -4.313250571426176,
+    "silence": -29.118537168859774
+   },
+   {
+    "text": "I am at BOOM.",
+    "audio": -4.776957526387006,
+    "silence": -28.86327571185648
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am at boom.",
+    "audio": -2.2232747169697222,
+    "silence": -27.996794631730594
+   },
+   {
+    "text": "I am a boom.",
+    "audio": -3.2176999333156497,
+    "silence": -27.717629504911734
+   },
+   {
+    "text": "I am at home.",
+    "audio": -3.363857669099167,
+    "silence": -17.198554335462507
+   },
+   {
+    "text": "I am at boom",
+    "audio": -1.9198665699776383,
+    "silence": -25.65521554191037
+   },
+   {
+    "text": "I am at boom!",
+    "audio": -3.8075490829163887,
+    "silence": -30.503093676030705
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am at home.",
+    "audio": -2.60462179007661,
+    "silence": -17.198554335462507
+   },
+   {
+    "text": "I am yet home.",
+    "audio": -4.702183569719245,
+    "silence": -27.993276487435956
+   },
+   {
+    "text": "I am at home",
+    "audio": -2.485990421758328,
+    "silence": -16.2831576609018
+   },
+   {
+    "text": "I am at home!",
+    "audio": -5.142969030171494,
+    "silence": -20.640662524489812
+   },
+   {
+    "text": "you",
+    "audio": -3.889383288705296,
+    "silence": -2.33814948328433
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am at home.",
+    "audio": -1.6197186874152802,
+    "silence": -17.198554335462507
+   },
+   {
+    "text": "and I am at home.",
+    "audio": -3.957788559502641,
+    "silence": -21.726754848486603
+   },
+   {
+    "text": "I am at home",
+    "audio": -1.471084235171565,
+    "silence": -16.2831576609018
+   },
+   {
+    "text": "and I'm at home.",
+    "audio": -4.327180916893316,
+    "silence": -20.640367281492576
+   },
+   {
+    "text": "And I'm at home.",
+    "audio": -4.503791849360357,
+    "silence": -20.66368393654138
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I am at home.",
+    "audio": -0.41122931697113196,
+    "silence": -17.198554335462507
+   },
+   {
+    "text": "I am at home",
+    "audio": -0.24942149147127318,
+    "silence": -16.2831576609018
+   },
+   {
+    "text": "I am at home!",
+    "audio": -2.707469163387215,
+    "silence": -20.640662524489812
+   },
+   {
+    "text": "I am at home...",
+    "audio": -3.940083729202113,
+    "silence": -21.757014483071845
+   },
+   {
+    "text": "I AM AT HOME",
+    "audio": -3.13972547934385,
+    "silence": -24.059128869097588
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I am at home.",
+    "audio": -0.4528154573096647,
+    "silence": -17.198554335462507
+   },
+   {
+    "text": "I am at home",
+    "audio": -0.2577344108788538,
+    "silence": -16.2831576609018
+   },
+   {
+    "text": "I am at home!",
+    "audio": -2.426852648397339,
+    "silence": -20.640662524489812
+   },
+   {
+    "text": "i am at home",
+    "audio": -2.7430442725045463,
+    "silence": -19.397976280606777
+   },
+   {
+    "text": "I am at home...",
+    "audio": -4.059520209459791,
+    "silence": -21.757014483071845
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I'm at home.",
+    "audio": -0.3990450579302749,
+    "silence": -15.822172698718507
+   },
+   {
+    "text": "I am at home.",
+    "audio": -2.3123342613092723,
+    "silence": -17.198554335462507
+   },
+   {
+    "text": "I'm at home",
+    "audio": -0.3111621414467898,
+    "silence": -14.723896464169774
+   },
+   {
+    "text": "I'm at home.\"",
+    "audio": -3.859393149863571,
+    "silence": -23.374391106891007
+   },
+   {
+    "text": "I'm at home!",
+    "audio": -3.9333296115264527,
+    "silence": -19.246538776422145
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I'm at home.",
+    "audio": -0.3665244327143858,
+    "silence": -15.822172698718507
+   },
+   {
+    "text": "I am at home.",
+    "audio": -2.523817513122131,
+    "silence": -17.198554335462507
+   },
+   {
+    "text": "I'm at home!",
+    "audio": -3.624996857582114,
+    "silence": -19.246538776422145
+   },
+   {
+    "text": "I'm at home",
+    "audio": -0.2675956303891064,
+    "silence": -14.723896464169774
+   },
+   {
+    "text": "I'm at home.\"",
+    "audio": -3.990839684423657,
+    "silence": -23.374391106891007
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I'll catch the film.",
+    "audio": -5.667663080090705,
+    "silence": -24.30013964419942
+   },
+   {
+    "text": "I got to the film.",
+    "audio": -5.689440020465203,
+    "silence": -25.48074340602794
+   },
+   {
+    "text": "I've had cheddar film.",
+    "audio": -6.098513281473614,
+    "silence": -39.677532081571755
+   },
+   {
+    "text": "I got cheddar film.",
+    "audio": -5.134000631743717,
+    "silence": -38.02077056290607
+   },
+   {
+    "text": "I'll catch the film!",
+    "audio": -7.655448462790268,
+    "silence": -27.724409233520543
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I bet she da film.",
+    "audio": -6.7050136563041365,
+    "silence": -41.282549335938086
+   },
+   {
+    "text": "I've a cheddar film.",
+    "audio": -6.812921996229543,
+    "silence": -38.88942137079393
+   },
+   {
+    "text": "I've a cheddar feeling.",
+    "audio": -7.021049447890268,
+    "silence": -35.88928658512084
+   },
+   {
+    "text": "I've had cheddar film.",
+    "audio": -7.523631612362201,
+    "silence": -39.677532081571755
+   },
+   {
+    "text": "I got cheddar film.",
+    "audio": -6.300849329321733,
+    "silence": -38.02077056290607
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "watch the film.",
+    "audio": -2.268097135744353,
+    "silence": -19.675593742772246
+   },
+   {
+    "text": "and watch the film.",
+    "audio": -4.179036832290159,
+    "silence": -22.17799868949055
+   },
+   {
+    "text": "watch the film",
+    "audio": -2.0391212973943684,
+    "silence": -18.400377807551934
+   },
+   {
+    "text": "Watched the film.",
+    "audio": -4.415089854840284,
+    "silence": -23.117903211545016
+   },
+   {
+    "text": "Watch the film.",
+    "audio": -4.166536098855588,
+    "silence": -18.39016966890837
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "watch the film.",
+    "audio": -2.4858429653424086,
+    "silence": -19.675593742772246
+   },
+   {
+    "text": "watching the film.",
+    "audio": -3.5750560823765314,
+    "silence": -19.682302053402125
+   },
+   {
+    "text": "Watched the film",
+    "audio": -2.976582815903992,
+    "silence": -21.376794547091436
+   },
+   {
+    "text": "watch the film",
+    "audio": -2.300629074797438,
+    "silence": -18.400377807551934
+   },
+   {
+    "text": "watch a film.",
+    "audio": -3.911187264011633,
+    "silence": -22.28868407311965
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I watch a film.",
+    "audio": -0.8607685484861192,
+    "silence": -23.17551928828709
+   },
+   {
+    "text": "I watch a film",
+    "audio": -0.6848897914180612,
+    "silence": -20.717841631569314
+   },
+   {
+    "text": "i watch a film",
+    "audio": -2.179087255800084,
+    "silence": -23.112375809453674
+   },
+   {
+    "text": "I Watch A Film",
+    "audio": -2.077461225672055,
+    "silence": -26.151756778790954
+   },
+   {
+    "text": "I watched a film.",
+    "audio": -3.003596599258837,
+    "silence": -23.540704775765953
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I watched a film",
+    "audio": -1.174513320932574,
+    "silence": -20.299630855535746
+   },
+   {
+    "text": "I watched a film.",
+    "audio": -1.5513056678524872,
+    "silence": -23.540704775765953
+   },
+   {
+    "text": "I watch a film",
+    "audio": -1.5847251431269311,
+    "silence": -20.717841631569314
+   },
+   {
+    "text": "I watch a film.",
+    "audio": -1.931624430106182,
+    "silence": -23.17551928828709
+   },
+   {
+    "text": "i watched a film",
+    "audio": -2.7892423097180807,
+    "silence": -23.692044760054927
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I watched a film.",
+    "audio": -0.5113133033563231,
+    "silence": -23.540704775765953
+   },
+   {
+    "text": "I watched a film",
+    "audio": -0.31252924130560883,
+    "silence": -20.299630855535746
+   },
+   {
+    "text": "I watched the film.",
+    "audio": -2.5272283261425357,
+    "silence": -21.816014946496235
+   },
+   {
+    "text": "I watch the film.",
+    "audio": -3.053333838444765,
+    "silence": -21.794310607502403
+   },
+   {
+    "text": "I watched a film...",
+    "audio": -3.262059014125185,
+    "silence": -26.469552058139374
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I watched a film.",
+    "audio": -0.7674848489515965,
+    "silence": -23.540704775765953
+   },
+   {
+    "text": "I watched a film",
+    "audio": -0.4744300707098518,
+    "silence": -20.299630855535746
+   },
+   {
+    "text": "I watched the film.",
+    "audio": -2.0928712177860453,
+    "silence": -21.816014946496235
+   },
+   {
+    "text": "I watched a film...",
+    "audio": -2.8090134943535903,
+    "silence": -26.469552058139374
+   },
+   {
+    "text": "I watch the film.",
+    "audio": -2.855593518654056,
+    "silence": -21.794310607502403
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was a film.",
+    "audio": -3.0207926219008403,
+    "silence": -25.277173475948356
+   },
+   {
+    "text": "I watch a film.",
+    "audio": -3.482630050880666,
+    "silence": -23.17551928828709
+   },
+   {
+    "text": "I was a film",
+    "audio": -2.8272280554516485,
+    "silence": -21.06473438225262
+   },
+   {
+    "text": "I watch a film",
+    "audio": -3.3191870609951284,
+    "silence": -20.717841631569314
+   },
+   {
+    "text": "I would have filmed.",
+    "audio": -4.499678060370776,
+    "silence": -27.9853556835292
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I want a film.",
+    "audio": -3.3595874522964078,
+    "silence": -23.179870813190135
+   },
+   {
+    "text": "I watch a film.",
+    "audio": -3.325649381523779,
+    "silence": -23.17551928828709
+   },
+   {
+    "text": "I wrote a film.",
+    "audio": -3.426545087169276,
+    "silence": -23.97301947172913
+   },
+   {
+    "text": "I want a film",
+    "audio": -2.89124345964854,
+    "silence": -20.86792909586347
+   },
+   {
+    "text": "I want a film!",
+    "audio": -4.219074989180886,
+    "silence": -26.84004615292601
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "watch a film.",
+    "audio": -1.4508093363531358,
+    "silence": -22.28868407311965
+   },
+   {
+    "text": "watch a film",
+    "audio": -1.205023053035655,
+    "silence": -20.665024968219495
+   },
+   {
+    "text": "Watch a film.",
+    "audio": -2.394734617949351,
+    "silence": -21.640121929395427
+   },
+   {
+    "text": "and watch a film",
+    "audio": -1.5978810804295047,
+    "silence": -23.173811225221467
+   },
+   {
+    "text": "Watch a film",
+    "audio": -2.0617878064364192,
+    "silence": -19.450987880961357
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "Watch a film.",
+    "audio": -2.0853986585614823,
+    "silence": -21.640121929395427
+   },
+   {
+    "text": "watch a film.",
+    "audio": -2.024292433290517,
+    "silence": -22.28868407311965
+   },
+   {
+    "text": "watch a film",
+    "audio": -1.7963899320490762,
+    "silence": -20.665024968219495
+   },
+   {
+    "text": "Watch a film",
+    "audio": -1.819718795381571,
+    "silence": -19.450987880961357
+   },
+   {
+    "text": "and watch a film",
+    "audio": -2.1588560730438515,
+    "silence": -23.173811225221467
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I watch a film.",
+    "audio": -1.4146306001838036,
+    "silence": -23.17551928828709
+   },
+   {
+    "text": "I watch a film",
+    "audio": -1.1926686979832972,
+    "silence": -20.717841631569314
+   },
+   {
+    "text": "i watch a film",
+    "audio": -2.215691402303107,
+    "silence": -23.112375809453674
+   },
+   {
+    "text": "I want a film.",
+    "audio": -3.279523610807033,
+    "silence": -23.179870813190135
+   },
+   {
+    "text": "i watch a film.",
+    "audio": -2.8355117024688505,
+    "silence": -26.393642285828157
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I watch a film",
+    "audio": -3.1170045900816015,
+    "silence": -20.717841631569314
+   },
+   {
+    "text": "Highwater film",
+    "audio": -2.285212658378435,
+    "silence": -29.538025377026447
+   },
+   {
+    "text": "High Water Film",
+    "audio": -2.7760102533963575,
+    "silence": -29.320263977424332
+   },
+   {
+    "text": "Highwater film.",
+    "audio": -2.574959818148104,
+    "silence": -31.96111534970095
+   },
+   {
+    "text": "Highwater Film",
+    "audio": -3.0034953421413393,
+    "silence": -28.14836213563363
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I watch a film.",
+    "audio": -0.5299832488085862,
+    "silence": -23.17551928828709
+   },
+   {
+    "text": "I watch a film",
+    "audio": -0.3352131563363876,
+    "silence": -20.717841631569314
+   },
+   {
+    "text": "I watch a film!",
+    "audio": -3.252010046608618,
+    "silence": -28.148313817507056
+   },
+   {
+    "text": "I watched a film.",
+    "audio": -3.3609455302952873,
+    "silence": -23.540704775765953
+   },
+   {
+    "text": "I watch a film...",
+    "audio": -3.4145734223028437,
+    "silence": -26.608517000255787
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I watch a film.",
+    "audio": -0.5036187957044437,
+    "silence": -23.17551928828709
+   },
+   {
+    "text": "I watch a film",
+    "audio": -0.3259523340832373,
+    "silence": -20.717841631569314
+   },
+   {
+    "text": "I watch a film!",
+    "audio": -3.2555795248449404,
+    "silence": -28.148313817507056
+   },
+   {
+    "text": "I watch a film...",
+    "audio": -3.311085293103424,
+    "silence": -26.608517000255787
+   },
+   {
+    "text": "I watched a film.",
+    "audio": -3.5172141021481007,
+    "silence": -23.540704775765953
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "and put the money at home.",
+    "audio": -5.926563934233818,
+    "silence": -30.60692403298952
+   },
+   {
+    "text": "and put the money in the phone.",
+    "audio": -7.062716160064071,
+    "silence": -32.37195678288117
+   },
+   {
+    "text": "and put the money on the phone.",
+    "audio": -7.2137610630946,
+    "silence": -31.209426008202257
+   },
+   {
+    "text": "and put the money at the phone.",
+    "audio": -7.378189267733744,
+    "silence": -35.7814321647663
+   },
+   {
+    "text": "and put the money back on.",
+    "audio": -7.292043325088563,
+    "silence": -27.8420181564258
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "equal to two negative points.",
+    "audio": -6.942339383769658,
+    "silence": -27.124698301596144
+   },
+   {
+    "text": "and look at what we need at home",
+    "audio": -9.164456477235058,
+    "silence": -34.113057936839546
+   },
+   {
+    "text": "and look at the video.",
+    "audio": -8.891824864600565,
+    "silence": -21.647574641455087
+   },
+   {
+    "text": "and look at the way that one",
+    "audio": -10.944950350503468,
+    "silence": -29.56696417352185
+   },
+   {
+    "text": "equal to two negative points",
+    "audio": -6.878220645523289,
+    "silence": -26.3207208284874
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "and go get dinner at home.",
+    "audio": -6.063189923739527,
+    "silence": -34.02924647057975
+   },
+   {
+    "text": "I go get dinner at home.",
+    "audio": -6.172344704235191,
+    "silence": -32.80073967909801
+   },
+   {
+    "text": "and cook it in a red home.",
+    "audio": -7.86224112190938,
+    "silence": -41.82909259800992
+   },
+   {
+    "text": "and cook it in a rat home.",
+    "audio": -8.62039591145247,
+    "silence": -42.8428751582137
+   },
+   {
+    "text": "and cook it in a red hole.",
+    "audio": -9.123105941626372,
+    "silence": -40.167639231613656
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "and cook it in a raccoon.",
+    "audio": -8.775293709770438,
+    "silence": -37.80783813961559
+   },
+   {
+    "text": "and cook it in a red cone.",
+    "audio": -8.879988439906775,
+    "silence": -42.02971360477833
+   },
+   {
+    "text": "and cook it in a rad cone.",
+    "audio": -10.07288040673697,
+    "silence": -46.13192935454171
+   },
+   {
+    "text": "and cook it in a raccoon",
+    "audio": -8.704448723525147,
+    "silence": -34.571052887923265
+   },
+   {
+    "text": "you",
+    "audio": -3.0776110458930988,
+    "silence": -2.33814948328433
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I cooked dinner at home.",
+    "audio": -0.4264817823052849,
+    "silence": -30.15233629203249
+   },
+   {
+    "text": "I cooked dinner at home",
+    "audio": -0.2977476987911879,
+    "silence": -29.029238626570002
+   },
+   {
+    "text": "I cook dinner at home.",
+    "audio": -3.0266508044726548,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "I cooked dinner at home!",
+    "audio": -3.3735128117734057,
+    "silence": -34.24707529526081
+   },
+   {
+    "text": "I cook dinner at home",
+    "audio": -2.9113712982550446,
+    "silence": -26.877144100967353
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I cooked dinner at home.",
+    "audio": -0.7924441799171276,
+    "silence": -30.15233629203249
+   },
+   {
+    "text": "I cook dinner at home.",
+    "audio": -1.346580863857667,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "I cooked dinner at home",
+    "audio": -0.6801201434374528,
+    "silence": -29.029238626570002
+   },
+   {
+    "text": "I cook dinner at home",
+    "audio": -1.259996945030356,
+    "silence": -26.877144100967353
+   },
+   {
+    "text": "I cooked dinner at home!",
+    "audio": -3.8662871901738955,
+    "silence": -34.24707529526081
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I cooked dinner at home.",
+    "audio": -0.7412496471180042,
+    "silence": -30.15233629203249
+   },
+   {
+    "text": "I cook dinner at home.",
+    "audio": -1.1721021136395178,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "I cooked dinner at home",
+    "audio": -0.6119979612298386,
+    "silence": -29.029238626570002
+   },
+   {
+    "text": "I cook dinner at home",
+    "audio": -1.0691723387189074,
+    "silence": -26.877144100967353
+   },
+   {
+    "text": "I cooked dinner at home!",
+    "audio": -3.2802473828534104,
+    "silence": -34.24707529526081
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I cooked dinner at home.",
+    "audio": -0.384396669659338,
+    "silence": -30.15233629203249
+   },
+   {
+    "text": "I cooked dinner at home",
+    "audio": -0.28162207313424265,
+    "silence": -29.029238626570002
+   },
+   {
+    "text": "I cook dinner at home.",
+    "audio": -1.941998683344326,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "I cooked dinner at home!",
+    "audio": -3.1196490996537207,
+    "silence": -34.24707529526081
+   },
+   {
+    "text": "I cook dinner at home",
+    "audio": -1.8506909992617584,
+    "silence": -26.877144100967353
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "You could win it at 5.",
+    "audio": -6.39654997813522,
+    "silence": -30.43354670810695
+   },
+   {
+    "text": "and click the red button.",
+    "audio": -5.679705949695694,
+    "silence": -23.43834666819359
+   },
+   {
+    "text": "You could win that one.",
+    "audio": -5.731977947724412,
+    "silence": -24.264986850609354
+   },
+   {
+    "text": "and click the red thumb.",
+    "audio": -5.839161548706068,
+    "silence": -30.846426972334143
+   },
+   {
+    "text": "you could win that one.",
+    "audio": -6.213716621465269,
+    "silence": -25.155336215201842
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "you could win it at home.",
+    "audio": -6.29150703568001,
+    "silence": -27.664369453830783
+   },
+   {
+    "text": "You could win that one.",
+    "audio": -5.624659261919654,
+    "silence": -24.264986850609354
+   },
+   {
+    "text": "you could win that one.",
+    "audio": -5.461664532589967,
+    "silence": -25.155336215201842
+   },
+   {
+    "text": "you could win it at once.",
+    "audio": -6.582143615655763,
+    "silence": -28.658029147961418
+   },
+   {
+    "text": "you could win it at 5.",
+    "audio": -7.018007313567131,
+    "silence": -32.03345892657427
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "and cook dinner at home.",
+    "audio": -3.4541618677511363,
+    "silence": -29.83569316609164
+   },
+   {
+    "text": "I cook dinner at home.",
+    "audio": -5.120261009582951,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "and cook them at home.",
+    "audio": -5.733248554846909,
+    "silence": -27.70036732104959
+   },
+   {
+    "text": "and cook dinner at home",
+    "audio": -3.3887048544534952,
+    "silence": -29.12187596107151
+   },
+   {
+    "text": "and cook dinner at home!",
+    "audio": -6.990424394175849,
+    "silence": -34.13059696131855
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "Good dinner at home.",
+    "audio": -4.717977981902002,
+    "silence": -28.839336043015933
+   },
+   {
+    "text": "good dinner at home.",
+    "audio": -4.325563633088685,
+    "silence": -27.994404883384647
+   },
+   {
+    "text": "Good dinner at home!",
+    "audio": -6.334244249466306,
+    "silence": -31.427608068783343
+   },
+   {
+    "text": "good dinner at home",
+    "audio": -4.14387185135634,
+    "silence": -27.409378095081365
+   },
+   {
+    "text": "good dinner at home!",
+    "audio": -6.749956323268217,
+    "silence": -31.265879704171326
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I cook dinner at home.",
+    "audio": -0.7333747066140212,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "I cooked dinner at home.",
+    "audio": -1.522560203853917,
+    "silence": -30.15233629203249
+   },
+   {
+    "text": "I cook dinner at home",
+    "audio": -0.6307979953199688,
+    "silence": -26.877144100967353
+   },
+   {
+    "text": "I cooked dinner at home",
+    "audio": -1.413369093739192,
+    "silence": -29.029238626570002
+   },
+   {
+    "text": "i cook dinner at home",
+    "audio": -3.034887321703314,
+    "silence": -31.020968244816885
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I cook dinner at home.",
+    "audio": -0.7018071679949508,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "I cook dinner at home",
+    "audio": -0.6092910364743755,
+    "silence": -26.877144100967353
+   },
+   {
+    "text": "I cooked dinner at home.",
+    "audio": -1.705013537824991,
+    "silence": -30.15233629203249
+   },
+   {
+    "text": "I cooked dinner at home",
+    "audio": -1.6052608742470313,
+    "silence": -29.029238626570002
+   },
+   {
+    "text": "i cook dinner at home",
+    "audio": -2.604556135391509,
+    "silence": -31.020968244816885
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I cooked dinner at home.",
+    "audio": -0.5929517384943804,
+    "silence": -30.15233629203249
+   },
+   {
+    "text": "I cook dinner at home.",
+    "audio": -1.3899651046339312,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "I cooked dinner at home",
+    "audio": -0.4765042287184127,
+    "silence": -29.029238626570002
+   },
+   {
+    "text": "I cooked dinner at home!",
+    "audio": -3.264864862445585,
+    "silence": -34.24707529526081
+   },
+   {
+    "text": "I cook dinner at home",
+    "audio": -1.2866134715885753,
+    "silence": -26.877144100967353
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I cooked dinner at home.",
+    "audio": -0.5588837720741892,
+    "silence": -30.15233629203249
+   },
+   {
+    "text": "I cook dinner at home.",
+    "audio": -1.5997360549621078,
+    "silence": -27.95112962926183
+   },
+   {
+    "text": "I cooked dinner at home",
+    "audio": -0.4461112770506521,
+    "silence": -29.029238626570002
+   },
+   {
+    "text": "I cooked dinner at home!",
+    "audio": -3.1999607885474,
+    "silence": -34.24707529526081
+   },
+   {
+    "text": "I cook dinner at home",
+    "audio": -1.4725815341174913,
+    "silence": -26.877144100967353
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was watching TV.",
+    "audio": -1.115324517905194,
+    "silence": -21.125966706159794
+   },
+   {
+    "text": "I was watching TV",
+    "audio": -0.9184738370924419,
+    "silence": -18.776716702334188
+   },
+   {
+    "text": "I was watching the movie.",
+    "audio": -2.811300786303838,
+    "silence": -21.91195615716229
+   },
+   {
+    "text": "I was watching the video.",
+    "audio": -3.1213725979820985,
+    "silence": -21.806442229405082
+   },
+   {
+    "text": "I was watching TV!",
+    "audio": -3.274548018515151,
+    "silence": -24.965510001564475
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I was watching the video.",
+    "audio": -1.8725226950725193,
+    "silence": -21.806442229405082
+   },
+   {
+    "text": "I was watching the video",
+    "audio": -1.6263022898261268,
+    "silence": -19.56501205685893
+   },
+   {
+    "text": "I was watching the uv",
+    "audio": -2.6009336724604584,
+    "silence": -28.081112783222554
+   },
+   {
+    "text": "I was watching the UV.",
+    "audio": -2.5844523884739856,
+    "silence": -31.76825612202996
+   },
+   {
+    "text": "I was watching the UV",
+    "audio": -2.334894736149133,
+    "silence": -27.75053598335655
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was watching TV.",
+    "audio": -1.592157093210068,
+    "silence": -21.125966706159794
+   },
+   {
+    "text": "I was watching TV",
+    "audio": -1.4734002844448089,
+    "silence": -18.776716702334188
+   },
+   {
+    "text": "I was watching tv.",
+    "audio": -4.2557008607199425,
+    "silence": -25.263789544488688
+   },
+   {
+    "text": "I was watching TV!",
+    "audio": -4.468856537183773,
+    "silence": -24.965510001564475
+   },
+   {
+    "text": "I Was Watching TV.",
+    "audio": -4.550718056582468,
+    "silence": -30.29564516518737
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I was watching TV.",
+    "audio": -2.86068433299702,
+    "silence": -21.125966706159794
+   },
+   {
+    "text": "I was watching TV",
+    "audio": -2.76430115905059,
+    "silence": -18.776716702334188
+   },
+   {
+    "text": "I just watching TV.",
+    "audio": -5.448488062631694,
+    "silence": -27.035307100951382
+   },
+   {
+    "text": "I was watching TV!",
+    "audio": -6.160628300015502,
+    "silence": -24.965510001564475
+   },
+   {
+    "text": "I go swatching TV",
+    "audio": -5.903737615273759,
+    "silence": -36.671185860593155
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was watching TV.",
+    "audio": -0.5405938796396819,
+    "silence": -21.125966706159794
+   },
+   {
+    "text": "I was watching TV",
+    "audio": -0.35347984950209876,
+    "silence": -18.776716702334188
+   },
+   {
+    "text": "i was watching tv",
+    "audio": -2.330028594285221,
+    "silence": -23.88278144999314
+   },
+   {
+    "text": "I was watching tv.",
+    "audio": -3.1886746060275546,
+    "silence": -25.263789544488688
+   },
+   {
+    "text": "i was watching TV",
+    "audio": -2.797265996269821,
+    "silence": -23.453876993635582
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I was watching TV.",
+    "audio": -0.467456465044316,
+    "silence": -21.125966706159794
+   },
+   {
+    "text": "I was watching TV",
+    "audio": -0.25091250879969074,
+    "silence": -18.776716702334188
+   },
+   {
+    "text": "I was watching tv.",
+    "audio": -2.9678878500525263,
+    "silence": -25.263789544488688
+   },
+   {
+    "text": "I was watching TV!",
+    "audio": -3.3474689703524194,
+    "silence": -24.965510001564475
+   },
+   {
+    "text": "I was watching tv",
+    "audio": -2.7517517112543093,
+    "silence": -22.90515839700161
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I was watching TV.",
+    "audio": -0.35517092087100477,
+    "silence": -21.125966706159794
+   },
+   {
+    "text": "I was watching TV",
+    "audio": -0.18628438537477662,
+    "silence": -18.776716702334188
+   },
+   {
+    "text": "I was watching tv.",
+    "audio": -2.9818518303445756,
+    "silence": -25.263789544488688
+   },
+   {
+    "text": "I was watching TV...",
+    "audio": -3.424508734639847,
+    "silence": -24.5596539127755
+   },
+   {
+    "text": "I was watching TV!",
+    "audio": -3.6636578988608175,
+    "silence": -24.965510001564475
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I was watching TV.",
+    "audio": -0.5108257610240391,
+    "silence": -21.125966706159794
+   },
+   {
+    "text": "I was watching TV",
+    "audio": -0.2549338534751632,
+    "silence": -18.776716702334188
+   },
+   {
+    "text": "I was watching tv.",
+    "audio": -2.930438914066679,
+    "silence": -25.263789544488688
+   },
+   {
+    "text": "I was watching TV...",
+    "audio": -3.1719242331797908,
+    "silence": -24.5596539127755
+   },
+   {
+    "text": "I was watching TV!",
+    "audio": -3.2641579288553166,
+    "silence": -24.965510001564475
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I'm watching the movie.",
+    "audio": -4.062791721256106,
+    "silence": -20.528725867989394
+   },
+   {
+    "text": "I was in the movie.",
+    "audio": -4.1600731582730495,
+    "silence": -22.862128656314507
+   },
+   {
+    "text": "I'm watching TV.",
+    "audio": -4.257288105647624,
+    "silence": -20.724975138160065
+   },
+   {
+    "text": "I watch interview.",
+    "audio": -3.720643112732578,
+    "silence": -26.886026274274755
+   },
+   {
+    "text": "I was in the movie",
+    "audio": -4.057185532953005,
+    "silence": -20.455645807778268
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I'm watching the movie.",
+    "audio": -3.9587500552262407,
+    "silence": -20.528725867989394
+   },
+   {
+    "text": "I was in the UB.",
+    "audio": -4.960580284760386,
+    "silence": -29.20328438956188
+   },
+   {
+    "text": "I'm watching the video.",
+    "audio": -4.6661408672179405,
+    "silence": -19.32122891641827
+   },
+   {
+    "text": "I'm watching TV.",
+    "audio": -4.119248755273849,
+    "silence": -20.724975138160065
+   },
+   {
+    "text": "I was in the UB",
+    "audio": -4.8416416762034995,
+    "silence": -26.162196980531053
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "and watching TV.",
+    "audio": -2.4912443893341454,
+    "silence": -22.396645706204783
+   },
+   {
+    "text": "watching TV.",
+    "audio": -2.6747793094671817,
+    "silence": -20.822580033536955
+   },
+   {
+    "text": "and watching TV",
+    "audio": -2.3663901215998617,
+    "silence": -21.51295628738859
+   },
+   {
+    "text": "and watching TV!",
+    "audio": -5.010123293668987,
+    "silence": -25.89967262775827
+   },
+   {
+    "text": "watching TV",
+    "audio": -2.4243011219571606,
+    "silence": -20.22231191786002
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "and watching TV.",
+    "audio": -2.438197519076126,
+    "silence": -22.396645706204783
+   },
+   {
+    "text": "Iwachi TV.",
+    "audio": -4.920500841237032,
+    "silence": -31.07909525308479
+   },
+   {
+    "text": "Iwachin TV",
+    "audio": -4.239733058680831,
+    "silence": -34.03609383106529
+   },
+   {
+    "text": "IwachinTV",
+    "audio": -4.6133235533786445,
+    "silence": -34.98890371094373
+   },
+   {
+    "text": "watching TV.",
+    "audio": -3.362371663045162,
+    "silence": -20.822580033536955
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I watching TV.",
+    "audio": -1.5944712485794483,
+    "silence": -23.91363998995943
+   },
+   {
+    "text": "I watching TV",
+    "audio": -1.3972915431192885,
+    "silence": -22.686448378557735
+   },
+   {
+    "text": "I'm watching TV",
+    "audio": -2.7394707763646977,
+    "silence": -19.51356963766813
+   },
+   {
+    "text": "Hi watching TV.",
+    "audio": -3.280787792792679,
+    "silence": -25.535277958601675
+   },
+   {
+    "text": "i watching TV",
+    "audio": -3.206850089104628,
+    "silence": -25.747479843003937
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "Hi watching TV.",
+    "audio": -1.9711929238588355,
+    "silence": -25.535277958601675
+   },
+   {
+    "text": "I watching TV.",
+    "audio": -1.8467775802102897,
+    "silence": -23.91363998995943
+   },
+   {
+    "text": "I watching TV",
+    "audio": -1.7099448457110435,
+    "silence": -22.686448378557735
+   },
+   {
+    "text": "Hi watching TV",
+    "audio": -1.7905605657095955,
+    "silence": -24.31129523034289
+   },
+   {
+    "text": "I'm watching TV",
+    "audio": -2.773164599986336,
+    "silence": -19.51356963766813
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "I'm watching TV",
+    "audio": -0.6800482784038501,
+    "silence": -19.51356963766813
+   },
+   {
+    "text": "I watching TV.",
+    "audio": -2.1001178961185123,
+    "silence": -23.91363998995943
+   },
+   {
+    "text": "I watching TV",
+    "audio": -1.950302734586263,
+    "silence": -22.686448378557735
+   },
+   {
+    "text": "by watching TV.",
+    "audio": -4.2846635523308265,
+    "silence": -23.126280461773593
+   },
+   {
+    "text": "i watching TV",
+    "audio": -3.9933874392955016,
+    "silence": -25.747479843003937
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "I'm watching TV.",
+    "audio": -0.761229061604452,
+    "silence": -20.724975138160065
+   },
+   {
+    "text": "I'm watching TV",
+    "audio": -0.5654291843374076,
+    "silence": -19.51356963766813
+   },
+   {
+    "text": "I'm watching TV!",
+    "audio": -3.1082425135458305,
+    "silence": -23.912608561799633
+   },
+   {
+    "text": "I'm watching tv.",
+    "audio": -3.7085459412552058,
+    "silence": -24.98065914384138
+   },
+   {
+    "text": "I am watching TV.",
+    "audio": -4.149546882628369,
+    "silence": -22.705042909561644
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "My friend was cooking.",
+    "audio": -0.7242717865413125,
+    "silence": -27.34428916315893
+   },
+   {
+    "text": "my friend was cooking.",
+    "audio": -1.6109129019294135,
+    "silence": -28.852862512962574
+   },
+   {
+    "text": "My friend was cooking",
+    "audio": -0.4654967530693045,
+    "silence": -24.869338352622336
+   },
+   {
+    "text": "my friend was cooking",
+    "audio": -1.3061167263921087,
+    "silence": -26.246216236335485
+   },
+   {
+    "text": "My friend was cooking!",
+    "audio": -2.60088158252358,
+    "silence": -30.74040800164797
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "My friend was Putin.",
+    "audio": -2.133711415478651,
+    "silence": -29.785623550907587
+   },
+   {
+    "text": "My friend was put in",
+    "audio": -1.8366116663611316,
+    "silence": -24.393914872519993
+   },
+   {
+    "text": "My friend was cooking.",
+    "audio": -2.557347249343291,
+    "silence": -27.34428916315893
+   },
+   {
+    "text": "My friend was pudding.",
+    "audio": -3.4325929419721644,
+    "silence": -28.58601249902008
+   },
+   {
+    "text": "My friend was Putin",
+    "audio": -1.9422891192858158,
+    "silence": -28.50584908254656
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "My friend was cooking.",
+    "audio": -0.7648099895972147,
+    "silence": -27.34428916315893
+   },
+   {
+    "text": "my friend was cooking.",
+    "audio": -1.563239207255107,
+    "silence": -28.852862512962574
+   },
+   {
+    "text": "My friend was cooking",
+    "audio": -0.5191599641688801,
+    "silence": -24.869338352622336
+   },
+   {
+    "text": "my friend was cooking",
+    "audio": -1.314085852358851,
+    "silence": -26.246216236335485
+   },
+   {
+    "text": "My friend was cooking!",
+    "audio": -2.7765020075253046,
+    "silence": -30.74040800164797
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "my friend was coaching.",
+    "audio": -3.2505385202079258,
+    "silence": -31.101488068487402
+   },
+   {
+    "text": "My friend was coaching.",
+    "audio": -3.296205610690389,
+    "silence": -30.456986710289872
+   },
+   {
+    "text": "My friend was cooking.",
+    "audio": -3.3847820566025995,
+    "silence": -27.34428916315893
+   },
+   {
+    "text": "my friend was cooking.",
+    "audio": -3.3748994447642118,
+    "silence": -28.852862512962574
+   },
+   {
+    "text": "my friend was cooking",
+    "audio": -3.233198705639596,
+    "silence": -26.246216236335485
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "My friend was cooking.",
+    "audio": -0.6804181154797557,
+    "silence": -27.34428916315893
+   },
+   {
+    "text": "My friend was cooking",
+    "audio": -0.4124361107936819,
+    "silence": -24.869338352622336
+   },
+   {
+    "text": "my friend was cooking",
+    "audio": -1.3741682446223653,
+    "silence": -26.246216236335485
+   },
+   {
+    "text": "my friend was cooking.",
+    "audio": -1.7662843259576833,
+    "silence": -28.852862512962574
+   },
+   {
+    "text": "My friend was cooking!",
+    "audio": -2.4893628785558306,
+    "silence": -30.74040800164797
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "My friend was cooking.",
+    "audio": -0.5605985888304993,
+    "silence": -27.34428916315893
+   },
+   {
+    "text": "My friend was cooking",
+    "audio": -0.3760711602230455,
+    "silence": -24.869338352622336
+   },
+   {
+    "text": "my friend was cooking",
+    "audio": -1.520096096157069,
+    "silence": -26.246216236335485
+   },
+   {
+    "text": "my friend was cooking.",
+    "audio": -1.813532794166821,
+    "silence": -28.852862512962574
+   },
+   {
+    "text": "My friend was cooking!",
+    "audio": -2.939091003639419,
+    "silence": -30.74040800164797
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "My friend was cooking.",
+    "audio": -0.30563000287625636,
+    "silence": -27.34428916315893
+   },
+   {
+    "text": "My friend was cooking",
+    "audio": -0.16802966619557216,
+    "silence": -24.869338352622336
+   },
+   {
+    "text": "my friend was cooking.",
+    "audio": -2.412462862040343,
+    "silence": -28.852862512962574
+   },
+   {
+    "text": "My friend was cooking!",
+    "audio": -3.1643527068408397,
+    "silence": -30.74040800164797
+   },
+   {
+    "text": "my friend was cooking",
+    "audio": -2.1883672098634346,
+    "silence": -26.246216236335485
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "My friend was cooking.",
+    "audio": -0.41840701726377416,
+    "silence": -27.34428916315893
+   },
+   {
+    "text": "My friend was cooking",
+    "audio": -0.26370586620391984,
+    "silence": -24.869338352622336
+   },
+   {
+    "text": "my friend was cooking.",
+    "audio": -1.9495624640399771,
+    "silence": -28.852862512962574
+   },
+   {
+    "text": "my friend was cooking",
+    "audio": -1.711957293845947,
+    "silence": -26.246216236335485
+   },
+   {
+    "text": "My friend was cooking!",
+    "audio": -2.8701434356621065,
+    "silence": -30.74040800164797
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "my friend cooking.",
+    "audio": -1.7981652343160508,
+    "silence": -26.122397165167406
+   },
+   {
+    "text": "My friend cooking.",
+    "audio": -1.8967565628108611,
+    "silence": -27.394827761244485
+   },
+   {
+    "text": "my friend cooking",
+    "audio": -1.538446114007542,
+    "silence": -24.594994515008942
+   },
+   {
+    "text": "My friend cooking",
+    "audio": -1.5946362389378101,
+    "silence": -25.04102911856082
+   },
+   {
+    "text": "My Friend Cooking.",
+    "audio": -3.265532990878094,
+    "silence": -29.16927470993273
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "my friend cooking",
+    "audio": -0.9752708014072964,
+    "silence": -24.594994515008942
+   },
+   {
+    "text": "my friend cooking.",
+    "audio": -1.291936502545219,
+    "silence": -26.122397165167406
+   },
+   {
+    "text": "My friend cooking.",
+    "audio": -1.9211135990901076,
+    "silence": -27.394827761244485
+   },
+   {
+    "text": "My friend cooking",
+    "audio": -1.4905255803622888,
+    "silence": -25.04102911856082
+   },
+   {
+    "text": "My friend cooking!",
+    "audio": -3.065305313019008,
+    "silence": -29.835590787820955
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "my friend cooking.",
+    "audio": -1.0644255827288178,
+    "silence": -26.122397165167406
+   },
+   {
+    "text": "My friend cooking.",
+    "audio": -2.0016121509412894,
+    "silence": -27.394827761244485
+   },
+   {
+    "text": "my friend cooking",
+    "audio": -0.8820301134438809,
+    "silence": -24.594994515008942
+   },
+   {
+    "text": "My friend cooking",
+    "audio": -1.690032545908268,
+    "silence": -25.04102911856082
+   },
+   {
+    "text": "my friend cooking!",
+    "audio": -3.261353574513499,
+    "silence": -29.491161084911145
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "my friend cooking.",
+    "audio": -1.300005777462498,
+    "silence": -26.122397165167406
+   },
+   {
+    "text": "my friend cooking",
+    "audio": -1.1193222921302377,
+    "silence": -24.594994515008942
+   },
+   {
+    "text": "My friend cooking.",
+    "audio": -2.466108122456031,
+    "silence": -27.394827761244485
+   },
+   {
+    "text": "my friend cooking!",
+    "audio": -3.474779971455888,
+    "silence": -29.491161084911145
+   },
+   {
+    "text": "My friend cooking",
+    "audio": -2.1525410770003357,
+    "silence": -25.04102911856082
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "my friend cooking",
+    "audio": -0.9892632832881537,
+    "silence": -24.594994515008942
+   },
+   {
+    "text": "my friend cooking.",
+    "audio": -1.2680444691792148,
+    "silence": -26.122397165167406
+   },
+   {
+    "text": "My friend cooking.",
+    "audio": -1.8079976392722235,
+    "silence": -27.394827761244485
+   },
+   {
+    "text": "My Friend Cooking",
+    "audio": -1.3881857011111056,
+    "silence": -26.826349707152257
+   },
+   {
+    "text": "My Friend Cooking.",
+    "audio": -1.6780375892137833,
+    "silence": -29.16927470993273
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "my friend cooking",
+    "audio": -0.9109100177522873,
+    "silence": -24.594994515008942
+   },
+   {
+    "text": "my friend cooking.",
+    "audio": -1.133592171663317,
+    "silence": -26.122397165167406
+   },
+   {
+    "text": "My friend cooking.",
+    "audio": -1.8396672529777083,
+    "silence": -27.394827761244485
+   },
+   {
+    "text": "My Friend Cooking",
+    "audio": -1.8131713388049036,
+    "silence": -26.826349707152257
+   },
+   {
+    "text": "My friend cooking",
+    "audio": -1.529191730346605,
+    "silence": -25.04102911856082
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "My friend cooking",
+    "audio": -0.677585170382347,
+    "silence": -25.04102911856082
+   },
+   {
+    "text": "My friend cooking.",
+    "audio": -1.507142940063518,
+    "silence": -27.394827761244485
+   },
+   {
+    "text": "my friend cooking",
+    "audio": -1.1407658264339302,
+    "silence": -24.594994515008942
+   },
+   {
+    "text": "my friend cooking.",
+    "audio": -1.6994694982634004,
+    "silence": -26.122397165167406
+   },
+   {
+    "text": "My friend cooking...",
+    "audio": -2.1076889081903514,
+    "silence": -30.147566191249616
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "My friend cooking.",
+    "audio": -1.535322350250673,
+    "silence": -27.394827761244485
+   },
+   {
+    "text": "my friend cooking",
+    "audio": -1.0366878401084787,
+    "silence": -24.594994515008942
+   },
+   {
+    "text": "My friend cooking",
+    "audio": -0.7375676142514358,
+    "silence": -25.04102911856082
+   },
+   {
+    "text": "my friend cooking.",
+    "audio": -1.7551604458496621,
+    "silence": -26.122397165167406
+   },
+   {
+    "text": "My friend cooking...",
+    "audio": -2.28300112102908,
+    "silence": -30.147566191249616
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "They were sleeping.",
+    "audio": -2.5923239681662396,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -3.3270743340202613,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "Then you were sleeping.",
+    "audio": -4.093570574707297,
+    "silence": -26.204799038863516
+   },
+   {
+    "text": "Then you would be sleeping",
+    "audio": -4.672405949513212,
+    "silence": -29.252044989146412
+   },
+   {
+    "text": "They were sleeping",
+    "audio": -2.477872922443914,
+    "silence": -18.441001434716824
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "day with his leaping",
+    "audio": -3.1503806494887403,
+    "silence": -33.71995347897205
+   },
+   {
+    "text": "Day with his leaping",
+    "audio": -2.973676642703781,
+    "silence": -34.963847801476504
+   },
+   {
+    "text": "They were sleeping.",
+    "audio": -3.248006429914017,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "Day with a sleeping.",
+    "audio": -4.268128400208354,
+    "silence": -32.97133603337938
+   },
+   {
+    "text": "Day with sleeping.",
+    "audio": -3.9352171284374258,
+    "silence": -30.40508610223452
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "They were sleeping.",
+    "audio": -0.6112988822918913,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -1.2948681539982576,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They were sleeping",
+    "audio": -0.44062728287816727,
+    "silence": -18.441001434716824
+   },
+   {
+    "text": "they were sleeping",
+    "audio": -1.152463832272373,
+    "silence": -21.118756537445933
+   },
+   {
+    "text": "They were sleeping!",
+    "audio": -3.081315398379897,
+    "silence": -24.364631748052222
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "They were sleeping.",
+    "audio": -0.6434566378381792,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -1.0787108506327467,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They were sleeping",
+    "audio": -0.5640648642358793,
+    "silence": -18.441001434716824
+   },
+   {
+    "text": "they were sleeping",
+    "audio": -1.0110535975026926,
+    "silence": -21.118756537445933
+   },
+   {
+    "text": "They were sleeping!",
+    "audio": -4.040764966935469,
+    "silence": -24.364631748052222
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "They were sleeping.",
+    "audio": -0.6925468415305072,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -0.9687983032832238,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They were sleeping",
+    "audio": -0.590143544840433,
+    "silence": -18.441001434716824
+   },
+   {
+    "text": "they were sleeping",
+    "audio": -0.8912500555495786,
+    "silence": -21.118756537445933
+   },
+   {
+    "text": "They were sleeping!",
+    "audio": -3.6669121111232066,
+    "silence": -24.364631748052222
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "they were sleeping.",
+    "audio": -0.7475481952780721,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They were sleeping.",
+    "audio": -0.9485588258255384,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping",
+    "audio": -0.6837261354587076,
+    "silence": -21.118756537445933
+   },
+   {
+    "text": "They were sleeping",
+    "audio": -0.8762891308788389,
+    "silence": -18.441001434716824
+   },
+   {
+    "text": "They were sleeping!",
+    "audio": -4.403409963281258,
+    "silence": -24.364631748052222
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "they were sleeping.",
+    "audio": -0.7668210330011684,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "they was sleeping.",
+    "audio": -1.9535775234189066,
+    "silence": -27.33746554050912
+   },
+   {
+    "text": "They were sleeping.",
+    "audio": -2.123061955346073,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "They was sleeping.",
+    "audio": -3.683086569384803,
+    "silence": -25.707077509289363
+   },
+   {
+    "text": "they were sleeping",
+    "audio": -0.6772017086899191,
+    "silence": -21.118756537445933
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "he was sleeping.",
+    "audio": -1.5789832438942637,
+    "silence": -21.628586125263197
+   },
+   {
+    "text": "He was sleeping.",
+    "audio": -2.7069145232498504,
+    "silence": -19.738999993128008
+   },
+   {
+    "text": "she was sleeping.",
+    "audio": -3.0169415116696956,
+    "silence": -21.24925259199369
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -3.1916569552307736,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "he was sleeping",
+    "audio": -1.4862234687189166,
+    "silence": -19.811699528053765
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "They was sleeping.",
+    "audio": -1.4405314387810257,
+    "silence": -25.707077509289363
+   },
+   {
+    "text": "they was sleeping.",
+    "audio": -2.2229859756318366,
+    "silence": -27.33746554050912
+   },
+   {
+    "text": "They were sleeping.",
+    "audio": -2.702265026196961,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -3.6853112587577384,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They was sleeping",
+    "audio": -1.3263888427792312,
+    "silence": -24.217672796936395
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "They was sleeping.",
+    "audio": -1.2560264783080601,
+    "silence": -25.707077509289363
+   },
+   {
+    "text": "They were sleeping.",
+    "audio": -1.7048791675910253,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they was sleeping.",
+    "audio": -2.0997304417803524,
+    "silence": -27.33746554050912
+   },
+   {
+    "text": "they was sleeping",
+    "audio": -1.9164846814152285,
+    "silence": -25.62388639970131
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -3.1079621657936647,
+    "silence": -22.679863023111213
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "They were sleeping.",
+    "audio": -0.6123520407182527,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -1.4166524217649825,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They were sleeping",
+    "audio": -0.486861630612949,
+    "silence": -18.441001434716824
+   },
+   {
+    "text": "they were sleeping",
+    "audio": -1.2900340379956368,
+    "silence": -21.118756537445933
+   },
+   {
+    "text": "They were sleeping!",
+    "audio": -3.439674001741158,
+    "silence": -24.364631748052222
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "They were sleeping.",
+    "audio": -0.5893996332401984,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -1.9227124462002272,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They was sleeping.",
+    "audio": -2.7039058850226314,
+    "silence": -25.707077509289363
+   },
+   {
+    "text": "They were sleeping",
+    "audio": -0.49175901179345827,
+    "silence": -18.441001434716824
+   },
+   {
+    "text": "they was sleeping.",
+    "audio": -3.4793407056351593,
+    "silence": -27.33746554050912
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "They was sleeping.",
+    "audio": -1.1599152668862824,
+    "silence": -25.707077509289363
+   },
+   {
+    "text": "they was sleeping.",
+    "audio": -1.1673505721754127,
+    "silence": -27.33746554050912
+   },
+   {
+    "text": "They were sleeping.",
+    "audio": -2.049150808294041,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -2.6173689775699143,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "they was sleeping",
+    "audio": -1.06202625574998,
+    "silence": -25.62388639970131
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "they was sleeping.",
+    "audio": -1.294420127274543,
+    "silence": -27.33746554050912
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -1.4716629038113607,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They was sleeping.",
+    "audio": -1.9253547243227265,
+    "silence": -25.707077509289363
+   },
+   {
+    "text": "They were sleeping.",
+    "audio": -1.9184035896050446,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they was sleeping",
+    "audio": -1.2091428031551876,
+    "silence": -25.62388639970131
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "They were sleeping.",
+    "audio": -1.158655882705857,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -1.453819780817531,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They was sleeping.",
+    "audio": -2.344820414386687,
+    "silence": -25.707077509289363
+   },
+   {
+    "text": "they was sleeping.",
+    "audio": -2.3293664211670633,
+    "silence": -27.33746554050912
+   },
+   {
+    "text": "they were sleeping",
+    "audio": -1.3663889375835963,
+    "silence": -21.118756537445933
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "They were sleeping.",
+    "audio": -1.340520933399193,
+    "silence": -20.119541264894607
+   },
+   {
+    "text": "they were sleeping.",
+    "audio": -1.9447482048382978,
+    "silence": -22.679863023111213
+   },
+   {
+    "text": "They was sleeping.",
+    "audio": -2.104161396986283,
+    "silence": -25.707077509289363
+   },
+   {
+    "text": "they was sleeping.",
+    "audio": -2.579256066926426,
+    "silence": -27.33746554050912
+   },
+   {
+    "text": "He was sleeping.",
+    "audio": -3.64959968613976,
+    "silence": -19.738999993128008
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When you are ready, the thief has left.",
+    "audio": -6.507787369367605,
+    "silence": -41.468436394556036
+   },
+   {
+    "text": "When you're ready, the thief has left.",
+    "audio": -7.425399769409619,
+    "silence": -39.76869086220302
+   },
+   {
+    "text": "Winnie the Pooh, the thief has left.",
+    "audio": -8.148565740519613,
+    "silence": -38.01523580475107
+   },
+   {
+    "text": "When you are ready, the SIF has left.",
+    "audio": -8.787168660155508,
+    "silence": -46.77189060269997
+   },
+   {
+    "text": "When you are ready, the thief has left!",
+    "audio": -8.934262836998103,
+    "silence": -44.07903879646039
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "Buen Yarr\u00edvez, de Cifjas List.",
+    "audio": -11.378088595366105,
+    "silence": -97.13594259193071
+   },
+   {
+    "text": "Buen Yerribes, The Cifjas List.",
+    "audio": -11.662967152513126,
+    "silence": -81.37588660155193
+   },
+   {
+    "text": "Buen Yerribes, The Cifjas List!",
+    "audio": -12.959479803786257,
+    "silence": -83.01111898094001
+   },
+   {
+    "text": "Buen Yerribes, The Cifjas List",
+    "audio": -11.384031410647207,
+    "silence": -79.31941431773092
+   },
+   {
+    "text": "Buen Yarr\u00edvez, de Cifjas List",
+    "audio": -11.285042335459122,
+    "silence": -93.92355152015341
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When I arrived, the teeth had left.",
+    "audio": -3.094085891230911,
+    "silence": -43.90584672771657
+   },
+   {
+    "text": "When I arrived, the thief had left.",
+    "audio": -3.529809669761748,
+    "silence": -40.59196120427183
+   },
+   {
+    "text": "When I arrived, the thief has left.",
+    "audio": -4.170637466603109,
+    "silence": -42.517095501787026
+   },
+   {
+    "text": "When I arrived, the tea has left.",
+    "audio": -4.168617842580928,
+    "silence": -42.070228613740824
+   },
+   {
+    "text": "when I arrived, the teeth had left.",
+    "audio": -4.299138542959593,
+    "silence": -46.44196194376283
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When I arrived, the thief had left.",
+    "audio": -3.4127680341759823,
+    "silence": -40.59196120427183
+   },
+   {
+    "text": "When I arrived, the teeth had left.",
+    "audio": -3.6030920304706906,
+    "silence": -43.90584672771657
+   },
+   {
+    "text": "When I arrived, the seats had left.",
+    "audio": -4.511331420007659,
+    "silence": -41.144068398929875
+   },
+   {
+    "text": "When I arrived, the seat had left.",
+    "audio": -4.878325135746881,
+    "silence": -41.455578677526006
+   },
+   {
+    "text": "When I arrived the thief had left.",
+    "audio": -4.382696721860457,
+    "silence": -42.564131771385085
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When I arrived, the thief had left.",
+    "audio": -0.7485936254091279,
+    "silence": -40.59196120427183
+   },
+   {
+    "text": "When I arrived, the thief had left",
+    "audio": -0.6418502932621312,
+    "silence": -38.92887463356501
+   },
+   {
+    "text": "when I arrived, the thief had left.",
+    "audio": -2.339859031122631,
+    "silence": -43.204346835832354
+   },
+   {
+    "text": "When I arrived the thief had left.",
+    "audio": -2.205331927430585,
+    "silence": -42.564131771385085
+   },
+   {
+    "text": "when I arrived, the thief had left",
+    "audio": -2.193922109936431,
+    "silence": -41.75843037344132
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When I arrived, the thief had left.",
+    "audio": -1.2637535316831205,
+    "silence": -40.59196120427183
+   },
+   {
+    "text": "When I arrive, the thief had left.",
+    "audio": -2.2278160792605703,
+    "silence": -45.93546619283402
+   },
+   {
+    "text": "When I arrived, the thief had left",
+    "audio": -1.156999389476335,
+    "silence": -38.92887463356501
+   },
+   {
+    "text": "when I arrived, the thief had left.",
+    "audio": -2.832571801018549,
+    "silence": -43.204346835832354
+   },
+   {
+    "text": "When I arrive, the thief had left",
+    "audio": -2.1135387152641467,
+    "silence": -44.119446073150044
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When I arrived, the thief had left.",
+    "audio": -0.4637377741708747,
+    "silence": -40.59196120427183
+   },
+   {
+    "text": "When I arrived, the thief had left",
+    "audio": -0.3061172269180913,
+    "silence": -38.92887463356501
+   },
+   {
+    "text": "When I arrived the thief had left.",
+    "audio": -2.507467133389019,
+    "silence": -42.564131771385085
+   },
+   {
+    "text": "when I arrived, the thief had left.",
+    "audio": -3.0758423665429735,
+    "silence": -43.204346835832354
+   },
+   {
+    "text": "When I arrived, the thief had left...",
+    "audio": -3.682251216267555,
+    "silence": -44.36192450449714
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When I arrived the thief had left.",
+    "audio": -2.0714861315731907,
+    "silence": -42.564131771385085
+   },
+   {
+    "text": "When I arrived, the thief had left",
+    "audio": -0.47315470796005865,
+    "silence": -38.92887463356501
+   },
+   {
+    "text": "When I arrived the thief had left",
+    "audio": -1.9511631813376873,
+    "silence": -40.058545117769846
+   },
+   {
+    "text": "when I arrived, the thief had left",
+    "audio": -2.891854903049083,
+    "silence": -41.75843037344132
+   },
+   {
+    "text": "when I arrived the thief had left",
+    "audio": -3.218537699411762,
+    "silence": -43.492310420719505
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "when you are ready to see fast lift.",
+    "audio": -7.789493432523499,
+    "silence": -46.21732619506186
+   },
+   {
+    "text": "when you are ready to see first left.",
+    "audio": -7.563765186384173,
+    "silence": -43.11269743258111
+   },
+   {
+    "text": "when you are ready to see fast left.",
+    "audio": -7.863729779090041,
+    "silence": -46.94854217228849
+   },
+   {
+    "text": "when you are ready to see first left",
+    "audio": -7.308510905681434,
+    "silence": -41.20112200207027
+   },
+   {
+    "text": "when you are ready to see fast left",
+    "audio": -7.642264269349742,
+    "silence": -44.00058261644469
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "when you arrive at the CIFAS list.",
+    "audio": -8.100843008175934,
+    "silence": -48.50103170244884
+   },
+   {
+    "text": "when you arrive at the Cifas list.",
+    "audio": -8.394641214090552,
+    "silence": -51.02726705022554
+   },
+   {
+    "text": "Buen Yarr\u00edvez, de Cifas List",
+    "audio": -10.345857099973264,
+    "silence": -90.59971183090708
+   },
+   {
+    "text": "when you arrive at the Cifas List.",
+    "audio": -9.53017168546715,
+    "silence": -52.517537577920734
+   },
+   {
+    "text": "Buen Yarr\u00edvez, de Cifras List",
+    "audio": -11.601782673564433,
+    "silence": -86.03613521353356
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When I arrived, the teeth has left.",
+    "audio": -3.48395941232733,
+    "silence": -48.10053560953992
+   },
+   {
+    "text": "When I arrive at, the teeth has left.",
+    "audio": -5.001730497447018,
+    "silence": -56.76776788848865
+   },
+   {
+    "text": "When I arrived, the Tifa's left.",
+    "audio": -5.509494714845465,
+    "silence": -50.81621159491869
+   },
+   {
+    "text": "When I arrived, the teeth was left.",
+    "audio": -4.893282838756021,
+    "silence": -45.407935903648664
+   },
+   {
+    "text": "When I arrive at, the tea has left.",
+    "audio": -5.956467755227015,
+    "silence": -49.79571248693547
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "when I arrive at the distance left.",
+    "audio": -4.380720018085488,
+    "silence": -41.68602479120928
+   },
+   {
+    "text": "When I arrive at the distance left.",
+    "audio": -4.212609844993634,
+    "silence": -42.37161815413871
+   },
+   {
+    "text": "When I arrived, the tea has left.",
+    "audio": -5.142882556393116,
+    "silence": -42.070228613740824
+   },
+   {
+    "text": "When I arrived, the tea was left.",
+    "audio": -5.64632206384576,
+    "silence": -40.88769933186246
+   },
+   {
+    "text": "When I arrive at the distance left",
+    "audio": -3.864790190798001,
+    "silence": -38.39156689245582
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When I arrived, the thief has left.",
+    "audio": -0.8958557131501863,
+    "silence": -42.517095501787026
+   },
+   {
+    "text": "When I arrived, the thief has left",
+    "audio": -0.7791552418155587,
+    "silence": -41.22472245687457
+   },
+   {
+    "text": "when I arrived, the thief has left.",
+    "audio": -2.45129524509286,
+    "silence": -44.9930136386107
+   },
+   {
+    "text": "when I arrived, the thief has left",
+    "audio": -2.273817001078528,
+    "silence": -43.82364369327872
+   },
+   {
+    "text": "When I arrived the thief has left.",
+    "audio": -2.625383227600813,
+    "silence": -43.97700442943662
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When I arrive, the thief has left.",
+    "audio": -1.1033410785004487,
+    "silence": -41.810213590924164
+   },
+   {
+    "text": "When I arrive, the thief has left",
+    "audio": -0.971861793339917,
+    "silence": -40.532411780287134
+   },
+   {
+    "text": "when I arrive, the thief has left.",
+    "audio": -2.592798134179381,
+    "silence": -45.11495860945534
+   },
+   {
+    "text": "When I arrived, the thief has left.",
+    "audio": -2.9451035462146886,
+    "silence": -42.517095501787026
+   },
+   {
+    "text": "when I arrive, the thief has left",
+    "audio": -2.449147639703203,
+    "silence": -43.766419525934495
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When I arrived, the thief has left",
+    "audio": -0.6391961081885377,
+    "silence": -41.22472245687457
+   },
+   {
+    "text": "When I arrived the thief has left.",
+    "audio": -2.121950847140298,
+    "silence": -43.97700442943662
+   },
+   {
+    "text": "When I arrived the thief has left",
+    "audio": -1.437198454866803,
+    "silence": -42.067504678794954
+   },
+   {
+    "text": "When I arrived the thief has left...",
+    "audio": -3.28519512030702,
+    "silence": -47.49555341626168
+   },
+   {
+    "text": "when I arrived the thief has left",
+    "audio": -3.2542283902446867,
+    "silence": -44.67481692124309
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When I arrived, the thief has left.",
+    "audio": -2.151189643964181,
+    "silence": -42.517095501787026
+   },
+   {
+    "text": "When I arrived the thief has left",
+    "audio": -1.0412516072448823,
+    "silence": -42.067504678794954
+   },
+   {
+    "text": "When I arrived the thief has left.",
+    "audio": -2.2837148610106244,
+    "silence": -43.97700442943662
+   },
+   {
+    "text": "When I arrived, the thief has left",
+    "audio": -1.2853810942585533,
+    "silence": -41.22472245687457
+   },
+   {
+    "text": "When I arrived, the thief has left...",
+    "audio": -2.89826754644596,
+    "silence": -46.18514251739776
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When the police came, I had worked the plate.",
+    "audio": -1.7687210801354245,
+    "silence": -50.67953365782106
+   },
+   {
+    "text": "When the police came, I had washed the plate.",
+    "audio": -2.058665882121737,
+    "silence": -49.65017608133291
+   },
+   {
+    "text": "When the police came, I had walked the plate.",
+    "audio": -2.9844805596515673,
+    "silence": -50.49833107075988
+   },
+   {
+    "text": "When the police came, I had worked the plate",
+    "audio": -1.6978995127378806,
+    "silence": -48.955321491310585
+   },
+   {
+    "text": "When the police came, I have worked the plate.",
+    "audio": -3.613865012736535,
+    "silence": -52.502798069406225
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When the police came, I had worked the plate.",
+    "audio": -2.8849109180642554,
+    "silence": -50.67953365782106
+   },
+   {
+    "text": "When the police came, I had watched the plate.",
+    "audio": -2.9153987095083234,
+    "silence": -48.8755432543922
+   },
+   {
+    "text": "When the police came, I had washed the plate.",
+    "audio": -3.0895822788182206,
+    "silence": -49.65017608133291
+   },
+   {
+    "text": "When the police came, I had watched the play.",
+    "audio": -3.1408037439000958,
+    "silence": -47.116695173831616
+   },
+   {
+    "text": "When the police came, I had walked the plate.",
+    "audio": -3.321925205242357,
+    "silence": -50.49833107075988
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "when the police came, he had washed the plate.",
+    "audio": -1.8009754954892077,
+    "silence": -51.690535643847866
+   },
+   {
+    "text": "when the police came, he had watched the plate.",
+    "audio": -2.247673473652264,
+    "silence": -52.49219241784955
+   },
+   {
+    "text": "When the police came, he had washed the plate.",
+    "audio": -2.271738257735443,
+    "silence": -48.44573171223177
+   },
+   {
+    "text": "When the police came, he had watched the plate.",
+    "audio": -2.789632936587978,
+    "silence": -49.94877741310179
+   },
+   {
+    "text": "when the police came, he had washed the plate",
+    "audio": -1.733003505056213,
+    "silence": -49.926957946185084
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "when the police came, he had watched the plate.",
+    "audio": -2.1603914594033653,
+    "silence": -52.49219241784955
+   },
+   {
+    "text": "when the police came, he had watched the play.",
+    "audio": -2.723297480603407,
+    "silence": -51.43243744476094
+   },
+   {
+    "text": "when the police came, he had washed the plate.",
+    "audio": -3.3426094676256133,
+    "silence": -51.690535643847866
+   },
+   {
+    "text": "When the police came, he had watched the plate.",
+    "audio": -3.564161199247393,
+    "silence": -49.94877741310179
+   },
+   {
+    "text": "when the police came, he had washed the plates.",
+    "audio": -3.7708690111800154,
+    "silence": -51.47465092731454
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When the police came, I had washed the plate.",
+    "audio": -1.0997211605953046,
+    "silence": -49.65017608133291
+   },
+   {
+    "text": "When the police came, I had washed the plate",
+    "audio": -1.0110077708671514,
+    "silence": -48.1692499164578
+   },
+   {
+    "text": "when the police came, I had washed the plate.",
+    "audio": -2.8867005688787852,
+    "silence": -52.553216259873615
+   },
+   {
+    "text": "When the poolies came, I had washed the plate.",
+    "audio": -3.8015093301274283,
+    "silence": -64.60449773651575
+   },
+   {
+    "text": "When the pulleys came, I had washed the plate",
+    "audio": -2.8236318828420566,
+    "silence": -55.570098178423194
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When the police came, I had washed the plate",
+    "audio": -0.8668854462480243,
+    "silence": -48.1692499164578
+   },
+   {
+    "text": "when the police came, I had washed the plate",
+    "audio": -1.9389025429597733,
+    "silence": -50.69047994202297
+   },
+   {
+    "text": "When the police came I had washed the plate.",
+    "audio": -2.4286927503895535,
+    "silence": -51.90805015709841
+   },
+   {
+    "text": "When the police came I had washed the plate",
+    "audio": -2.3516160075605477,
+    "silence": -50.263271178413156
+   },
+   {
+    "text": "when the police came I had washed the plate",
+    "audio": -3.1904780342541694,
+    "silence": -52.733006217354465
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When the police came, I had washed the plate",
+    "audio": -0.3842570577394647,
+    "silence": -48.1692499164578
+   },
+   {
+    "text": "When the police came I had washed the plate.",
+    "audio": -2.304362711956307,
+    "silence": -51.90805015709841
+   },
+   {
+    "text": "When the police came I had washed the plate",
+    "audio": -2.212005119636908,
+    "silence": -50.263271178413156
+   },
+   {
+    "text": "when the police came I had washed the plate.",
+    "audio": -3.571659452379624,
+    "silence": -54.68387163669872
+   },
+   {
+    "text": "when the police came I had washed the plate",
+    "audio": -3.4277285080407602,
+    "silence": -52.733006217354465
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When the police came, I had washed the plate.",
+    "audio": -0.7793132235642415,
+    "silence": -49.65017608133291
+   },
+   {
+    "text": "When the police came I had washed the plate.",
+    "audio": -1.774474789344846,
+    "silence": -51.90805015709841
+   },
+   {
+    "text": "When the police came, I had washed the plate",
+    "audio": -0.7330990096154956,
+    "silence": -48.1692499164578
+   },
+   {
+    "text": "When the police came I had washed the plate",
+    "audio": -1.6857340767989042,
+    "silence": -50.263271178413156
+   },
+   {
+    "text": "when the police came, I had washed the plate.",
+    "audio": -3.8118353673321255,
+    "silence": -52.553216259873615
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "voice": "monica",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When the police came, he worked the plate.",
+    "audio": -1.7592318793047406,
+    "silence": -46.84932030105612
+   },
+   {
+    "text": "When the police came, it worked the plate.",
+    "audio": -2.2077448105915827,
+    "silence": -48.524990993179756
+   },
+   {
+    "text": "When the police came, he walked the plate.",
+    "audio": -2.886818020840808,
+    "silence": -45.99820284374899
+   },
+   {
+    "text": "When the police came, he worked the plate",
+    "audio": -1.6860493864847619,
+    "silence": -45.19408978598724
+   },
+   {
+    "text": "when the police came, he worked the plate.",
+    "audio": -3.564674584442001,
+    "silence": -49.34403545189191
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "voice": "monica",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When the police came, he watched the play.",
+    "audio": -1.989357226459256,
+    "silence": -44.71468928130059
+   },
+   {
+    "text": "When the police came, he watched the plate.",
+    "audio": -2.3559747831676328,
+    "silence": -45.201034781713226
+   },
+   {
+    "text": "when the police came, he watched the play.",
+    "audio": -3.539631635603688,
+    "silence": -46.786535441489036
+   },
+   {
+    "text": "When the police came, he watched the play",
+    "audio": -1.9003138472194079,
+    "silence": -43.09875547851998
+   },
+   {
+    "text": "When the police came, he watched the plate",
+    "audio": -2.273199550534095,
+    "silence": -43.3985563177434
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "voice": "paulina",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "when the police came, he watched the plate.",
+    "audio": -2.34753239092097,
+    "silence": -47.62375935136318
+   },
+   {
+    "text": "when the police came, he washed the plate.",
+    "audio": -2.399816320139084,
+    "silence": -46.8612560585173
+   },
+   {
+    "text": "When the police came, he washed the plate.",
+    "audio": -2.3458845977631837,
+    "silence": -44.60742450964028
+   },
+   {
+    "text": "When the police came, he watched the plate.",
+    "audio": -2.6446755977659855,
+    "silence": -45.201034781713226
+   },
+   {
+    "text": "when the police came, he watched the play.",
+    "audio": -3.5367138775497415,
+    "silence": -46.786535441489036
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "voice": "paulina",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "when the police came, he watched the plate.",
+    "audio": -2.7196722683319243,
+    "silence": -47.62375935136318
+   },
+   {
+    "text": "when the police came, he washed the plate.",
+    "audio": -2.97171646205028,
+    "silence": -46.8612560585173
+   },
+   {
+    "text": "when the police came, he watched the play.",
+    "audio": -3.3019805947253067,
+    "silence": -46.786535441489036
+   },
+   {
+    "text": "when the police came, he washed the plates.",
+    "audio": -3.3586690909268513,
+    "silence": -47.2940940784971
+   },
+   {
+    "text": "When the police came, he washed the plate.",
+    "audio": -3.555572334271291,
+    "silence": -44.60742450964028
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "voice": "rishi",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When the police came, I washed the plate.",
+    "audio": -1.0655831635704283,
+    "silence": -44.68056934285986
+   },
+   {
+    "text": "When the police came, I washed the plate",
+    "audio": -1.0095572976377643,
+    "silence": -43.02989057216896
+   },
+   {
+    "text": "when the police came, I washed the plate.",
+    "audio": -2.6819209795755783,
+    "silence": -47.468159361901535
+   },
+   {
+    "text": "When the poolies came, I washed the plate.",
+    "audio": -3.737018912379167,
+    "silence": -59.905030789107855
+   },
+   {
+    "text": "When the pulleys came, I washed the plate",
+    "audio": -2.914833378571916,
+    "silence": -50.9340402088884
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "voice": "rishi",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When the police came, I washed the plate.",
+    "audio": -1.0219075154515689,
+    "silence": -44.68056934285986
+   },
+   {
+    "text": "when the police came, I washed the plate.",
+    "audio": -1.9724242240657472,
+    "silence": -47.468159361901535
+   },
+   {
+    "text": "When the police came, I washed the plate",
+    "audio": -0.9679129198036477,
+    "silence": -43.02989057216896
+   },
+   {
+    "text": "when the police came, I washed the plate",
+    "audio": -1.855893070593527,
+    "silence": -45.93212731347878
+   },
+   {
+    "text": "When the police came I washed the plate.",
+    "audio": -3.065310733582514,
+    "silence": -46.538582662898
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "voice": "tara",
+  "condition": "clean",
+  "guesses": [
+   {
+    "text": "When the police came, I washed the plate.",
+    "audio": -0.6958040326907805,
+    "silence": -44.68056934285986
+   },
+   {
+    "text": "When the police came, I washed the plate",
+    "audio": -0.5835493515809796,
+    "silence": -43.02989057216896
+   },
+   {
+    "text": "When the police came I washed the plate.",
+    "audio": -2.0063025210098133,
+    "silence": -46.538582662898
+   },
+   {
+    "text": "when the police came, I washed the plate.",
+    "audio": -3.098791756588468,
+    "silence": -47.468159361901535
+   },
+   {
+    "text": "When the police came I washed the plate",
+    "audio": -1.8907717535511057,
+    "silence": -44.62078707566596
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "voice": "tara",
+  "condition": "noisy",
+  "guesses": [
+   {
+    "text": "When the police came, I washed the plate.",
+    "audio": -0.8327610011598219,
+    "silence": -44.68056934285986
+   },
+   {
+    "text": "When the police came I washed the plate.",
+    "audio": -2.1622922194047876,
+    "silence": -46.538582662898
+   },
+   {
+    "text": "When the police came, I watched the plate.",
+    "audio": -2.517471880597327,
+    "silence": -43.069237897056986
+   },
+   {
+    "text": "When the police came, I washed the plate",
+    "audio": -0.7490166632771984,
+    "silence": -43.02989057216896
+   },
+   {
+    "text": "when the police came, I washed the plate.",
+    "audio": -3.2014866332656053,
+    "silence": -47.468159361901535
+   }
+  ]
+ }
+]

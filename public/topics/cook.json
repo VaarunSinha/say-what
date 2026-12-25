@@ -1,0 +1,286 @@
+{
+  "id": "cook",
+  "game": "literally",
+  "version": 1,
+  "title": "cook for",
+  "verb": "cook",
+  "verbForms": ["cook", "cooks", "cooking", "cooked"],
+  "cardArt": "pot-front",
+  "rule": {
+    "en": "\"Cook my family\" means they are the food. \"Cook for my family\" means they eat it.",
+    "hi": "\"Cook my family\" का मतलब है कि परिवार ही खाना है। \"Cook for my family\" का मतलब है कि परिवार खाना खाएगा।",
+    "es": "\"Cook my family\" significa que tu familia es la comida. \"Cook for my family\" significa que tu familia se la come."
+  },
+  "questions": {
+    "role": {
+      "instructions": "In the learner's sentence, what are the people doing in relation to the cooking? Judge the exact words, not what the learner probably meant.",
+      "options": {
+        "food": "The people are the direct object of 'cook', so they are what gets cooked: 'cook my family', 'cook grandma', 'cook my friend'. No dish is named after them and there is no 'for'.",
+        "eats_it": "The people will eat: 'cook for my family', 'cook dinner for grandma', 'cook my family dinner', 'cook them a meal'.",
+        "cooks_with_you": "The people cook together with the speaker: 'cook with my family'.",
+        "said_to": "The sentence uses 'to' where 'for' is needed: 'cook to my family'.",
+        "nobody_named": "No person appears as eater or food: 'I will cook dinner', 'I will cook'."
+      }
+    },
+    "who": {
+      "instructions": "Which people does the sentence mention?",
+      "options": {
+        "family": "Family, mum, dad, brother, sister, everyone at home",
+        "grandma": "Grandma, grandmother, nani, abuela",
+        "friend": "A friend or friends",
+        "other": "Someone else, or nobody"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "id": "try",
+      "kind": "try",
+      "hint": "I will cook…",
+      "say": ["I will cook for my family."],
+      "situation": {
+        "en": "Your family is hungry. Tell your friend your plan for tonight. Use \"cook\".",
+        "hi": "आपका परिवार भूखा है। दोस्त को आज रात का अपना प्लान बताइए। \"cook\" का इस्तेमाल करें।",
+        "es": "Tu familia tiene hambre. Cuéntale a tu amigo tu plan para esta noche. Usa \"cook\"."
+      },
+      "scene": {
+        "bg": "kitchen",
+        "layers": [
+          { "img": "mum-happy", "x": 24, "w": 40 },
+          { "img": "dad-happy", "x": 76, "w": 41 },
+          { "img": "kid-happy", "x": 50, "w": 36 }
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "kind": "test",
+      "say": ["I will cook for my grandma."],
+      "situation": {
+        "en": "Grandma is coming for lunch. Say what you'll do. Use \"cook\".",
+        "hi": "दादी दोपहर के खाने पर आ रही हैं। बताइए आप क्या करेंगे। \"cook\" का इस्तेमाल करें।",
+        "es": "Tu abuela viene a comer. Di qué vas a hacer. Usa \"cook\"."
+      },
+      "scene": {
+        "bg": "kitchen",
+        "layers": [
+          { "img": "grandma-happy", "x": 66, "w": 46 },
+          { "img": "you-neutral", "x": 30, "w": 45 }
+        ]
+      }
+    },
+    {
+      "id": "comeback",
+      "kind": "comeback",
+      "say": ["I will cook for my friend."],
+      "situation": {
+        "en": "Your friend is staying over and is starving. Say what you'll do.",
+        "hi": "आपका दोस्त आपके घर रुका है और उसे बहुत भूख लगी है। बताइए आप क्या करेंगे।",
+        "es": "Un amigo se queda en tu casa y se muere de hambre. Di qué vas a hacer."
+      },
+      "scene": {
+        "bg": "kitchen",
+        "layers": [
+          { "img": "friend-happy", "x": 66, "w": 45 },
+          { "img": "you-neutral", "x": 30, "w": 45 }
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "food-family",
+      "when": {"role": "food", "who": "family"},
+      "outcome": "wrong",
+      "banner": {"en": "DINNER IS SERVED?!", "hi": "आज रात का खाना… ये?!", "es": "¡¿LA CENA ESTÁ SERVIDA?!"},
+      "line": {"en": "That makes them the meal!", "hi": "आपने तो उन्हें ही खाना बना दिया!", "es": "¡Así ellos son la comida!"},
+      "art": {"bg": "kitchen", "layers": [{"x": 50, "w": 62, "y": -9, "anim": "drop", "group": [{"img": "pot-back", "x": 50, "w": 100, "y": 0}, {"img": "mum-shocked", "x": 34.4, "w": 43, "y": 51, "anim": "peek"}, {"img": "dad-shocked", "x": 67.5, "w": 44, "y": 51, "anim": "peek"}, {"img": "kid-shocked", "x": 48.6, "w": 37, "y": 47, "anim": "peek"}, {"img": "pot-front", "x": 50, "w": 100, "y": 0}]}, {"img": "flames", "x": 50, "w": 60, "y": -3, "anim": "flame"}]}
+    },
+    {
+      "id": "food-grandma",
+      "when": {"role": "food", "who": "grandma"},
+      "outcome": "wrong",
+      "banner": {"en": "DINNER IS SERVED?!", "hi": "आज रात का खाना… ये?!", "es": "¡¿LA CENA ESTÁ SERVIDA?!"},
+      "line": {"en": "That makes them the meal!", "hi": "आपने तो उन्हें ही खाना बना दिया!", "es": "¡Así ellos son la comida!"},
+      "art": {"bg": "kitchen", "layers": [{"x": 50, "w": 62, "y": -9, "anim": "drop", "group": [{"img": "pot-back", "x": 50, "w": 100, "y": 0}, {"img": "grandma-ducking", "x": 50, "w": 56, "y": 45, "anim": "peek"}, {"img": "pot-front", "x": 50, "w": 100, "y": 0}]}, {"img": "flames", "x": 50, "w": 60, "y": -3, "anim": "flame"}]}
+    },
+    {
+      "id": "food-friend",
+      "when": {"role": "food", "who": "friend"},
+      "outcome": "wrong",
+      "banner": {"en": "DINNER IS SERVED?!", "hi": "आज रात का खाना… ये?!", "es": "¡¿LA CENA ESTÁ SERVIDA?!"},
+      "line": {"en": "That makes them the meal!", "hi": "आपने तो उन्हें ही खाना बना दिया!", "es": "¡Así ellos son la comida!"},
+      "art": {"bg": "kitchen", "layers": [{"x": 50, "w": 62, "y": -9, "anim": "drop", "group": [{"img": "pot-back", "x": 50, "w": 100, "y": 0}, {"img": "friend-happy", "x": 50, "w": 54, "y": 46, "anim": "peek"}, {"img": "pot-front", "x": 50, "w": 100, "y": 0}]}, {"img": "flames", "x": 50, "w": 60, "y": -3, "anim": "flame"}]}
+    },
+    {
+      "id": "eats-family",
+      "when": {"role": "eats_it", "who": "family"},
+      "outcome": "right",
+      "banner": {"en": "BON APPÉTIT!", "hi": "खाना तैयार!", "es": "¡BUEN PROVECHO!"},
+      "line": {"en": "They get to eat. Much better.", "hi": "अब उन्हें खाना मिलेगा। बहुत बेहतर।", "es": "Ahora sí comen. Mucho mejor."},
+      "art": {"bg": "kitchen", "layers": [{"img": "mum-happy", "x": 17, "w": 40}, {"img": "dad-happy", "x": 83, "w": 41}, {"img": "kid-happy", "x": 50, "w": 33, "y": 22}, {"img": "dinner-table", "x": 50, "w": 46, "y": -14, "anim": "rise"}]}
+    },
+    {
+      "id": "eats-grandma",
+      "when": {"role": "eats_it", "who": "grandma"},
+      "outcome": "right",
+      "banner": {"en": "BON APPÉTIT!", "hi": "खाना तैयार!", "es": "¡BUEN PROVECHO!"},
+      "line": {"en": "They get to eat. Much better.", "hi": "अब उन्हें खाना मिलेगा। बहुत बेहतर।", "es": "Ahora sí comen. Mucho mejor."},
+      "art": {"bg": "kitchen", "layers": [{"img": "grandma-happy", "x": 50, "w": 45, "y": 19}, {"img": "dinner-table", "x": 50, "w": 48, "y": -14, "anim": "rise"}]}
+    },
+    {
+      "id": "eats-friend",
+      "when": {"role": "eats_it", "who": "friend"},
+      "outcome": "right",
+      "banner": {"en": "BON APPÉTIT!", "hi": "खाना तैयार!", "es": "¡BUEN PROVECHO!"},
+      "line": {"en": "They get to eat. Much better.", "hi": "अब उन्हें खाना मिलेगा। बहुत बेहतर।", "es": "Ahora sí comen. Mucho mejor."},
+      "art": {"bg": "kitchen", "layers": [{"img": "friend-happy", "x": 50, "w": 44, "y": 19}, {"img": "dinner-table", "x": 50, "w": 48, "y": -14, "anim": "rise"}]}
+    },
+    {
+      "id": "food-try",
+      "rounds": ["try"],
+      "when": { "role": "food" },
+      "outcome": "wrong",
+      "banner": { "en": "DINNER IS SERVED?!", "hi": "आज रात का खाना… ये?!", "es": "¡¿LA CENA ESTÁ SERVIDA?!" },
+      "line": { "en": "That makes them the meal!", "hi": "आपने तो उन्हें ही खाना बना दिया!", "es": "¡Así ellos son la comida!" },
+      "art": {
+        "bg": "kitchen",
+        "layers": [
+          {
+            "x": 50, "w": 62, "y": -9, "anim": "drop",
+            "group": [
+              { "img": "pot-back", "x": 50, "w": 100, "y": 0 },
+              { "img": "mum-shocked", "x": 34.4, "w": 43, "y": 51, "anim": "peek" },
+              { "img": "dad-shocked", "x": 67.5, "w": 44, "y": 51, "anim": "peek" },
+              { "img": "kid-shocked", "x": 48.6, "w": 37, "y": 47, "anim": "peek" },
+              { "img": "pot-front", "x": 50, "w": 100, "y": 0 }
+            ]
+          },
+          { "img": "flames", "x": 50, "w": 60, "y": -3, "anim": "flame" }
+        ]
+      }
+    },
+    {
+      "id": "food-test",
+      "rounds": ["test"],
+      "when": { "role": "food" },
+      "outcome": "wrong",
+      "banner": { "en": "DINNER IS SERVED?!", "hi": "आज रात का खाना… ये?!", "es": "¡¿LA CENA ESTÁ SERVIDA?!" },
+      "line": { "en": "That makes them the meal!", "hi": "आपने तो उन्हें ही खाना बना दिया!", "es": "¡Así ellos son la comida!" },
+      "art": {
+        "bg": "kitchen",
+        "layers": [
+          {
+            "x": 50, "w": 62, "y": -9, "anim": "drop",
+            "group": [
+              { "img": "pot-back", "x": 50, "w": 100, "y": 0 },
+              { "img": "grandma-ducking", "x": 50, "w": 56, "y": 45, "anim": "peek" },
+              { "img": "pot-front", "x": 50, "w": 100, "y": 0 }
+            ]
+          },
+          { "img": "flames", "x": 50, "w": 60, "y": -3, "anim": "flame" }
+        ]
+      }
+    },
+    {
+      "id": "food-comeback",
+      "rounds": ["comeback"],
+      "when": { "role": "food" },
+      "outcome": "wrong",
+      "banner": { "en": "DINNER IS SERVED?!", "hi": "आज रात का खाना… ये?!", "es": "¡¿LA CENA ESTÁ SERVIDA?!" },
+      "line": { "en": "That makes them the meal!", "hi": "आपने तो उन्हें ही खाना बना दिया!", "es": "¡Así ellos son la comida!" },
+      "art": {
+        "bg": "kitchen",
+        "layers": [
+          {
+            "x": 50, "w": 62, "y": -9, "anim": "drop",
+            "group": [
+              { "img": "pot-back", "x": 50, "w": 100, "y": 0 },
+              { "img": "friend-happy", "x": 50, "w": 54, "y": 46, "anim": "peek" },
+              { "img": "pot-front", "x": 50, "w": 100, "y": 0 }
+            ]
+          },
+          { "img": "flames", "x": 50, "w": 60, "y": -3, "anim": "flame" }
+        ]
+      }
+    },
+    {
+      "id": "eats-try",
+      "rounds": ["try"],
+      "when": { "role": "eats_it" },
+      "outcome": "right",
+      "banner": { "en": "BON APPÉTIT!", "hi": "खाना तैयार!", "es": "¡BUEN PROVECHO!" },
+      "line": { "en": "They get to eat. Much better.", "hi": "अब उन्हें खाना मिलेगा। बहुत बेहतर।", "es": "Ahora sí comen. Mucho mejor." },
+      "art": {
+        "bg": "kitchen",
+        "layers": [
+          { "img": "mum-happy", "x": 17, "w": 40 },
+          { "img": "dad-happy", "x": 83, "w": 41 },
+          { "img": "kid-happy", "x": 50, "w": 33, "y": 22 },
+          { "img": "dinner-table", "x": 50, "w": 46, "y": -14, "anim": "rise" }
+        ]
+      }
+    },
+    {
+      "id": "eats-test",
+      "rounds": ["test"],
+      "when": { "role": "eats_it" },
+      "outcome": "right",
+      "banner": { "en": "BON APPÉTIT!", "hi": "खाना तैयार!", "es": "¡BUEN PROVECHO!" },
+      "line": { "en": "They get to eat. Much better.", "hi": "अब उन्हें खाना मिलेगा। बहुत बेहतर।", "es": "Ahora sí comen. Mucho mejor." },
+      "art": {
+        "bg": "kitchen",
+        "layers": [
+          { "img": "grandma-happy", "x": 50, "w": 45, "y": 19 },
+          { "img": "dinner-table", "x": 50, "w": 48, "y": -14, "anim": "rise" }
+        ]
+      }
+    },
+    {
+      "id": "eats-comeback",
+      "rounds": ["comeback"],
+      "when": { "role": "eats_it" },
+      "outcome": "right",
+      "banner": { "en": "BON APPÉTIT!", "hi": "खाना तैयार!", "es": "¡BUEN PROVECHO!" },
+      "line": { "en": "They get to eat. Much better.", "hi": "अब उन्हें खाना मिलेगा। बहुत बेहतर।", "es": "Ahora sí comen. Mucho mejor." },
+      "art": {
+        "bg": "kitchen",
+        "layers": [
+          { "img": "friend-happy", "x": 50, "w": 44, "y": 19 },
+          { "img": "dinner-table", "x": 50, "w": 48, "y": -14, "anim": "rise" }
+        ]
+      }
+    },
+    {
+      "id": "with",
+      "when": { "role": "cooks_with_you" },
+      "outcome": "off",
+      "banner": { "en": "TEAM COOKING!", "hi": "साथ में खाना!", "es": "¡COCINA EN EQUIPO!" },
+      "line": {
+        "en": "Good English, but \"with\" means you do it together. This one is FOR them.",
+        "hi": "अंग्रेज़ी सही है, पर \"with\" का मतलब है साथ मिलकर बनाना। यहाँ खाना उनके लिए (FOR) है।",
+        "es": "Buen inglés, pero \"with\" significa hacerlo juntos. Aquí es PARA ellos (FOR)."
+      },
+      "art": {
+        "bg": "kitchen",
+        "layers": [
+          { "img": "you-happy", "x": 30, "w": 44 },
+          { "img": "mum-happy", "x": 72, "w": 42 },
+          { "img": "pot-back", "x": 51, "w": 36, "y": -9, "anim": "drop" }
+        ]
+      }
+    },
+    {
+      "id": "said-to",
+      "when": { "role": "said_to" },
+      "outcome": "off",
+      "line": { "en": "So close. Try a different little word than \"to\".", "hi": "बहुत करीब। \"to\" की जगह कोई और छोटा शब्द आज़माइए।", "es": "Casi. Prueba otra palabrita en lugar de \"to\"." }
+    },
+    {
+      "id": "nobody",
+      "when": { "role": "nobody_named" },
+      "outcome": "off",
+      "line": { "en": "Who is it for?", "hi": "किसके लिए?", "es": "¿Para quién es?" }
+    }
+  ]
+}

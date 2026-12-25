@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "01",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.38055453792774174,
+  "said_silence": -30.169359884262793,
+  "other_audio": -7.534872468375203,
+  "other_silence": -30.8929153983842
+ },
+ {
+  "id": "01",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.40737061881997183,
+  "said_silence": -30.169359884262793,
+  "other_audio": -7.804130536853432,
+  "other_silence": -30.8929153983842
+ },
+ {
+  "id": "01",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.3224849196224718,
+  "said_silence": -30.169359884262793,
+  "other_audio": -7.261350343952086,
+  "other_silence": -30.8929153983842
+ },
+ {
+  "id": "01",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.2754468685556936,
+  "said_silence": -30.169359884262793,
+  "other_audio": -7.081960558490054,
+  "other_silence": -30.8929153983842
+ },
+ {
+  "id": "01",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.25938405213956306,
+  "said_silence": -30.169359884262793,
+  "other_audio": -7.643743143472162,
+  "other_silence": -30.8929153983842
+ },
+ {
+  "id": "01",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.33224727014616723,
+  "said_silence": -30.169359884262793,
+  "other_audio": -6.851700508274138,
+  "other_silence": -30.8929153983842
+ },
+ {
+  "id": "01",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.23492321242202832,
+  "said_silence": -30.169359884262793,
+  "other_audio": -8.025257525180592,
+  "other_silence": -30.8929153983842
+ },
+ {
+  "id": "01",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.2527005932331201,
+  "said_silence": -30.169359884262793,
+  "other_audio": -7.67733538000309,
+  "other_silence": -30.8929153983842
+ },
+ {
+  "id": "02",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.31657164585451464,
+  "said_silence": -30.8929153983842,
+  "other_audio": -9.633041261984856,
+  "other_silence": -30.169359884262793
+ },
+ {
+  "id": "02",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.5693831370832999,
+  "said_silence": -30.8929153983842,
+  "other_audio": -8.84278092079524,
+  "other_silence": -30.169359884262793
+ },
+ {
+  "id": "02",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.4086633150139651,
+  "said_silence": -30.8929153983842,
+  "other_audio": -9.48334720727923,
+  "other_silence": -30.169359884262793
+ },
+ {
+  "id": "02",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.3123903824418764,
+  "said_silence": -30.8929153983842,
+  "other_audio": -9.958749744722033,
+  "other_silence": -30.169359884262793
+ },
+ {
+  "id": "02",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.2569793771745543,
+  "said_silence": -30.8929153983842,
+  "other_audio": -8.92308304530428,
+  "other_silence": -30.169359884262793
+ },
+ {
+  "id": "02",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.261401401121393,
+  "said_silence": -30.8929153983842,
+  "other_audio": -8.089873264313823,
+  "other_silence": -30.169359884262793
+ },
+ {
+  "id": "02",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.3595819291619484,
+  "said_silence": -30.8929153983842,
+  "other_audio": -10.431899297506096,
+  "other_silence": -30.169359884262793
+ },
+ {
+  "id": "02",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.3201200711546788,
+  "said_silence": -30.8929153983842,
+  "other_audio": -10.565963466714935,
+  "other_silence": -30.169359884262793
+ },
+ {
+  "id": "03",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -1.385446053126816,
+  "said_silence": -32.105159849115864,
+  "other_audio": -10.706642181198932,
+  "other_silence": -33.05166008579464
+ },
+ {
+  "id": "03",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -3.0123375217623973,
+  "said_silence": -32.105159849115864,
+  "other_audio": -9.680765453837664,
+  "other_silence": -33.05166008579464
+ },
+ {
+  "id": "03",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -1.6461360737667938,
+  "said_silence": -32.105159849115864,
+  "other_audio": -8.673525866941029,
+  "other_silence": -33.05166008579464
+ },
+ {
+  "id": "03",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -1.4810852449792677,
+  "said_silence": -32.105159849115864,
+  "other_audio": -8.260978656207667,
+  "other_silence": -33.05166008579464
+ },
+ {
+  "id": "03",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -5.194404372047178,
+  "said_silence": -32.105159849115864,
+  "other_audio": -10.281074698530158,
+  "other_silence": -33.05166008579464
+ },
+ {
+  "id": "03",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -5.346798090728583,
+  "said_silence": -32.105159849115864,
+  "other_audio": -10.34702215555256,
+  "other_silence": -33.05166008579464
+ },
+ {
+  "id": "03",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.3848997239746022,
+  "said_silence": -32.105159849115864,
+  "other_audio": -6.396516214446416,
+  "other_silence": -33.05166008579464
+ },
+ {
+  "id": "03",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.35746484547935575,
+  "said_silence": -32.105159849115864,
+  "other_audio": -5.94216471843891,
+  "other_silence": -33.05166008579464
+ },
+ {
+  "id": "04",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -3.346541815957438,
+  "said_silence": -33.05166008579464,
+  "other_audio": -15.10310132008316,
+  "other_silence": -32.105159849115864
+ },
+ {
+  "id": "04",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -4.789683925951026,
+  "said_silence": -33.05166008579464,
+  "other_audio": -17.058275090747305,
+  "other_silence": -32.105159849115864
+ },
+ {
+  "id": "04",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.7611174506799747,
+  "said_silence": -33.05166008579464,
+  "other_audio": -14.07604820440541,
+  "other_silence": -32.105159849115864
+ },
+ {
+  "id": "04",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.7472127187772615,
+  "said_silence": -33.05166008579464,
+  "other_audio": -14.162083626235153,
+  "other_silence": -32.105159849115864
+ },
+ {
+  "id": "04",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -6.041507247716631,
+  "said_silence": -33.05166008579464,
+  "other_audio": -15.583639210177973,
+  "other_silence": -32.105159849115864
+ },
+ {
+  "id": "04",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -6.126333499278854,
+  "said_silence": -33.05166008579464,
+  "other_audio": -14.988918772625137,
+  "other_silence": -32.105159849115864
+ },
+ {
+  "id": "04",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.5518494083895096,
+  "said_silence": -33.05166008579464,
+  "other_audio": -11.647407498855358,
+  "other_silence": -32.105159849115864
+ },
+ {
+  "id": "04",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -6.621241222138045,
+  "said_silence": -33.05166008579464,
+  "other_audio": -15.640994545362886,
+  "other_silence": -32.105159849115864
+ },
+ {
+  "id": "05",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.7033614227246883,
+  "said_silence": -17.5957834022155,
+  "other_audio": -10.398282290288545,
+  "other_silence": -21.245142237055582
+ },
+ {
+  "id": "05",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.8754873453927235,
+  "said_silence": -17.5957834022155,
+  "other_audio": -9.250117599209391,
+  "other_silence": -21.245142237055582
+ },
+ {
+  "id": "05",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -3.5786327425187485,
+  "said_silence": -17.5957834022155,
+  "other_audio": -13.694744778165072,
+  "other_silence": -21.245142237055582
+ },
+ {
+  "id": "05",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -5.57082982420605,
+  "said_silence": -17.5957834022155,
+  "other_audio": -13.633725395064172,
+  "other_silence": -21.245142237055582
+ },
+ {
+  "id": "05",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.5165702941041425,
+  "said_silence": -17.5957834022155,
+  "other_audio": -7.456781823284721,
+  "other_silence": -21.245142237055582
+ },
+ {
+  "id": "05",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.503951479900184,
+  "said_silence": -17.5957834022155,
+  "other_audio": -6.83246192666384,
+  "other_silence": -21.245142237055582
+ },
+ {
+  "id": "05",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.3509658490188182,
+  "said_silence": -17.5957834022155,
+  "other_audio": -11.467715230170764,
+  "other_silence": -21.245142237055582
+ },
+ {
+  "id": "05",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.29983008288525803,
+  "said_silence": -17.5957834022155,
+  "other_audio": -11.586767114722408,
+  "other_silence": -21.245142237055582
+ },
+ {
+  "id": "06",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -4.155757470042384,
+  "said_silence": -21.245142237055582,
+  "other_audio": -10.0329115448387,
+  "other_silence": -17.5957834022155
+ },
+ {
+  "id": "06",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -3.476902198162671,
+  "said_silence": -21.245142237055582,
+  "other_audio": -10.077845281132442,
+  "other_silence": -17.5957834022155
+ },
+ {
+  "id": "06",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -11.849430130925365,
+  "said_silence": -21.245142237055582,
+  "other_audio": -15.560651802823068,
+  "other_silence": -17.5957834022155
+ },
+ {
+  "id": "06",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -12.61858257375759,
+  "said_silence": -21.245142237055582,
+  "other_audio": -15.332943226613523,
+  "other_silence": -17.5957834022155
+ },
+ {
+  "id": "06",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.678553993194366,
+  "said_silence": -21.245142237055582,
+  "other_audio": -5.801081354841043,
+  "other_silence": -17.5957834022155
+ },
+ {
+  "id": "06",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.7007567261028338,
+  "said_silence": -21.245142237055582,
+  "other_audio": -6.81055813317177,
+  "other_silence": -17.5957834022155
+ },
+ {
+  "id": "06",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.36910838907592697,
+  "said_silence": -21.245142237055582,
+  "other_audio": -6.072362437883534,
+  "other_silence": -17.5957834022155
+ },
+ {
+  "id": "06",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.34655188518364777,
+  "said_silence": -21.245142237055582,
+  "other_audio": -5.992873030557711,
+  "other_silence": -17.5957834022155
+ },
+ {
+  "id": "07",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.4346272089652765,
+  "said_silence": -17.529671947559432,
+  "other_audio": -8.19738278088972,
+  "other_silence": -21.941765707324393
+ },
+ {
+  "id": "07",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.7618850137516114,
+  "said_silence": -17.529671947559432,
+  "other_audio": -7.549654763526444,
+  "other_silence": -21.941765707324393
+ },
+ {
+  "id": "07",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -3.3397039188620847,
+  "said_silence": -17.529671947559432,
+  "other_audio": -9.156516439140137,
+  "other_silence": -21.941765707324393
+ },
+ {
+  "id": "07",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -5.116354110800696,
+  "said_silence": -17.529671947559432,
+  "other_audio": -9.761033383153864,
+  "other_silence": -21.941765707324393
+ },
+ {
+  "id": "07",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.7213129744960864,
+  "said_silence": -17.529671947559432,
+  "other_audio": -7.856009965949734,
+  "other_silence": -21.941765707324393
+ },
+ {
+  "id": "07",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.9010731924109132,
+  "said_silence": -17.529671947559432,
+  "other_audio": -7.213422416811683,
+  "other_silence": -21.941765707324393
+ },
+ {
+  "id": "07",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.3493687356380928,
+  "said_silence": -17.529671947559432,
+  "other_audio": -8.097044741248467,
+  "other_silence": -21.941765707324393
+ },
+ {
+  "id": "07",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.3677657426282103,
+  "said_silence": -17.529671947559432,
+  "other_audio": -7.930890308980648,
+  "other_silence": -21.941765707324393
+ },
+ {
+  "id": "08",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.9662462832651649,
+  "said_silence": -21.941765707324393,
+  "other_audio": -3.9358290017502315,
+  "other_silence": -17.529671947559432
+ },
+ {
+  "id": "08",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -2.1526825454618517,
+  "said_silence": -21.941765707324393,
+  "other_audio": -4.266155409300979,
+  "other_silence": -17.529671947559432
+ },
+ {
+  "id": "08",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -4.901641363952797,
+  "said_silence": -21.941765707324393,
+  "other_audio": -6.339066550588314,
+  "other_silence": -17.529671947559432
+ },
+ {
+  "id": "08",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -4.938496428964041,
+  "said_silence": -21.941765707324393,
+  "other_audio": -6.492094653647145,
+  "other_silence": -17.529671947559432
+ },
+ {
+  "id": "08",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.895080292365968,
+  "said_silence": -21.941765707324393,
+  "other_audio": -3.92296135582085,
+  "other_silence": -17.529671947559432
+ },
+ {
+  "id": "08",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.146380127944578,
+  "said_silence": -21.941765707324393,
+  "other_audio": -3.750937592880152,
+  "other_silence": -17.529671947559432
+ },
+ {
+  "id": "08",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.7045450938295043,
+  "said_silence": -21.941765707324393,
+  "other_audio": -3.4248060675704,
+  "other_silence": -17.529671947559432
+ },
+ {
+  "id": "08",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.091607292848421,
+  "said_silence": -21.941765707324393,
+  "other_audio": -3.1846469558832595,
+  "other_silence": -17.529671947559432
+ },
+ {
+  "id": "09",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -24.108752290528834,
+  "said_silence": -36.43806170900936,
+  "other_audio": -29.662232965812294,
+  "other_silence": -42.28272465175258
+ },
+ {
+  "id": "09",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -22.99831478615537,
+  "said_silence": -36.43806170900936,
+  "other_audio": -30.73185290397115,
+  "other_silence": -42.28272465175258
+ },
+ {
+  "id": "09",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -24.202961854418685,
+  "said_silence": -36.43806170900936,
+  "other_audio": -35.02744594911975,
+  "other_silence": -42.28272465175258
+ },
+ {
+  "id": "09",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -25.34259005233764,
+  "said_silence": -36.43806170900936,
+  "other_audio": -35.384615303124235,
+  "other_silence": -42.28272465175258
+ },
+ {
+  "id": "09",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -23.317100651906216,
+  "said_silence": -36.43806170900936,
+  "other_audio": -35.3880967617707,
+  "other_silence": -42.28272465175258
+ },
+ {
+  "id": "09",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -23.47501352757124,
+  "said_silence": -36.43806170900936,
+  "other_audio": -35.68619705510783,
+  "other_silence": -42.28272465175258
+ },
+ {
+  "id": "09",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -24.317394766453223,
+  "said_silence": -36.43806170900936,
+  "other_audio": -35.782212813817104,
+  "other_silence": -42.28272465175258
+ },
+ {
+  "id": "09",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -23.707940839987533,
+  "said_silence": -36.43806170900936,
+  "other_audio": -35.03685596754343,
+  "other_silence": -42.28272465175258
+ },
+ {
+  "id": "10",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -21.580023971831032,
+  "said_silence": -42.28272465175258,
+  "other_audio": -27.23775520950163,
+  "other_silence": -36.43806170900936
+ },
+ {
+  "id": "10",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -22.767895996048598,
+  "said_silence": -42.28272465175258,
+  "other_audio": -27.3109292470253,
+  "other_silence": -36.43806170900936
+ },
+ {
+  "id": "10",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -30.889644467097774,
+  "said_silence": -42.28272465175258,
+  "other_audio": -36.23397289519602,
+  "other_silence": -36.43806170900936
+ },
+ {
+  "id": "10",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -30.696899019144833,
+  "said_silence": -42.28272465175258,
+  "other_audio": -37.59377474630074,
+  "other_silence": -36.43806170900936
+ },
+ {
+  "id": "10",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -21.297737747857614,
+  "said_silence": -42.28272465175258,
+  "other_audio": -25.8452597338486,
+  "other_silence": -36.43806170900936
+ },
+ {
+  "id": "10",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -21.966467966074653,
+  "said_silence": -42.28272465175258,
+  "other_audio": -26.94811924299278,
+  "other_silence": -36.43806170900936
+ },
+ {
+  "id": "10",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -23.46475493959266,
+  "said_silence": -42.28272465175258,
+  "other_audio": -28.19644659007204,
+  "other_silence": -36.43806170900936
+ },
+ {
+  "id": "10",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -22.976083295104228,
+  "said_silence": -42.28272465175258,
+  "other_audio": -28.55029044036724,
+  "other_silence": -36.43806170900936
+ },
+ {
+  "id": "11",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -21.835495775678808,
+  "said_silence": -46.92036650176152,
+  "other_audio": -30.26716260530116,
+  "other_silence": -44.22336912577014
+ },
+ {
+  "id": "11",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -23.1745068091376,
+  "said_silence": -46.92036650176152,
+  "other_audio": -32.27137605056443,
+  "other_silence": -44.22336912577014
+ },
+ {
+  "id": "11",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -25.696394240356316,
+  "said_silence": -46.92036650176152,
+  "other_audio": -33.761561416430474,
+  "other_silence": -44.22336912577014
+ },
+ {
+  "id": "11",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -28.676605678749212,
+  "said_silence": -46.92036650176152,
+  "other_audio": -32.20427208279413,
+  "other_silence": -44.22336912577014
+ },
+ {
+  "id": "11",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -20.309918547379635,
+  "said_silence": -46.92036650176152,
+  "other_audio": -32.32680677395004,
+  "other_silence": -44.22336912577014
+ },
+ {
+  "id": "11",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -19.901556476629082,
+  "said_silence": -46.92036650176152,
+  "other_audio": -31.656586739273376,
+  "other_silence": -44.22336912577014
+ },
+ {
+  "id": "11",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -19.850310341523564,
+  "said_silence": -46.92036650176152,
+  "other_audio": -33.0973458793961,
+  "other_silence": -44.22336912577014
+ },
+ {
+  "id": "11",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -20.090948863792303,
+  "said_silence": -46.92036650176152,
+  "other_audio": -33.29565695882278,
+  "other_silence": -44.22336912577014
+ },
+ {
+  "id": "12",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -19.243762186629876,
+  "said_silence": -44.22336912577014,
+  "other_audio": -24.663790532873684,
+  "other_silence": -46.92036650176152
+ },
+ {
+  "id": "12",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -19.86749387963414,
+  "said_silence": -44.22336912577014,
+  "other_audio": -25.320412386559482,
+  "other_silence": -46.92036650176152
+ },
+ {
+  "id": "12",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -21.95320043236827,
+  "said_silence": -44.22336912577014,
+  "other_audio": -32.30851512098843,
+  "other_silence": -46.92036650176152
+ },
+ {
+  "id": "12",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -26.521892196838984,
+  "said_silence": -44.22336912577014,
+  "other_audio": -32.9332143448844,
+  "other_silence": -46.92036650176152
+ },
+ {
+  "id": "12",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -18.873241025271625,
+  "said_silence": -44.22336912577014,
+  "other_audio": -30.752960958263387,
+  "other_silence": -46.92036650176152
+ },
+ {
+  "id": "12",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -19.389931949927888,
+  "said_silence": -44.22336912577014,
+  "other_audio": -30.945940789257616,
+  "other_silence": -46.92036650176152
+ },
+ {
+  "id": "12",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -19.345873559195386,
+  "said_silence": -44.22336912577014,
+  "other_audio": -31.1521478852538,
+  "other_silence": -46.92036650176152
+ },
+ {
+  "id": "12",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -19.605208539939603,
+  "said_silence": -44.22336912577014,
+  "other_audio": -31.439305511538873,
+  "other_silence": -46.92036650176152
+ },
+ {
+  "id": "13",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -1.2834852265115588,
+  "said_silence": -28.3996106355565,
+  "other_audio": -12.79434646593697,
+  "other_silence": -33.33900630171972
+ },
+ {
+  "id": "13",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -2.68534150609502,
+  "said_silence": -28.3996106355565,
+  "other_audio": -14.15617006596458,
+  "other_silence": -33.33900630171972
+ },
+ {
+  "id": "13",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -1.8136740914494893,
+  "said_silence": -28.3996106355565,
+  "other_audio": -12.645656360026393,
+  "other_silence": -33.33900630171972
+ },
+ {
+  "id": "13",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -2.4050093858085493,
+  "said_silence": -28.3996106355565,
+  "other_audio": -12.760560028619349,
+  "other_silence": -33.33900630171972
+ },
+ {
+  "id": "13",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.5467417356428277,
+  "said_silence": -28.3996106355565,
+  "other_audio": -10.768001097188241,
+  "other_silence": -33.33900630171972
+ },
+ {
+  "id": "13",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.4549458833000537,
+  "said_silence": -28.3996106355565,
+  "other_audio": -9.512493892847683,
+  "other_silence": -33.33900630171972
+ },
+ {
+  "id": "13",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.3557903854744542,
+  "said_silence": -28.3996106355565,
+  "other_audio": -10.034614710542073,
+  "other_silence": -33.33900630171972
+ },
+ {
+  "id": "13",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.31995090611166704,
+  "said_silence": -28.3996106355565,
+  "other_audio": -10.669007507004928,
+  "other_silence": -33.33900630171972
+ },
+ {
+  "id": "14",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.6206471643657943,
+  "said_silence": -33.33900630171972,
+  "other_audio": -5.190334051381774,
+  "other_silence": -28.3996106355565
+ },
+ {
+  "id": "14",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -3.568707537887082,
+  "said_silence": -33.33900630171972,
+  "other_audio": -5.866004035680001,
+  "other_silence": -28.3996106355565
+ },
+ {
+  "id": "14",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.812037687158165,
+  "said_silence": -33.33900630171972,
+  "other_audio": -9.928178085779079,
+  "other_silence": -28.3996106355565
+ },
+ {
+  "id": "14",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -4.198876960853017,
+  "said_silence": -33.33900630171972,
+  "other_audio": -10.566321925941464,
+  "other_silence": -28.3996106355565
+ },
+ {
+  "id": "14",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.8768934229585289,
+  "said_silence": -33.33900630171972,
+  "other_audio": -8.705472637846729,
+  "other_silence": -28.3996106355565
+ },
+ {
+  "id": "14",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.6814832251992992,
+  "said_silence": -33.33900630171972,
+  "other_audio": -8.735811001768914,
+  "other_silence": -28.3996106355565
+ },
+ {
+  "id": "14",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.5273210956901511,
+  "said_silence": -33.33900630171972,
+  "other_audio": -7.764396026793128,
+  "other_silence": -28.3996106355565
+ },
+ {
+  "id": "14",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.6693882358920731,
+  "said_silence": -33.33900630171972,
+  "other_audio": -6.957675081035919,
+  "other_silence": -28.3996106355565
+ },
+ {
+  "id": "15",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -37.33508826133002,
+  "said_silence": -66.534781432332,
+  "other_audio": -40.384402976879706,
+  "other_silence": -57.81943417687799
+ },
+ {
+  "id": "15",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -39.6501310691984,
+  "said_silence": -66.534781432332,
+  "other_audio": -42.74204969820801,
+  "other_silence": -57.81943417687799
+ },
+ {
+  "id": "15",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -32.22947092235518,
+  "said_silence": -66.534781432332,
+  "other_audio": -38.070439494731865,
+  "other_silence": -57.81943417687799
+ },
+ {
+  "id": "15",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -34.657823818324154,
+  "said_silence": -66.534781432332,
+  "other_audio": -39.57252302752376,
+  "other_silence": -57.81943417687799
+ },
+ {
+  "id": "15",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -34.299428719777296,
+  "said_silence": -66.534781432332,
+  "other_audio": -39.57834855954229,
+  "other_silence": -57.81943417687799
+ },
+ {
+  "id": "15",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -34.33907320187361,
+  "said_silence": -66.534781432332,
+  "other_audio": -39.10752124032401,
+  "other_silence": -57.81943417687799
+ },
+ {
+  "id": "15",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -35.18390227187431,
+  "said_silence": -66.534781432332,
+  "other_audio": -40.113281455333414,
+  "other_silence": -57.81943417687799
+ },
+ {
+  "id": "15",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -34.197746719324705,
+  "said_silence": -66.534781432332,
+  "other_audio": -38.59240566609559,
+  "other_silence": -57.81943417687799
+ },
+ {
+  "id": "16",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -34.819773945993546,
+  "said_silence": -57.81943417687799,
+  "other_audio": -50.47030315559886,
+  "other_silence": -66.534781432332
+ },
+ {
+  "id": "16",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -35.01743533948993,
+  "said_silence": -57.81943417687799,
+  "other_audio": -50.97903543189439,
+  "other_silence": -66.534781432332
+ },
+ {
+  "id": "16",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -31.744536124260225,
+  "said_silence": -57.81943417687799,
+  "other_audio": -47.18913359494489,
+  "other_silence": -66.534781432332
+ },
+ {
+  "id": "16",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -32.891801513237795,
+  "said_silence": -57.81943417687799,
+  "other_audio": -47.06536441209937,
+  "other_silence": -66.534781432332
+ },
+ {
+  "id": "16",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -34.082729093221005,
+  "said_silence": -57.81943417687799,
+  "other_audio": -50.125557067180544,
+  "other_silence": -66.534781432332
+ },
+ {
+  "id": "16",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -32.2082751060331,
+  "said_silence": -57.81943417687799,
+  "other_audio": -47.76624921490268,
+  "other_silence": -66.534781432332
+ },
+ {
+  "id": "16",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -32.583792617630316,
+  "said_silence": -57.81943417687799,
+  "other_audio": -47.89912364558671,
+  "other_silence": -66.534781432332
+ },
+ {
+  "id": "16",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -32.36434114155154,
+  "said_silence": -57.81943417687799,
+  "other_audio": -47.648850984828314,
+  "other_silence": -66.534781432332
+ },
+ {
+  "id": "17",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -1.455539009953906,
+  "said_silence": -18.094199565375042,
+  "other_audio": -13.273297753535289,
+  "other_silence": -17.198554335462507
+ },
+ {
+  "id": "17",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -1.326273970372791,
+  "said_silence": -18.094199565375042,
+  "other_audio": -11.59029325544049,
+  "other_silence": -17.198554335462507
+ },
+ {
+  "id": "17",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.47632491155029244,
+  "said_silence": -18.094199565375042,
+  "other_audio": -10.924028232572327,
+  "other_silence": -17.198554335462507
+ },
+ {
+  "id": "17",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.9277960562252835,
+  "said_silence": -18.094199565375042,
+  "other_audio": -9.229844987851502,
+  "other_silence": -17.198554335462507
+ },
+ {
+  "id": "17",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.4212728283838448,
+  "said_silence": -18.094199565375042,
+  "other_audio": -15.032176630937101,
+  "other_silence": -17.198554335462507
+ },
+ {
+  "id": "17",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.3812761012655203,
+  "said_silence": -18.094199565375042,
+  "other_audio": -13.693233676047173,
+  "other_silence": -17.198554335462507
+ },
+ {
+  "id": "17",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.28500387399879445,
+  "said_silence": -18.094199565375042,
+  "other_audio": -14.516740904768762,
+  "other_silence": -17.198554335462507
+ },
+ {
+  "id": "17",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.24116170863232658,
+  "said_silence": -18.094199565375042,
+  "other_audio": -13.598303451189633,
+  "other_silence": -17.198554335462507
+ },
+ {
+  "id": "18",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.9523685787149954,
+  "said_silence": -17.198554335462507,
+  "other_audio": -15.838231030618989,
+  "other_silence": -18.094199565375042
+ },
+ {
+  "id": "18",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -3.363857669099167,
+  "said_silence": -17.198554335462507,
+  "other_audio": -15.499785513555091,
+  "other_silence": -18.094199565375042
+ },
+ {
+  "id": "18",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.60462179007661,
+  "said_silence": -17.198554335462507,
+  "other_audio": -15.124813231190222,
+  "other_silence": -18.094199565375042
+ },
+ {
+  "id": "18",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.6197186874152802,
+  "said_silence": -17.198554335462507,
+  "other_audio": -13.200192662184955,
+  "other_silence": -18.094199565375042
+ },
+ {
+  "id": "18",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.41122931697113196,
+  "said_silence": -17.198554335462507,
+  "other_audio": -14.771485837647674,
+  "other_silence": -18.094199565375042
+ },
+ {
+  "id": "18",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.4528154573096647,
+  "said_silence": -17.198554335462507,
+  "other_audio": -14.325312305049476,
+  "other_silence": -18.094199565375042
+ },
+ {
+  "id": "18",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.3123342613092723,
+  "said_silence": -17.198554335462507,
+  "other_audio": -13.56739963651915,
+  "other_silence": -18.094199565375042
+ },
+ {
+  "id": "18",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -2.523817513122131,
+  "said_silence": -17.198554335462507,
+  "other_audio": -14.14100255596591,
+  "other_silence": -18.094199565375042
+ },
+ {
+  "id": "19",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -8.215658586012289,
+  "said_silence": -23.540704775765953,
+  "other_audio": -7.03713035686944,
+  "other_silence": -23.17551928828709
+ },
+ {
+  "id": "19",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -7.600649845256065,
+  "said_silence": -23.540704775765953,
+  "other_audio": -7.978626537097074,
+  "other_silence": -23.17551928828709
+ },
+ {
+  "id": "19",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -9.204506166162394,
+  "said_silence": -23.540704775765953,
+  "other_audio": -7.78137276843324,
+  "other_silence": -23.17551928828709
+ },
+ {
+  "id": "19",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -9.068025167285587,
+  "said_silence": -23.540704775765953,
+  "other_audio": -7.508262211215305,
+  "other_silence": -23.17551928828709
+ },
+ {
+  "id": "19",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -3.003596599258837,
+  "said_silence": -23.540704775765953,
+  "other_audio": -0.8607685484861192,
+  "other_silence": -23.17551928828709
+ },
+ {
+  "id": "19",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -1.5513056678524872,
+  "said_silence": -23.540704775765953,
+  "other_audio": -1.931624430106182,
+  "other_silence": -23.17551928828709
+ },
+ {
+  "id": "19",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.5113133033563231,
+  "said_silence": -23.540704775765953,
+  "other_audio": -7.0491170171449715,
+  "other_silence": -23.17551928828709
+ },
+ {
+  "id": "19",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.7674848489515965,
+  "said_silence": -23.540704775765953,
+  "other_audio": -7.631689736165924,
+  "other_silence": -23.17551928828709
+ },
+ {
+  "id": "20",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -3.482630050880666,
+  "said_silence": -23.17551928828709,
+  "other_audio": -4.893939668263056,
+  "other_silence": -23.540704775765953
+ },
+ {
+  "id": "20",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -3.325649381523779,
+  "said_silence": -23.17551928828709,
+  "other_audio": -4.744625935700211,
+  "other_silence": -23.540704775765953
+ },
+ {
+  "id": "20",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -3.595011813245811,
+  "said_silence": -23.17551928828709,
+  "other_audio": -7.413827409070301,
+  "other_silence": -23.540704775765953
+ },
+ {
+  "id": "20",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -3.6668430489429378,
+  "said_silence": -23.17551928828709,
+  "other_audio": -7.159079161646429,
+  "other_silence": -23.540704775765953
+ },
+ {
+  "id": "20",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -1.4146306001838036,
+  "said_silence": -23.17551928828709,
+  "other_audio": -3.568358411129426,
+  "other_silence": -23.540704775765953
+ },
+ {
+  "id": "20",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -3.3845052271477365,
+  "said_silence": -23.17551928828709,
+  "other_audio": -5.436052189075483,
+  "other_silence": -23.540704775765953
+ },
+ {
+  "id": "20",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.5299832488085862,
+  "said_silence": -23.17551928828709,
+  "other_audio": -3.3609455302952873,
+  "other_silence": -23.540704775765953
+ },
+ {
+  "id": "20",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.5036187957044437,
+  "said_silence": -23.17551928828709,
+  "other_audio": -3.5172141021481007,
+  "other_silence": -23.540704775765953
+ },
+ {
+  "id": "21",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -13.26389663794731,
+  "said_silence": -30.15233629203249,
+  "other_audio": -13.956831086258985,
+  "other_silence": -27.95112962926183
+ },
+ {
+  "id": "21",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -18.488798543445657,
+  "said_silence": -30.15233629203249,
+  "other_audio": -16.8654590406336,
+  "other_silence": -27.95112962926183
+ },
+ {
+  "id": "21",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -11.130419239143611,
+  "said_silence": -30.15233629203249,
+  "other_audio": -11.86051454018818,
+  "other_silence": -27.95112962926183
+ },
+ {
+  "id": "21",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -12.396791136067886,
+  "said_silence": -30.15233629203249,
+  "other_audio": -12.535796254754635,
+  "other_silence": -27.95112962926183
+ },
+ {
+  "id": "21",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.4264817823052849,
+  "said_silence": -30.15233629203249,
+  "other_audio": -3.0266508044726548,
+  "other_silence": -27.95112962926183
+ },
+ {
+  "id": "21",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.7924441799171276,
+  "said_silence": -30.15233629203249,
+  "other_audio": -1.346580863857667,
+  "other_silence": -27.95112962926183
+ },
+ {
+  "id": "21",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.7412496471180042,
+  "said_silence": -30.15233629203249,
+  "other_audio": -1.1721021136395178,
+  "other_silence": -27.95112962926183
+ },
+ {
+  "id": "21",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.384396669659338,
+  "said_silence": -30.15233629203249,
+  "other_audio": -1.941998683344326,
+  "other_silence": -27.95112962926183
+ },
+ {
+  "id": "22",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -9.435157681655332,
+  "said_silence": -27.95112962926183,
+  "other_audio": -13.866946576178234,
+  "other_silence": -30.15233629203249
+ },
+ {
+  "id": "22",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -12.448983753189511,
+  "said_silence": -27.95112962926183,
+  "other_audio": -15.709744011288901,
+  "other_silence": -30.15233629203249
+ },
+ {
+  "id": "22",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -5.120261009582951,
+  "said_silence": -27.95112962926183,
+  "other_audio": -9.500145139491474,
+  "other_silence": -30.15233629203249
+ },
+ {
+  "id": "22",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -9.611019853876188,
+  "said_silence": -27.95112962926183,
+  "other_audio": -12.177906055350396,
+  "other_silence": -30.15233629203249
+ },
+ {
+  "id": "22",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -0.7333747066140212,
+  "said_silence": -27.95112962926183,
+  "other_audio": -1.522560203853917,
+  "other_silence": -30.15233629203249
+ },
+ {
+  "id": "22",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -0.7018071679949508,
+  "said_silence": -27.95112962926183,
+  "other_audio": -1.705013537824991,
+  "other_silence": -30.15233629203249
+ },
+ {
+  "id": "22",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -1.3899651046339312,
+  "said_silence": -27.95112962926183,
+  "other_audio": -0.5929517384943804,
+  "other_silence": -30.15233629203249
+ },
+ {
+  "id": "22",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.5997360549621078,
+  "said_silence": -27.95112962926183,
+  "other_audio": -0.5588837720741892,
+  "other_silence": -30.15233629203249
+ },
+ {
+  "id": "23",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -1.115324517905194,
+  "said_silence": -21.125966706159794,
+  "other_audio": -13.234096352070491,
+  "other_silence": -23.91363998995943
+ },
+ {
+  "id": "23",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -3.279141377729663,
+  "said_silence": -21.125966706159794,
+  "other_audio": -14.344867932633884,
+  "other_silence": -23.91363998995943
+ },
+ {
+  "id": "23",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -1.592157093210068,
+  "said_silence": -21.125966706159794,
+  "other_audio": -10.917666453511984,
+  "other_silence": -23.91363998995943
+ },
+ {
+  "id": "23",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -2.86068433299702,
+  "said_silence": -21.125966706159794,
+  "other_audio": -11.82023878932327,
+  "other_silence": -23.91363998995943
+ },
+ {
+  "id": "23",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.5405938796396819,
+  "said_silence": -21.125966706159794,
+  "other_audio": -11.00455061916202,
+  "other_silence": -23.91363998995943
+ },
+ {
+  "id": "23",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.467456465044316,
+  "said_silence": -21.125966706159794,
+  "other_audio": -10.33834342799259,
+  "other_silence": -23.91363998995943
+ },
+ {
+  "id": "23",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.35517092087100477,
+  "said_silence": -21.125966706159794,
+  "other_audio": -10.463696521948938,
+  "other_silence": -23.91363998995943
+ },
+ {
+  "id": "23",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.5108257610240391,
+  "said_silence": -21.125966706159794,
+  "other_audio": -9.609966158521715,
+  "other_silence": -23.91363998995943
+ },
+ {
+  "id": "24",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -6.83293099448932,
+  "said_silence": -23.91363998995943,
+  "other_audio": -10.305377211823034,
+  "other_silence": -21.125966706159794
+ },
+ {
+  "id": "24",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -10.220053156967746,
+  "said_silence": -23.91363998995943,
+  "other_audio": -13.852824381024375,
+  "other_silence": -21.125966706159794
+ },
+ {
+  "id": "24",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -8.21599626460693,
+  "said_silence": -23.91363998995943,
+  "other_audio": -9.437416073766661,
+  "other_silence": -21.125966706159794
+ },
+ {
+  "id": "24",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -9.636853638126633,
+  "said_silence": -23.91363998995943,
+  "other_audio": -11.641381587691477,
+  "other_silence": -21.125966706159794
+ },
+ {
+  "id": "24",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -1.5944712485794483,
+  "said_silence": -23.91363998995943,
+  "other_audio": -6.032910811294922,
+  "other_silence": -21.125966706159794
+ },
+ {
+  "id": "24",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.8467775802102897,
+  "said_silence": -23.91363998995943,
+  "other_audio": -6.134490622208073,
+  "other_silence": -21.125966706159794
+ },
+ {
+  "id": "24",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.1001178961185123,
+  "said_silence": -23.91363998995943,
+  "other_audio": -6.429079235510768,
+  "other_silence": -21.125966706159794
+ },
+ {
+  "id": "24",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -4.109713456738736,
+  "said_silence": -23.91363998995943,
+  "other_audio": -8.36552433922659,
+  "other_silence": -21.125966706159794
+ },
+ {
+  "id": "25",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.7242717865413125,
+  "said_silence": -27.34428916315893,
+  "other_audio": -13.839985684963462,
+  "other_silence": -27.394827761244485
+ },
+ {
+  "id": "25",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -2.557347249343291,
+  "said_silence": -27.34428916315893,
+  "other_audio": -15.37646606525336,
+  "other_silence": -27.394827761244485
+ },
+ {
+  "id": "25",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.7648099895972147,
+  "said_silence": -27.34428916315893,
+  "other_audio": -12.954397729953254,
+  "other_silence": -27.394827761244485
+ },
+ {
+  "id": "25",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -3.3847820566025995,
+  "said_silence": -27.34428916315893,
+  "other_audio": -15.09061365463324,
+  "other_silence": -27.394827761244485
+ },
+ {
+  "id": "25",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.6804181154797557,
+  "said_silence": -27.34428916315893,
+  "other_audio": -15.055823236644796,
+  "other_silence": -27.394827761244485
+ },
+ {
+  "id": "25",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.5605985888304993,
+  "said_silence": -27.34428916315893,
+  "other_audio": -12.8717508896203,
+  "other_silence": -27.394827761244485
+ },
+ {
+  "id": "25",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.30563000287625636,
+  "said_silence": -27.34428916315893,
+  "other_audio": -11.55167681583108,
+  "other_silence": -27.394827761244485
+ },
+ {
+  "id": "25",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.41840701726377416,
+  "said_silence": -27.34428916315893,
+  "other_audio": -10.708189297982026,
+  "other_silence": -27.394827761244485
+ },
+ {
+  "id": "26",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -1.8967565628108611,
+  "said_silence": -27.394827761244485,
+  "other_audio": -7.984275552440265,
+  "other_silence": -27.34428916315893
+ },
+ {
+  "id": "26",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.9211135990901076,
+  "said_silence": -27.394827761244485,
+  "other_audio": -8.586118267003618,
+  "other_silence": -27.34428916315893
+ },
+ {
+  "id": "26",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.0016121509412894,
+  "said_silence": -27.394827761244485,
+  "other_audio": -8.49696345520423,
+  "other_silence": -27.34428916315893
+ },
+ {
+  "id": "26",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -2.466108122456031,
+  "said_silence": -27.394827761244485,
+  "other_audio": -8.337458467727975,
+  "other_silence": -27.34428916315893
+ },
+ {
+  "id": "26",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -1.8079976392722235,
+  "said_silence": -27.394827761244485,
+  "other_audio": -11.25873646175423,
+  "other_silence": -27.34428916315893
+ },
+ {
+  "id": "26",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.8396672529777083,
+  "said_silence": -27.394827761244485,
+  "other_audio": -11.00162754945837,
+  "other_silence": -27.34428916315893
+ },
+ {
+  "id": "26",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -1.507142940063518,
+  "said_silence": -27.394827761244485,
+  "other_audio": -10.81322317423135,
+  "other_silence": -27.34428916315893
+ },
+ {
+  "id": "26",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.535322350250673,
+  "said_silence": -27.394827761244485,
+  "other_audio": -10.73986347689553,
+  "other_silence": -27.34428916315893
+ },
+ {
+  "id": "27",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -2.5923239681662396,
+  "said_silence": -20.119541264894607,
+  "other_audio": -9.704660519659813,
+  "other_silence": -25.707077509289363
+ },
+ {
+  "id": "27",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -3.248006429914017,
+  "said_silence": -20.119541264894607,
+  "other_audio": -8.946479213009017,
+  "other_silence": -25.707077509289363
+ },
+ {
+  "id": "27",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.6112988822918913,
+  "said_silence": -20.119541264894607,
+  "other_audio": -9.013131645870285,
+  "other_silence": -25.707077509289363
+ },
+ {
+  "id": "27",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.6434566378381792,
+  "said_silence": -20.119541264894607,
+  "other_audio": -6.695755253127919,
+  "other_silence": -25.707077509289363
+ },
+ {
+  "id": "27",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -0.6925468415305072,
+  "said_silence": -20.119541264894607,
+  "other_audio": -7.348300069434963,
+  "other_silence": -25.707077509289363
+ },
+ {
+  "id": "27",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -0.9485588258255384,
+  "said_silence": -20.119541264894607,
+  "other_audio": -6.62335216538552,
+  "other_silence": -25.707077509289363
+ },
+ {
+  "id": "27",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -2.123061955346073,
+  "said_silence": -20.119541264894607,
+  "other_audio": -3.683086569384803,
+  "other_silence": -25.707077509289363
+ },
+ {
+  "id": "27",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -4.004596544048981,
+  "said_silence": -20.119541264894607,
+  "other_audio": -5.4077129809096345,
+  "other_silence": -25.707077509289363
+ },
+ {
+  "id": "28",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -1.4405314387810257,
+  "said_silence": -25.707077509289363,
+  "other_audio": -2.702265026196961,
+  "other_silence": -20.119541264894607
+ },
+ {
+  "id": "28",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.2560264783080601,
+  "said_silence": -25.707077509289363,
+  "other_audio": -1.7048791675910253,
+  "other_silence": -20.119541264894607
+ },
+ {
+  "id": "28",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -3.9483531762142245,
+  "said_silence": -25.707077509289363,
+  "other_audio": -0.6123520407182527,
+  "other_silence": -20.119541264894607
+ },
+ {
+  "id": "28",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -2.7039058850226314,
+  "said_silence": -25.707077509289363,
+  "other_audio": -0.5893996332401984,
+  "other_silence": -20.119541264894607
+ },
+ {
+  "id": "28",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -1.1599152668862824,
+  "said_silence": -25.707077509289363,
+  "other_audio": -2.049150808294041,
+  "other_silence": -20.119541264894607
+ },
+ {
+  "id": "28",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -1.9253547243227265,
+  "said_silence": -25.707077509289363,
+  "other_audio": -1.9184035896050446,
+  "other_silence": -20.119541264894607
+ },
+ {
+  "id": "28",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -2.344820414386687,
+  "said_silence": -25.707077509289363,
+  "other_audio": -1.158655882705857,
+  "other_silence": -20.119541264894607
+ },
+ {
+  "id": "28",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -2.104161396986283,
+  "said_silence": -25.707077509289363,
+  "other_audio": -1.340520933399193,
+  "other_silence": -20.119541264894607
+ },
+ {
+  "id": "29",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -45.84623423633236,
+  "said_silence": -71.21019431802723,
+  "other_audio": -47.56941485108176,
+  "other_silence": -73.3080613047323
+ },
+ {
+  "id": "29",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -54.86049354977755,
+  "said_silence": -71.21019431802723,
+  "other_audio": -53.09872635580249,
+  "other_silence": -73.3080613047323
+ },
+ {
+  "id": "29",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -30.793898004070765,
+  "said_silence": -71.21019431802723,
+  "other_audio": -31.50144269685548,
+  "other_silence": -73.3080613047323
+ },
+ {
+  "id": "29",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -31.977938361870514,
+  "said_silence": -71.21019431802723,
+  "other_audio": -34.14379026456649,
+  "other_silence": -73.3080613047323
+ },
+ {
+  "id": "29",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -35.426421529015315,
+  "said_silence": -71.21019431802723,
+  "other_audio": -42.43859262688533,
+  "other_silence": -73.3080613047323
+ },
+ {
+  "id": "29",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -34.00236137968721,
+  "said_silence": -71.21019431802723,
+  "other_audio": -39.85762208128054,
+  "other_silence": -73.3080613047323
+ },
+ {
+  "id": "29",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -35.59767530727627,
+  "said_silence": -71.21019431802723,
+  "other_audio": -43.0923639256231,
+  "other_silence": -73.3080613047323
+ },
+ {
+  "id": "29",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -37.324517770032,
+  "said_silence": -71.21019431802723,
+  "other_audio": -43.85866096658105,
+  "other_silence": -73.3080613047323
+ },
+ {
+  "id": "30",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -46.49417178113955,
+  "said_silence": -73.3080613047323,
+  "other_audio": -51.22526398133104,
+  "other_silence": -71.21019431802723
+ },
+ {
+  "id": "30",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -48.557834423069544,
+  "said_silence": -73.3080613047323,
+  "other_audio": -52.297228898293305,
+  "other_silence": -71.21019431802723
+ },
+ {
+  "id": "30",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -33.418640341645485,
+  "said_silence": -73.3080613047323,
+  "other_audio": -36.65873578166474,
+  "other_silence": -71.21019431802723
+ },
+ {
+  "id": "30",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -37.942936902735816,
+  "said_silence": -73.3080613047323,
+  "other_audio": -39.85638548956645,
+  "other_silence": -71.21019431802723
+ },
+ {
+  "id": "30",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -35.697502653643504,
+  "said_silence": -73.3080613047323,
+  "other_audio": -40.39644475728286,
+  "other_silence": -71.21019431802723
+ },
+ {
+  "id": "30",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -36.68687552466308,
+  "said_silence": -73.3080613047323,
+  "other_audio": -40.536960830520414,
+  "other_silence": -71.21019431802723
+ },
+ {
+  "id": "30",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -36.59220474555806,
+  "said_silence": -73.3080613047323,
+  "other_audio": -40.703156583200524,
+  "other_silence": -71.21019431802723
+ },
+ {
+  "id": "30",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -38.03099854128736,
+  "said_silence": -73.3080613047323,
+  "other_audio": -40.37416185517957,
+  "other_silence": -71.21019431802723
+ },
+ {
+  "id": "31",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -29.8696416007153,
+  "said_silence": -80.79615557445798,
+  "other_audio": -35.583756385190476,
+  "other_silence": -74.28446577091601
+ },
+ {
+  "id": "31",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -30.509377169727856,
+  "said_silence": -80.79615557445798,
+  "other_audio": -35.7162439428937,
+  "other_silence": -74.28446577091601
+ },
+ {
+  "id": "31",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -36.713799422775466,
+  "said_silence": -80.79615557445798,
+  "other_audio": -41.36696089979412,
+  "other_silence": -74.28446577091601
+ },
+ {
+  "id": "31",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -39.83347157513007,
+  "said_silence": -80.79615557445798,
+  "other_audio": -43.14983128375853,
+  "other_silence": -74.28446577091601
+ },
+ {
+  "id": "31",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -27.65209107764864,
+  "said_silence": -80.79615557445798,
+  "other_audio": -33.137150002398286,
+  "other_silence": -74.28446577091601
+ },
+ {
+  "id": "31",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -27.9767312035711,
+  "said_silence": -80.79615557445798,
+  "other_audio": -32.18043557992205,
+  "other_silence": -74.28446577091601
+ },
+ {
+  "id": "31",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": false,
+  "said_audio": -26.37136270185388,
+  "said_silence": -80.79615557445798,
+  "other_audio": -32.11599229477266,
+  "other_silence": -74.28446577091601
+ },
+ {
+  "id": "31",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": false,
+  "said_audio": -31.618345360333258,
+  "said_silence": -80.79615557445798,
+  "other_audio": -34.472486888402976,
+  "other_silence": -74.28446577091601
+ },
+ {
+  "id": "32",
+  "voice": "monica",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -38.725196892399,
+  "said_silence": -74.28446577091601,
+  "other_audio": -48.15546882267546,
+  "other_silence": -80.79615557445798
+ },
+ {
+  "id": "32",
+  "voice": "monica",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -37.30671103479657,
+  "said_silence": -74.28446577091601,
+  "other_audio": -49.55658953840701,
+  "other_silence": -80.79615557445798
+ },
+ {
+  "id": "32",
+  "voice": "paulina",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -35.14932136901269,
+  "said_silence": -74.28446577091601,
+  "other_audio": -46.74363313572106,
+  "other_silence": -80.79615557445798
+ },
+ {
+  "id": "32",
+  "voice": "paulina",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -36.53000845403697,
+  "said_silence": -74.28446577091601,
+  "other_audio": -48.822785361750725,
+  "other_silence": -80.79615557445798
+ },
+ {
+  "id": "32",
+  "voice": "rishi",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -27.699823243791187,
+  "said_silence": -74.28446577091601,
+  "other_audio": -40.22130877348936,
+  "other_silence": -80.79615557445798
+ },
+ {
+  "id": "32",
+  "voice": "rishi",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -27.226640382341678,
+  "said_silence": -74.28446577091601,
+  "other_audio": -39.096637625060424,
+  "other_silence": -80.79615557445798
+ },
+ {
+  "id": "32",
+  "voice": "tara",
+  "condition": "clean",
+  "mistake": true,
+  "said_audio": -24.56530846481185,
+  "said_silence": -74.28446577091601,
+  "other_audio": -37.37627220111518,
+  "other_silence": -80.79615557445798
+ },
+ {
+  "id": "32",
+  "voice": "tara",
+  "condition": "noisy",
+  "mistake": true,
+  "said_audio": -25.251400264730997,
+  "said_silence": -74.28446577091601,
+  "other_audio": -38.50114138515981,
+  "other_silence": -80.79615557445798
+ }
+]

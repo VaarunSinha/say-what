@@ -1,0 +1,14 @@
+# Copy to .dev.vars (git-ignored) and fill in. Never commit real keys.
+# In production set these with: npx wrangler secret put NAME
+
+# Jev, the decision model. Required: without it the game cannot judge a sentence.
+TYPESAFE_API_KEY=
+
+# Any long random string. Enables GET /api/admin/report (costs, timings, reports).
+ADMIN_TOKEN=
+
+# Only for the speech test on your own machine (voice-test/run_cloudflare.mjs).
+# The API token needs the "Workers AI" permission.
+# The deployed Worker doesn't need these.
+CLOUDFLARE_ACCOUNT_ID=
+CLOUDFLARE_API_TOKEN=

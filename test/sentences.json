@@ -1,0 +1,926 @@
+[
+{
+"topic": "cook",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I will cook for my family."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I'm going to cook for my family tonight."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I will cook dinner for my family."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I am cooking for my family."
+},
+{
+"topic": "cook",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I will cook for my grandma."
+},
+{
+"topic": "cook",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I'll cook for Grandma."
+},
+{
+"topic": "cook",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I will cook my grandma lunch."
+},
+{
+"topic": "cook",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I will cook grandma a nice dinner."
+},
+{
+"topic": "cook",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "I will cook for my friend."
+},
+{
+"topic": "cook",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "I am cooking pasta for my friend."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I will cook my family."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am going to cook my family tonight."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I cook my family."
+},
+{
+"topic": "cook",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I will cook my grandma."
+},
+{
+"topic": "cook",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I'm cooking grandma."
+},
+{
+"topic": "cook",
+"round": "comeback",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I will cook my friend."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I will cook with my family."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I will cook pizza."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I love my family."
+},
+{
+"topic": "cook",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "Mi familia va a cocinar."
+},
+{
+"topic": "cook",
+"round": "test",
+"kind": "odd",
+"expect": "off",
+"text": "I said to my grandma, I will cook."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I am bored."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I'm so bored."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I feel bored."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I am really bored at this party."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am boring."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I'm so boring."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I feel boring."
+},
+{
+"topic": "bored",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I am tired."
+},
+{
+"topic": "bored",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I'm bored."
+},
+{
+"topic": "bored",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am tiring."
+},
+{
+"topic": "bored",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am boring."
+},
+{
+"topic": "bored",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "I am surprised!"
+},
+{
+"topic": "bored",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "I'm so surprised."
+},
+{
+"topic": "bored",
+"round": "comeback",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am surprising!"
+},
+{
+"topic": "bored",
+"round": "test",
+"kind": "odd",
+"expect": "off",
+"text": "Your photos are boring."
+},
+{
+"topic": "bored",
+"round": "test",
+"kind": "odd",
+"expect": "off",
+"text": "Boring."
+},
+{
+"topic": "bored",
+"round": "test",
+"kind": "odd",
+"expect": "off",
+"text": "I want to go home."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "The party is boring."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I am happy."
+},
+{
+"topic": "bored",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I am tired."
+},
+{
+"topic": "look",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I am looking after the baby."
+},
+{
+"topic": "look",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I'm looking after my little brother."
+},
+{
+"topic": "look",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am looking at the baby."
+},
+{
+"topic": "look",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I'm looking for the baby."
+},
+{
+"topic": "look",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I am looking for my ball."
+},
+{
+"topic": "look",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I'm looking for the ball in the garden."
+},
+{
+"topic": "look",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am looking at my ball."
+},
+{
+"topic": "look",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am looking after my ball."
+},
+{
+"topic": "look",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "I am looking after my grandma."
+},
+{
+"topic": "look",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "I have to look after Grandma."
+},
+{
+"topic": "look",
+"round": "comeback",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am looking at my grandma."
+},
+{
+"topic": "look",
+"round": "comeback",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I'm looking for my grandma."
+},
+{
+"topic": "look",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I am looking the baby."
+},
+{
+"topic": "look",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I look tired."
+},
+{
+"topic": "look",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I am playing with the baby."
+},
+{
+"topic": "look",
+"round": "test",
+"kind": "odd",
+"expect": "off",
+"text": "I am looking my ball."
+},
+{
+"topic": "look",
+"round": "test",
+"kind": "odd",
+"expect": "off",
+"text": "I am searching the garden."
+},
+{
+"topic": "throw",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I will throw the ball to you."
+},
+{
+"topic": "throw",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I'll throw you the ball."
+},
+{
+"topic": "throw",
+"round": "try",
+"kind": "correct",
+"expect": "right",
+"text": "I am going to throw the ball to you, Grandma."
+},
+{
+"topic": "throw",
+"round": "try",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I will throw the ball at you."
+},
+{
+"topic": "throw",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I am throwing the ball to him."
+},
+{
+"topic": "throw",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I'm throwing the ball to my brother."
+},
+{
+"topic": "throw",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I am throwing him the ball."
+},
+{
+"topic": "throw",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am throwing the ball at him."
+},
+{
+"topic": "throw",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I'm throwing the ball at my brother."
+},
+{
+"topic": "throw",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "I will throw the ball to you."
+},
+{
+"topic": "throw",
+"round": "comeback",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I will throw it at you, Dad."
+},
+{
+"topic": "throw",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I will throw the ball."
+},
+{
+"topic": "throw",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I will throw you."
+},
+{
+"topic": "throw",
+"round": "try",
+"kind": "odd",
+"expect": "off",
+"text": "I will catch the ball."
+},
+{
+"topic": "throw",
+"round": "test",
+"kind": "odd",
+"expect": "off",
+"text": "I am throwing my brother at the ball."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "I was at home."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "I was in the park."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "I was at the cinema with my friend."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t2",
+"kind": "correct",
+"expect": "right",
+"text": "I watched a film."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t2",
+"kind": "correct",
+"expect": "right",
+"text": "I played games and then I slept."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t3",
+"kind": "correct",
+"expect": "right",
+"text": "My friend was with me."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t3",
+"kind": "correct",
+"expect": "right",
+"text": "No, I was alone."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t3",
+"kind": "correct",
+"expect": "right",
+"text": "Nobody was with me."
+},
+{
+"topic": "alibi-past-simple",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I ate pizza."
+},
+{
+"topic": "alibi-past-simple",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I didn't eat the cake, I ate rice."
+},
+{
+"topic": "alibi-past-simple",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I ate the cake."
+},
+{
+"topic": "alibi-past-simple",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "I watched a film."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am at home."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I will be at home."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t2",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I watch a film."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t3",
+"kind": "wrong",
+"expect": "wrong",
+"text": "My friend is with me."
+},
+{
+"topic": "alibi-past-simple",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I eat pizza."
+},
+{
+"topic": "alibi-past-simple",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I will eat pizza."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "At home."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "Main ghar par tha."
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "मैं घर पर था।"
+},
+{
+"topic": "alibi-past-simple",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "Estaba en casa."
+},
+{
+"topic": "alibi-past-simple",
+"round": "test",
+"kind": "odd",
+"expect": "off",
+"text": "Pizza."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "I was watching TV."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "I was eating dinner."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "I was sleeping on the sofa."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "I was eating the cake."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t2",
+"kind": "correct",
+"expect": "right",
+"text": "My friend was cooking."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t2",
+"kind": "correct",
+"expect": "right",
+"text": "She was reading a book."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I was reading."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "They were sleeping."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "My parents were cooking."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I watched TV."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I sleep."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t2",
+"kind": "wrong",
+"expect": "wrong",
+"text": "My friend cooked."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "I am reading."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "comeback",
+"kind": "wrong",
+"expect": "wrong",
+"text": "They slept."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "comeback",
+"kind": "odd",
+"expect": "off",
+"text": "They was sleeping."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "I were watching TV."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "Watching TV."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "I was at home."
+},
+{
+"topic": "alibi-past-continuous",
+"round": "t2",
+"kind": "odd",
+"expect": "off",
+"text": "My friend cooking."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "When I arrived, the thief had left."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "The thief had already left."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t1",
+"kind": "correct",
+"expect": "right",
+"text": "When I arrived, the thief had gone."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t2",
+"kind": "correct",
+"expect": "right",
+"text": "When I arrived, somebody had taken it."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t2",
+"kind": "correct",
+"expect": "right",
+"text": "Somebody had eaten the cake."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "When the police came, I had washed the plate."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "test",
+"kind": "correct",
+"expect": "right",
+"text": "I had washed the plate before the police came."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "Somebody had eaten it."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "comeback",
+"kind": "correct",
+"expect": "right",
+"text": "Someone had taken the cake before I got there."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t1",
+"kind": "wrong",
+"expect": "wrong",
+"text": "When I arrived, the thief left."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t1",
+"kind": "wrong",
+"expect": "wrong",
+"text": "When I arrived, the thief has left."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t2",
+"kind": "wrong",
+"expect": "wrong",
+"text": "When I arrived, somebody took it."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "test",
+"kind": "wrong",
+"expect": "wrong",
+"text": "When the police came, I washed the plate."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "comeback",
+"kind": "wrong",
+"expect": "wrong",
+"text": "Somebody has eaten it."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "The thief."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "t1",
+"kind": "odd",
+"expect": "off",
+"text": "When I arrived, the thief."
+},
+{
+"topic": "alibi-past-perfect",
+"round": "comeback",
+"kind": "odd",
+"expect": "off",
+"text": "Nothing."
+}
+]
