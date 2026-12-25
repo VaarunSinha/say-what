@@ -12,7 +12,11 @@ Say "I will cook my family" and your family ends up in the pot. Add one small wo
 
 [![Watch the demo: all seven games, how a sentence is judged, the Whisper surgery and the estimated cost](docs/demo.jpg)](docs/demo.mp4)
 
-**[Watch the video](docs/demo.mp4)**: every game, how a sentence is judged, the
+
+https://github.com/user-attachments/assets/6cd2339f-fefe-4d67-96d8-ca1284ae4801
+
+
+
 [Whisper surgery](https://github.com/VaarunSinha/verbatim-whisper) and the estimated cost per 1,000 learners.
 
 | You say "I will cook my family" | You say "I will cook **for** my family" |
