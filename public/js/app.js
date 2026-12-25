@@ -1,11 +1,12 @@
 // Loads the topic files, then switches between the front page and a game.
-import { h, t, setLang, setStrings, getLang, LANGS } from "./ui.js";
+import { h, t, icon, setLang, setStrings, getLang, LANGS } from "./ui.js";
 import { TOPIC_IDS, GAMES } from "./engine.js";
 import { load, save, clearResults } from "./store.js";
 import { newSession } from "./session.js";
 import { renderHome } from "./home.js";
 import { renderPlay } from "./play.js";
 import { releaseMic } from "./mic.js";
+import { sfx, soundOn, setSound } from "./sound.js";
 
 const root = document.getElementById("app");
 const data = load();
@@ -43,6 +44,31 @@ function header() {
     ),
     h(
       "div",
+      { class: "top-right" },
+      soundButton(),
+      langSwitch(),
+    ),
+  );
+}
+
+function soundButton() {
+  const button = h("button", { class: "sound", type: "button", "aria-label": t("sound"), title: t("sound") });
+  const paint = () => {
+    button.setAttribute("aria-pressed", String(soundOn()));
+    button.replaceChildren(icon(soundOn() ? "soundOn" : "soundOff"));
+  };
+  button.onclick = () => {
+    setSound(!soundOn());
+    paint();
+    sfx("tap");
+  };
+  paint();
+  return button;
+}
+
+function langSwitch() {
+  return h(
+    "div",
       { class: "langs", role: "group", "aria-label": t("language") },
       LANGS.map((l) =>
         h(
@@ -62,9 +88,13 @@ function header() {
           l.label,
         ),
       ),
-    ),
   );
 }
+
+// A soft click for every button. The mic button is left out so it stays off the recording.
+document.addEventListener("click", (e) => {
+  if (e.target.closest?.(".btn, .linkish, .langs button")) sfx("tap");
+});
 
 function render() {
   cleanup?.();

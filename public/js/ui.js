@@ -58,6 +58,8 @@ export function bi(entry, { tag = "p", cls = "", vars, englishFirst = false } = 
 }
 
 const ICONS = {
+  soundOn: '<path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4 4 0 0 0-2-3.5v7a4 4 0 0 0 2-3.5zm-2-8.7v2.1a7 7 0 0 1 0 13.2v2.1a9 9 0 0 0 0-17.4z"/>',
+  soundOff: '<path d="M4 9v6h4l5 4V5L8 9H4zm12.4 0L15 10.4l1.6 1.6-1.6 1.6 1.4 1.4 1.6-1.6 1.6 1.6 1.4-1.4-1.6-1.6 1.6-1.6L19.6 9 18 10.6 16.4 9z"/>',
   mic: '<path d="M12 15.5a4 4 0 0 0 4-4v-5a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 11.5a7 7 0 0 0 14 0M12 18.5V22"/>',
   back: '<path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/>',
   arrow: '<path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m-6-6 6 6-6 6"/>',

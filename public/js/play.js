@@ -2,6 +2,7 @@
 import { h, t, bi, icon, getLang } from "./ui.js";
 import { renderScene, preloadTopic } from "./scene.js";
 import { createMic, micSupported } from "./mic.js";
+import { sfx } from "./sound.js";
 import * as api from "./api.js";
 import { MAX_SENTENCE, topicLabel, endingKey } from "./engine.js";
 import { currentStep, advance, recordFor, applyOutcome, undoOutcome, addStats } from "./session.js";
@@ -163,6 +164,7 @@ function renderRound(ctx, step) {
   const next = () => {
     advance(session);
     save();
+    if (session.done) sfx("finish");
     redraw();
   };
 
@@ -321,6 +323,8 @@ function renderRound(ctx, step) {
     session.held = { i: session.i, attempts, sentence, result, before };
     save();
     showVerdict(session.held);
+    // Only for a new answer, not when a reload shows the same verdict again.
+    sfx(alibi(session) && before.change > 0 ? "suspect" : outcome);
   }
 
   function showDisputed(sentence) {
